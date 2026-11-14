@@ -16,7 +16,7 @@ Knowing what inspectors look for ahead of time can help you avoid surprises, cat
 
 ### The Two Parts of a PA Inspection
 
-When you bring your vehicle in for a [PA state inspection](/services#state-inspections-emissions), technicians check two separate things:
+When you bring your vehicle in for a [PA state inspection](/services/pa-state-inspection-newtown-pa), technicians check two separate things:
 
 **Safety inspection** — a physical examination of your vehicle's critical components to make sure it's safe to operate on public roads.
 
@@ -84,7 +84,7 @@ Need to fill up or grab your keys? Our gas station and vehicle pickup desk are o
 
 #### Relevant Links
 
-* [PA State Inspections & Emissions](/services#state-inspections-emissions)
+* [PA State Inspections & Emissions](/services/pa-state-inspection-newtown-pa)
 * [Check Engine Light Diagnostics](/services#check-engine-diagnostics)
 * [What To Do When Your Check Engine Light Comes On](/blog/what-to-do-when-your-check-engine-light-comes-on)
 * [What to Bring to Your PA State Inspection](/blog/what-to-bring-pa-state-inspection-newtown)

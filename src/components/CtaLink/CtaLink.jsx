@@ -1,24 +1,53 @@
 import styles from "./CtaLink.module.css";
 import { NavLink } from "react-router-dom";
 
-function CtaLink({ link, icon, altColor, iconEnd, targetBlank, children }) {
-  const classNames = `${styles.cta} ${icon ? styles.icon : ""} ${altColor ? styles.altColor : ""} ${iconEnd ? styles.iconEnd : ""}`;
+const EXTERNAL_LINK = /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i;
 
-  if (targetBlank) {
+// variant: "primary" (default) | "secondary" (outline) | "light" (altColor)
+function CtaLink({
+  link,
+  icon,
+  altColor,
+  variant,
+  iconEnd,
+  targetBlank,
+  children,
+}) {
+  const resolvedVariant = variant || (altColor ? "light" : "primary");
+  const classNames = [
+    styles.cta,
+    resolvedVariant === "secondary" ? styles.secondary : "",
+    resolvedVariant === "light" ? styles.altColor : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
+
+  const content = (
+    <>
+      {icon && !iconEnd ? icon : null}
+      <span>{children}</span>
+      {icon && iconEnd ? icon : null}
+    </>
+  );
+
+  // tel:, mailto: and absolute URLs are plain anchors, not router links.
+  if (targetBlank || EXTERNAL_LINK.test(link)) {
     return (
-      <a className={classNames} href={link} target="_blank" rel="noopener noreferrer">
-        {icon && !iconEnd ? <span>{icon}</span> : null}
-        {children}
-        {icon && iconEnd ? <span>{icon}</span> : null}
+      <a
+        className={classNames}
+        href={link}
+        {...(targetBlank
+          ? { target: "_blank", rel: "noopener noreferrer" }
+          : {})}
+      >
+        {content}
       </a>
     );
   }
 
   return (
     <NavLink className={classNames} to={link}>
-      {icon && !iconEnd ? <span>{icon}</span> : null}
-      {children}
-      {icon && iconEnd ? <span>{icon}</span> : null}
+      {content}
     </NavLink>
   );
 }

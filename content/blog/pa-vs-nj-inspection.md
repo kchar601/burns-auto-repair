@@ -70,13 +70,13 @@ Pennsylvania requires new residents to register their vehicle within 20 days of 
 
 Yes. Burns Auto Repair is open for inspections on **Saturday from 7:00am to 12:00pm**, in addition to **Monday through Friday from 8:00am to 5:00pm**.
 
-We perform both [PA safety and emissions inspections](/services#state-inspections-emissions) for drivers throughout Newtown, Yardley, Langhorne, and the surrounding Bucks County area.
+We perform both [PA safety and emissions inspections](/services/pa-state-inspection-newtown-pa) for drivers throughout Newtown, Yardley, Langhorne, and the surrounding Bucks County area.
 
 If your sticker is coming up or you're not sure whether your vehicle will pass, [contact](/contact) Burns Auto Repair to schedule an appointment.
 
 #### Relevant Links
 
-* [PA State Inspections & Emissions](/services#state-inspections-emissions)
+* [PA State Inspections & Emissions](/services/pa-state-inspection-newtown-pa)
 * [What to Bring to Your PA State Inspection](/blog/what-to-bring-pa-state-inspection-newtown)
 * [How to Know If Your Car Will Pass PA State Inspection](/blog/will-my-car-pass-pa-state-inspection-newtown)
 * [NJ Motor Vehicle Commission – Inspection Information](https://www.nj.gov/mvc/vehicles/inspectveh.htm)

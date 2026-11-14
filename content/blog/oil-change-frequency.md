@@ -127,7 +127,7 @@ These inspections often catch maintenance concerns early, helping drivers avoid 
 
 Whether you're due for routine maintenance or aren't sure when your last oil change was performed, Burns Auto Repair is here to help.
 
-We provide professional [scheduled maintenance services](/services#scheduled-maintenance) for drivers throughout Newtown, Yardley, and the surrounding Bucks County area. Our team can recommend the proper oil and service interval based on your vehicle, driving habits, and manufacturer requirements.
+We provide [oil changes in Newtown, PA](/services/oil-change-newtown-pa) and full [scheduled maintenance services](/services#scheduled-maintenance) for drivers throughout Newtown, Yardley, and the surrounding Bucks County area. Our team can recommend the proper oil and service interval based on your vehicle, driving habits, and manufacturer requirements.
 
 Keeping up with regular oil changes is one of the simplest and most effective ways to protect your investment and keep your vehicle running reliably for years to come.
 
@@ -135,4 +135,5 @@ Keeping up with regular oil changes is one of the simplest and most effective wa
 
 #### Relevant Links
 
+* [Oil Change in Newtown, PA](/services/oil-change-newtown-pa)
 * [Scheduled Maintenance](/services#scheduled-maintenance)

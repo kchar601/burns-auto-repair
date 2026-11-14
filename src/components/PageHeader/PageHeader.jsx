@@ -1,10 +1,13 @@
 import styles from "./PageHeaders.module.css";
 
-function PageHeader({ title, sub }) {
+function PageHeader({ eyebrow, title, sub }) {
   return (
     <div className={styles.container}>
-      <h1 className={styles.header}>{title}</h1>
-      <p className={styles.subText}>{sub}</p>
+      <div className={`container ${styles.inner}`}>
+        {eyebrow ? <span className="eyebrow">{eyebrow}</span> : null}
+        <h1 className={styles.header}>{title}</h1>
+        {sub ? <p className={`lead ${styles.subText}`}>{sub}</p> : null}
+      </div>
     </div>
   );
 }

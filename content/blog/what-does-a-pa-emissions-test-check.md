@@ -27,7 +27,7 @@ Rather than sampling exhaust, the test asks your vehicle's computer a simpler qu
 
 ### What the Test Actually Looks For
 
-During the emissions portion of your [inspection](/services#state-inspections-emissions), the scan checks a few key things:
+During the emissions portion of your [inspection](/services/pa-state-inspection-newtown-pa), the scan checks a few key things:
 
 * **Check engine light status.** If the light is on, it signals that the computer has detected a fault—often one related to emissions. For vehicles subject to emissions testing, an illuminated check engine light will typically cause a failure.
 * **Stored fault codes.** The scanner reads any emissions-related trouble codes the computer has logged, even if you haven't noticed a problem while driving.
@@ -65,7 +65,7 @@ We're open **Monday through Friday from 8:00am to 5:00pm** and **Saturday from 7
 
 #### Relevant Links
 
-* [PA State Inspections & Emissions](/services#state-inspections-emissions)
+* [PA State Inspections & Emissions](/services/pa-state-inspection-newtown-pa)
 * [Check Engine Light Diagnostics](/services#check-engine-diagnostics)
 * [What To Do When Your Check Engine Light Comes On](/blog/what-to-do-when-your-check-engine-light-comes-on)
 * [How to Know If Your Car Will Pass PA State Inspection](/blog/will-my-car-pass-pa-state-inspection-newtown)

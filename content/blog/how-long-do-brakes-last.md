@@ -64,7 +64,7 @@ If you notice any of these, it's a good idea to have your brakes inspected promp
 
 ### Brakes and Your PA State Inspection
 
-Brakes are also a required part of the Pennsylvania [safety inspection](/services#state-inspections-emissions). Worn pads, damaged brake lines, or rotors outside of specification can cause a vehicle to fail. That yearly check is also the easiest way to stay ahead of brake wear—you'll know where your brakes stand once a year without having to track mileage at all.
+Brakes are also a required part of the Pennsylvania [safety inspection](/services/pa-state-inspection-newtown-pa). Worn pads, damaged brake lines, or rotors outside of specification can cause a vehicle to fail. That yearly check is also the easiest way to stay ahead of brake wear—you'll know where your brakes stand once a year without having to track mileage at all.
 
 Our guide on [whether your car will pass PA inspection](/blog/will-my-car-pass-pa-state-inspection-newtown) covers the other components inspectors check as well.
 
@@ -79,6 +79,6 @@ We're open **Monday through Friday from 8:00am to 5:00pm** and **Saturday from 7
 #### Relevant Links
 
 * [Brake & Tire Service](/services#brakes-tires)
-* [PA State Inspections & Emissions](/services#state-inspections-emissions)
+* [PA State Inspections & Emissions](/services/pa-state-inspection-newtown-pa)
 * [How to Know If Your Car Will Pass PA State Inspection](/blog/will-my-car-pass-pa-state-inspection-newtown)
 * [How Often Should You Change Your Oil?](/blog/how-often-should-you-change-your-oil)

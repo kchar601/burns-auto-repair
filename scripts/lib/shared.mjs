@@ -15,6 +15,30 @@ export const PUBLIC_DIR = path.join(ROOT_DIR, "public");
 export const PHONE_DISPLAY = "215-968-3791";
 export const PHONE_HREF = "tel:+12159683791";
 
+export const SHOP_ADDRESS = {
+  street: "19 N Sycamore Street",
+  city: "Newtown",
+  region: "PA",
+  postalCode: "18940",
+};
+export const SHOP_MAP_URL = "https://maps.app.goo.gl/XPAXPgE9K1cnejQG6";
+
+// Repair & inspection hours (matches the hours stated in blog posts).
+export const SERVICE_HOURS = [
+  { days: "Monday – Friday", hours: "8:00am – 5:00pm" },
+  { days: "Saturday", hours: "7:00am – 12:00pm" },
+];
+
+export const SERVICE_AREA = [
+  "Newtown, PA",
+  "Newtown Township, PA",
+  "Yardley, PA",
+  "Langhorne, PA",
+  "Richboro, PA",
+  "Wrightstown, PA",
+  "Bucks County, PA",
+];
+
 // The blog build copies the logo into public/blog; every generated page reuses it.
 export const LOGO_FILENAME = "burnsautologo-white.webp";
 export const LOGO_SOURCE = path.join(
@@ -130,8 +154,9 @@ export function renderPage({
     ${schema}
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     ${renderHeader()}
-    <main>
+    <main id="main-content" tabindex="-1">
       ${body}
     </main>
     ${renderFooter()}
@@ -140,10 +165,14 @@ export function renderPage({
 `;
 }
 
+const PHONE_ICON = `<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>`;
+
+// Header and footer mirror the React AppNav / AppFooter components so the
+// static pages are indistinguishable from the app. Keep them in sync.
 export function renderHeader() {
   return `
     <header class="site-header">
-      <div class="site-header-inner">
+      <div class="container site-header-inner">
         <a class="logo-link" href="/" aria-label="Burns Auto Repair home">
           <img
             class="site-logo"
@@ -163,12 +192,10 @@ export function renderHeader() {
             <li><a href="/testimonials">Testimonials</a></li>
             <li><a href="/contact">Contact</a></li>
           </ul>
+          <a class="button nav-cta" href="${PHONE_HREF}">${PHONE_ICON}<span>${PHONE_DISPLAY}</span></a>
         </nav>
-        <div class="nav-cta-wrap">
-          <a class="nav-cta" href="${PHONE_HREF}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M224.2 89C216.3 70.1 195.7 60.1 176.1 65.4L170.6 66.9C106 84.5 50.8 147.1 66.9 223.3C104 398.3 241.7 536 416.7 573.1C493 589.3 555.5 534 573.1 469.4L574.6 463.9C580 444.2 569.9 423.6 551.1 415.8L453.8 375.3C437.3 368.4 418.2 373.2 406.8 387.1L368.2 434.3C297.9 399.4 241.3 341 208.8 269.3L253 233.3C266.9 222 271.6 202.9 264.8 186.3L224.2 89z"/></svg>${PHONE_DISPLAY}</a>
-        </div>
         <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
-          <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor"><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg>
+          <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
       </div>
     </header>
@@ -177,24 +204,15 @@ export function renderHeader() {
         var toggle = document.querySelector(".nav-toggle");
         var nav = document.getElementById("site-nav");
         if (!toggle || !nav) return;
-        var closeTimeout = null;
+        function setOpen(open) {
+          nav.classList.toggle("is-open", open);
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        }
         toggle.addEventListener("click", function () {
-          var isOpen = nav.classList.contains("is-open") && !nav.classList.contains("is-closing");
-          if (isOpen) {
-            nav.classList.add("is-closing");
-            toggle.setAttribute("aria-expanded", "false");
-            closeTimeout = setTimeout(function () {
-              nav.classList.remove("is-open", "is-closing");
-            }, 700);
-          } else {
-            if (closeTimeout) {
-              clearTimeout(closeTimeout);
-              closeTimeout = null;
-            }
-            nav.classList.remove("is-closing");
-            nav.classList.add("is-open");
-            toggle.setAttribute("aria-expanded", "true");
-          }
+          setOpen(!nav.classList.contains("is-open"));
+        });
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape") setOpen(false);
         });
       })();
     </script>
@@ -202,11 +220,15 @@ export function renderHeader() {
 }
 
 export function renderFooter() {
+  const hours = SERVICE_HOURS.map(
+    (row) => `<li><span>${escapeHtml(row.days)}</span> ${escapeHtml(row.hours)}</li>`,
+  ).join("");
+
   return `
     <footer class="site-footer">
-      <div class="footer-inner">
+      <div class="container footer-inner">
         <div class="footer-brand">
-          <a class="logo-link footer-logo-link" href="/" aria-label="Burns Auto Repair home">
+          <a class="footer-logo-link" href="/" aria-label="Burns Auto Repair home">
             <img
               class="site-logo"
               src="/blog/${LOGO_FILENAME}"
@@ -218,8 +240,9 @@ export function renderFooter() {
             />
           </a>
           <p>Family-owned auto repair in Newtown, PA since 1957.</p>
+          <ul class="footer-hours" aria-label="Repair and inspection hours">${hours}</ul>
         </div>
-        <div>
+        <nav aria-label="Quick links">
           <h2 class="footer-heading">Quick Links</h2>
           <ul class="footer-links">
             <li><a href="/">Home</a></li>
@@ -230,11 +253,12 @@ export function renderFooter() {
             <li><a href="/careers">Careers</a></li>
             <li><a href="/contact">Contact</a></li>
           </ul>
-        </div>
-        <div>
+        </nav>
+        <nav aria-label="Services">
           <h2 class="footer-heading">Services</h2>
           <ul class="footer-links">
-            <li><a href="/services#state-inspections-emissions">State Inspections &amp; Emissions</a></li>
+            <li><a href="/services/pa-state-inspection-newtown-pa">PA State Inspections &amp; Emissions</a></li>
+            <li><a href="/services/oil-change-newtown-pa">Oil Changes</a></li>
             <li><a href="/services#scheduled-maintenance">Scheduled Maintenance</a></li>
             <li><a href="/services#brakes-tires">Brakes &amp; Tires</a></li>
             <li><a href="/services#steering-suspension">Steering &amp; Suspension</a></li>
@@ -242,32 +266,62 @@ export function renderFooter() {
             <li><a href="/services#check-engine-diagnostics">Check Engine &amp; Diagnostics</a></li>
             <li><a href="/services#electrical-systems">Electrical Systems</a></li>
           </ul>
-        </div>
+        </nav>
         <div>
           <h2 class="footer-heading">Contact</h2>
           <ul class="footer-links">
-            <li><a href="${PHONE_HREF}">${PHONE_DISPLAY}</a></li>
+            <li><a href="${PHONE_HREF}">(215) 968-3791</a></li>
             <li><a href="mailto:office+website@burnsautorepair.com">office@burnsautorepair.com</a></li>
             <li>
-              <a href="https://maps.app.goo.gl/XPAXPgE9K1cnejQG6">
+              <a href="${SHOP_MAP_URL}">
                 19 N Sycamore Street<br />
                 Newtown, PA 18940
               </a>
             </li>
-            <li class="social-links">
-              <a style="padding: 8px 10px 8px 8px;" aria-label="Link to Facebook" href="https://www.facebook.com/BurnsAutoRepair19/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M240 363.3L240 576L356 576L356 363.3L442.5 363.3L460.5 265.5L356 265.5L356 230.9C356 179.2 376.3 159.4 428.7 159.4C445 159.4 458.1 159.8 465.7 160.6L465.7 71.9C451.4 68 416.4 64 396.2 64C289.3 64 240 114.5 240 223.4L240 265.5L174 265.5L174 363.3L240 363.3z"/></svg></a>
-              <a style="padding: 8px;" aria-label="Link to Instagram" href="https://www.instagram.com/burnsautorepair/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M320.3 205C256.8 204.8 205.2 256.2 205 319.7C204.8 383.2 256.2 434.8 319.7 435C383.2 435.2 434.8 383.8 435 320.3C435.2 256.8 383.8 205.2 320.3 205zM319.7 245.4C360.9 245.2 394.4 278.5 394.6 319.7C394.8 360.9 361.5 394.4 320.3 394.6C279.1 394.8 245.6 361.5 245.4 320.3C245.2 279.1 278.5 245.6 319.7 245.4zM413.1 200.3C413.1 185.5 425.1 173.5 439.9 173.5C454.7 173.5 466.7 185.5 466.7 200.3C466.7 215.1 454.7 227.1 439.9 227.1C425.1 227.1 413.1 215.1 413.1 200.3zM542.8 227.5C541.1 191.6 532.9 159.8 506.6 133.6C480.4 107.4 448.6 99.2 412.7 97.4C375.7 95.3 264.8 95.3 227.8 97.4C192 99.1 160.2 107.3 133.9 133.5C107.6 159.7 99.5 191.5 97.7 227.4C95.6 264.4 95.6 375.3 97.7 412.3C99.4 448.2 107.6 480 133.9 506.2C160.2 532.4 191.9 540.6 227.8 542.4C264.8 544.5 375.7 544.5 412.7 542.4C448.6 540.7 480.4 532.5 506.6 506.2C532.8 480 541 448.2 542.8 412.3C544.9 375.3 544.9 264.5 542.8 227.5zM495 452C487.2 471.6 472.1 486.7 452.4 494.6C422.9 506.3 352.9 503.6 320.3 503.6C287.7 503.6 217.6 506.2 188.2 494.6C168.6 486.8 153.5 471.7 145.6 452C133.9 422.5 136.6 352.5 136.6 319.9C136.6 287.3 134 217.2 145.6 187.8C153.4 168.2 168.5 153.1 188.2 145.2C217.7 133.5 287.7 136.2 320.3 136.2C352.9 136.2 423 133.6 452.4 145.2C472 153 487.1 168.1 495 187.8C506.7 217.3 504 287.3 504 319.9C504 352.5 506.7 422.6 495 452z"/></svg></a>
-            </li>
           </ul>
+          <div class="social-links">
+            <a aria-label="Visit Burns' Auto Repair's Facebook Page" href="https://www.facebook.com/BurnsAutoRepair19/"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" fill="currentColor"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></svg></a>
+            <a aria-label="Visit Burns' Auto Repair's Instagram Page" href="https://www.instagram.com/burnsautorepair/"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a>
+          </div>
         </div>
       </div>
-      <small class="copyright">
-        &copy; ${new Date().getFullYear()} Burns Auto Repair, Inc. All rights reserved.
-        <br />
-        <a href="https://www.charltonit.com">Made by Charlton IT</a>
-      </small>
+      <div class="container">
+        <div class="copyright">
+          <small>&copy; ${new Date().getFullYear()} Burns Auto Repair, Inc. All rights reserved.</small>
+          <small>Website by <a href="https://www.charltonit.com">Charlton IT</a></small>
+        </div>
+      </div>
     </footer>
   `;
+}
+
+// Accessibility: the page title is the <h1>, so body headings must start at
+// <h2> without skipping a level. Posts written with "###" as their top heading
+// are shifted up so screen-reader heading navigation stays in order.
+export function normalizeHeadingLevels(markdown) {
+  const lines = markdown.split(/\r?\n/);
+  const headingLines = [];
+  let inFence = false;
+
+  lines.forEach((line, index) => {
+    const trimmed = line.trim();
+    if (trimmed.startsWith("```")) {
+      inFence = !inFence;
+      return;
+    }
+    if (inFence) return;
+    const match = trimmed.match(/^(#{2,6})\s+\S/);
+    if (match) headingLines.push({ index, level: match[1].length });
+  });
+
+  if (!headingLines.length) return markdown;
+  const shift = Math.min(...headingLines.map((h) => h.level)) - 2;
+  if (shift <= 0) return markdown;
+
+  for (const { index, level } of headingLines) {
+    lines[index] = lines[index].replace(/^(\s*)#+/, `$1${"#".repeat(level - shift)}`);
+  }
+  return lines.join("\n");
 }
 
 export function renderMarkdown(markdown) {

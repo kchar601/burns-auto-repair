@@ -1,207 +1,193 @@
 .hero {
-  width: 100%;
-  height: 90vh;
-  object-fit: cover;
-  margin: 0;
-}
-
-.heroOverlay {
-  position: absolute;
-  top: 20%;
-  left: 7%;
-  background-color: rgb(from var(--background-950) r g b / 0.95);
-  width: 35%;
-  height: fit-content;
-  padding: 1rem;
-  margin: auto;
-}
-
-.heroOverlay > span {
+  position: relative;
   display: flex;
-  width: 100%;
   align-items: center;
-  justify-content: center;
-}
-
-.heroOverlay > span * {
-  margin: 8px 16px;
-}
-
-.heroOverlay p {
-  display: inline-block;
+  min-height: clamp(520px, 78vh, 760px);
+  overflow: hidden;
+  isolation: isolate;
 }
 
 .heroImg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
   width: 100%;
   height: 100%;
-  aspect-ratio: 1.58;
+  object-fit: cover;
+  object-position: 70% 60%;
 }
 
-.cta {
-  background-color: var(--accent);
-  color: var(--text);
-  padding: 1rem;
-  border: none;
-  border-radius: 1rem;
+/* Darkens the left side so the copy stays readable over the photo */
+.hero {
+  /* Right edge of the text column: container offset + content width. The
+     scrim stays near-opaque up to here so the copy always clears 4.5:1,
+     whatever part of the photo ends up behind it. */
+  --hero-text-edge: calc(
+    max(var(--gutter), (100vw - var(--container)) / 2) + 660px
+  );
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(
+      90deg,
+      rgb(15 15 13 / 0.95) 0,
+      rgb(15 15 13 / 0.9) var(--hero-text-edge),
+      rgb(15 15 13 / 0.3) calc(var(--hero-text-edge) + 26vw),
+      rgb(15 15 13 / 0.1) 100%
+    ),
+    linear-gradient(0deg, rgb(15 15 13 / 0.55) 0%, transparent 35%);
+}
+
+/* Red text can't reach 4.5:1 over a photo, so the hero label is off-white
+   with a red rule instead. */
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--fg);
+}
+
+.eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 2px;
+  background-color: var(--accent-hover);
+}
+
+.heroInner {
+  padding-block: clamp(3rem, 8vw, 5rem);
+}
+
+.heroContent {
+  max-width: 620px;
+}
+
+.heroContent h1 {
+  margin-bottom: 1.25rem;
+}
+
+.heroText {
+  max-width: 54ch;
+  margin-bottom: 2rem;
+  color: #e6e3da;
+  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.15rem);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.rating {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  color: #e6e3da;
+  font-size: 0.9rem;
   text-decoration: none;
 }
 
-.cta:hover,
-.cta:active,
-.cta:focus {
-  background-color: var(--accent-variant);
+.rating:hover {
+  color: var(--fg);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
-.heroOverlay {
-  top: 30%;
-  width: 550px;
-  max-width: 700px;
-}
-.heroOverlay h1 {
-  margin: 8px 0px;
-}
-.heroOverlay p {
-  padding: 0 0.5rem 0 0;
+.rating strong {
+  color: var(--fg);
 }
 
-@media (max-width: 1400px) {
-  .heroOverlay {
-    top: 25%;
-    left: 5%;
-  }
+.ratingStars {
+  display: inline-flex;
+  gap: 2px;
+  color: var(--star);
+  font-size: 0.95rem;
 }
 
-@media (max-width: 1150px) {
-  .hero {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-  }
-  .heroOverlay {
-    position: relative;
-    top: 0px;
-    left: 0px;
-    padding: 1rem;
-    margin: 0px;
-    width: calc(100% - 2rem);
-    background-color: transparent;
-  }
-  .heroImg {
-    object-fit: cover;
-    height: 100%;
-    object-position: 85% 70%;
-  }
+/* ---------- Trust strip ---------- */
+.trust {
+  background-color: var(--surface-1);
+  border-block: 1px solid var(--border);
 }
 
-@media screen and (min-width: 930px) and (max-width: 1150px) {
-  .heroOverlay {
-    padding: 4rem;
-    width: auto;
-  }
-  .hero {
-    height: 100%;
-  }
+.trustList {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-block: 0;
+  padding-block: 1.75rem;
+  list-style: none;
 }
 
-@media (max-width: 930px) {
-  .hero {
-    grid-template-columns: 1fr;
-    height: fit-content;
-  }
-  .heroOverlay {
-    text-align: center;
-    margin: auto;
-  }
-  .heroOverlay p {
-    max-width: 80%;
-    margin: auto;
-  }
-  .heroImg {
-    width: 100%;
-    object-position: 100% 70%;
-  }
-}
-
-@media (max-width: 560px) {
-  .heroOverlay h1 {
-    font-size: 3.158rem;
-  }
-  .banner {
-    margin: 2rem 4rem;
-  }
-}
-
-.banner {
-  width: calc(100% - 8rem);
+.trustItem {
   display: flex;
-  justify-content: space-evenly;
-  margin: 2rem 4rem 4rem;
-  height: 96px;
-  text-align: center;
-}
-.banner img {
-  height: 100%;
-}
-.banner p {
-  font-size: 1.333rem;
-  font-family: "Rambla", "Trebuchet MS", "Segoe UI", Arial, sans-serif;
-  font-weight: 700;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  color: var(--fg-muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.3;
 }
 
+.trustItem img {
+  width: auto;
+  height: 44px;
+  max-width: 120px;
+  object-fit: contain;
+  border-radius: 3px;
+}
+
+@media (max-width: 960px) {
+  .trustList {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem 1rem;
+  }
+
+  .trustItem {
+    justify-content: flex-start;
+  }
+}
+
+/* Below this width the text column spans most of the photo, so the whole
+   image gets a uniform scrim instead of a side gradient. */
 @media (max-width: 1100px) {
-  .banner {
-    height: 72px;
-  }
-  .banner h5 {
-    font-size: 1rem;
-  }
-}
-
-@media (max-width: 1100px) {
-  .banner {
-    margin-inline: 2rem;
-    width: calc(100% - 4rem);
-  }
-  .banner h5 {
-    text-wrap: wrap;
+  .hero::before {
+    background: linear-gradient(
+      180deg,
+      rgb(15 15 13 / 0.88) 0%,
+      rgb(15 15 13 / 0.9) 60%,
+      rgb(15 15 13 / 0.96) 100%
+    );
   }
 }
 
-@media (max-width: 750px) {
-  .banner {
-    flex-wrap: wrap;
-    height: fit-content;
-    justify-content: center;
-    column-gap: 1.5rem;
-    row-gap: 1.5rem;
+@media (max-width: 700px) {
+  .heroImg {
+    object-position: 80% 50%;
   }
-  .banner > div {
-    width: 8.5rem;
-    flex: 0 0 auto;
-    display: flex;
+
+  .actions > a {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 460px) {
+  .trustItem {
     flex-direction: column;
-    align-items: center;
+    gap: 0.6rem;
+    text-align: center;
   }
-  .banner > div:nth-child(1) {
-    order: 1;
-  }
-  .banner > div:nth-child(4) {
-    order: 2;
-  }
-  .banner > div:nth-child(2) {
-    order: 3;
-    flex-basis: 100%;
-  }
-  .banner > div:nth-child(3) {
-    order: 4;
-    flex-basis: 100%;
-  }
-  .banner img {
-    height: 64px;
-  }
-  .banner h5 {
-    width: 100%;
-    margin-top: 0.5rem;
-    white-space: normal;
-    line-height: 1.2;
+
+  .trustItem img {
+    height: 40px;
   }
 }

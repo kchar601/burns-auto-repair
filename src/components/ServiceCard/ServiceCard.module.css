@@ -1,49 +1,86 @@
 .cardContainer {
+  position: relative;
   display: flex;
   flex-direction: column;
-  width: 240px;
-  margin-block: 0;
-  margin-inline: auto;
-  border-radius: 16px;
-  padding: 1.5rem 1.25rem;
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.04), transparent),
-    var(--primary-800);
-  color: var(--text-50);
-  text-align: center;
-  height: auto;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 16px 32px -24px rgba(0, 0, 0, 0.65);
+  padding: 1.75rem 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--surface-2);
   transition:
     transform 0.2s ease,
-    box-shadow 0.2s ease,
-    border-color 0.2s ease;
+    border-color 0.2s ease,
+    background-color 0.2s ease;
 }
 
-.cardContainer:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 20px 40px -24px rgba(0, 0, 0, 0.75);
-  border-color: rgba(255, 255, 255, 0.16);
+.linked:hover,
+.linked:focus-within {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+  background-color: var(--surface-3);
 }
 
 .iconContainer {
-  margin: 0.5rem auto 1.1rem;
-  padding: 1.05rem;
-  color: var(--text);
-  border-radius: 16px;
-}
-
-.iconContainer i {
-  font-size: 1.777rem;
-  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 1.25rem;
+  border-radius: 10px;
+  background-color: var(--accent-tint);
+  color: var(--accent-fg);
+  font-size: 1.25rem;
 }
 
 .cardContainer h3 {
-  margin: 0.35rem 0 0.65rem;
-  font-size: 1.05rem;
+  margin: 0 0 0.5rem;
+  font-size: 1.3rem;
 }
 
-.outline {
-  border-radius: 16px;
-  border: 1px solid var(--primary-600);
+.cardContainer p {
+  margin: 0;
+  color: var(--fg-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.titleLink {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Stretch the title link over the whole card */
+.titleLink::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.titleLink:focus-visible {
+  outline: none;
+}
+
+.titleLink:focus-visible::after {
+  outline: 2px solid var(--accent-fg);
+  outline-offset: 3px;
+}
+
+.moreLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: auto;
+  padding-top: 1.25rem;
+  color: var(--accent-fg);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.moreLink svg {
+  transition: transform 0.2s ease;
+}
+
+.linked:hover .moreLink svg {
+  transform: translateX(3px);
 }

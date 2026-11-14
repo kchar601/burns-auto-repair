@@ -4,17 +4,17 @@
   "version": "1.1.1",
   "type": "module",
   "scripts": {
-    "dev": "npm run blog:build && npm run careers:build && vite --host 0.0.0.0",
-    "build": "npm run blog:build && npm run careers:build && vite build",
+    "dev": "npm run blog:build && npm run careers:build && npm run services:build && vite --host 0.0.0.0",
+    "build": "npm run blog:build && npm run careers:build && npm run services:build && vite build",
     "blog:build": "node scripts/build-blog.mjs",
     "careers:build": "node scripts/build-careers.mjs",
+    "services:build": "node scripts/build-services.mjs",
     "images:resize": "node scripts/resize-images.mjs",
     "lint": "eslint .",
     "preview": "vite preview --host"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
-    "animate.css": "^4.1.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-router-dom": "^7.9.6",

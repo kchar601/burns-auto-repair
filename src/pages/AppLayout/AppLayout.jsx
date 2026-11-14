@@ -11,7 +11,7 @@ const SERVICE_TAB_SLUGS = [
   "electrical-systems",
 ];
 
-function AppLayout({ theme }) {
+function AppLayout() {
   useScrollManager({
     offset: 96,
     tabsAnchorId: "services-tabs",
@@ -19,13 +19,16 @@ function AppLayout({ theme }) {
   });
 
   return (
-    <div>
-      <AppNav theme={theme} />
-      <main>
-        <Outlet />
-      </main>
-      <AppFooter theme={theme} />
-    </div>
+    <>
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
+      <AppNav />
+      {/* Skip-link target. Each page renders its own <main> right after it. */}
+      <span id="main-content" tabIndex={-1} />
+      <Outlet />
+      <AppFooter />
+    </>
   );
 }
 

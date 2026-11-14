@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { ChevronDownIcon } from "../Icons/Icons";
 import styles from "./SmartStatus.module.css";
 
 const parseTime = (timeStr) => {
@@ -22,6 +23,12 @@ const HOURS = {
     sunday: { open: "8:00", close: "16:00" },
   },
 };
+
+const FULL_HOURS = [
+  { days: "Mon – Fri", repair: "8:00am – 5:00pm", gas: "7:00am – 8:00pm" },
+  { days: "Saturday", repair: "7:00am – 12:00pm", gas: "7:00am – 5:00pm" },
+  { days: "Sunday", repair: "Closed", gas: "8:00am – 4:00pm" },
+];
 
 const formatTo12Hour = (timeStr) => {
   const [hours, minutes] = timeStr.split(":").map(Number);
@@ -63,51 +70,65 @@ const getStatus = (schedule) => {
   };
 };
 
+function StatusRow({ label, status }) {
+  return (
+    <div className={styles.row}>
+      <span
+        className={`${styles.dot} ${status.open ? styles.dotOpen : styles.dotClosed}`}
+        aria-hidden="true"
+      />
+      <span className={styles.label}>{label}</span>
+      <span className={styles.statusMessage}>{status.message}</span>
+    </div>
+  );
+}
+
+// `card` renders the larger boxed version used on the contact page, with the
+// full hours always visible.
 export default function SmartStatus({ card }) {
   const [showHours, setShowHours] = useState(false);
 
   const gasStatus = getStatus(HOURS.gas);
   const mechStatus = getStatus(HOURS.mechanics);
+  const hoursVisible = card || showHours;
 
   return (
-    <div className={`${styles.container} ${card ? styles.card : ""} `}>
-      <div className={styles.row}>
-        <span
-          className={styles.dot}
-          style={{ backgroundColor: mechStatus.open ? "#00B44B" : "#ca0202" }}
-        />
-        <span>Auto Repair</span>
-        <span className={styles.statusMessage}>{mechStatus.message}</span>
-      </div>
+    <div className={`${styles.container} ${card ? styles.card : ""}`}>
+      <StatusRow label="Auto Repair" status={mechStatus} />
+      <StatusRow label="Gas & Pickup" status={gasStatus} />
 
-      <div className={styles.row}>
-        <span
-          className={styles.dot}
-          style={{ backgroundColor: gasStatus.open ? "#00B44B" : "#ca0202" }}
-        />
-        <span>Gas & Pickup</span>
-        <span className={styles.statusMessage}>{gasStatus.message}</span>
-      </div>
+      {!card && (
+        <button
+          type="button"
+          onClick={() => setShowHours(!showHours)}
+          className={`${styles.toggle} ${showHours ? styles.toggleOpen : ""}`}
+          aria-expanded={showHours}
+        >
+          View Full Hours <ChevronDownIcon />
+        </button>
+      )}
 
-      <button
-        onClick={() => setShowHours(!showHours)}
-        className={styles.toggle}
-      >
-        View Full Hours {showHours ? "▲" : "▼"}
-      </button>
-
-      {showHours && (
-        <div className={styles.hours}>
-          <span>Mon – Fri</span>
-          <p>Auto Repair: 8:00am – 5:00pm</p>
-          <p>Gas: 7:00am – 8:00pm</p>
-          <span>Saturday</span>
-          <p>Auto Repair: 7:00am – 12:00pm</p>
-          <p>Gas: 7:00am – 5:00pm</p>
-          <span>Sunday</span>
-          <p>Auto Repair: Closed</p>
-          <p>Gas: 8:00am – 4:00pm</p>
-        </div>
+      {hoursVisible && (
+        <table className={styles.hours}>
+          <thead>
+            <tr>
+              <th scope="col">
+                <span className={styles.srOnly}>Day</span>
+              </th>
+              <th scope="col">Auto Repair</th>
+              <th scope="col">Gas</th>
+            </tr>
+          </thead>
+          <tbody>
+            {FULL_HOURS.map((row) => (
+              <tr key={row.days}>
+                <th scope="row">{row.days}</th>
+                <td>{row.repair}</td>
+                <td>{row.gas}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       )}
     </div>
   );

@@ -1,5 +1,6 @@
 import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
+import { ChevronDownIcon } from "../Icons/Icons";
 import styles from "./TabsCard.module.css";
 
 function TabsCard({ tabs, title, id = "services-tabs" }) {
@@ -73,6 +74,7 @@ function TabsCard({ tabs, title, id = "services-tabs" }) {
               type="button"
               onClick={() => setHash(tab.slug, false)}
               className={`${styles.tab} ${index === activeTab ? styles.activeTab : ""}`}
+              aria-pressed={index === activeTab}
             >
               {tab.title}
             </button>
@@ -95,7 +97,7 @@ function TabsCard({ tabs, title, id = "services-tabs" }) {
             </select>
 
             <span className={styles.selectIcon} aria-hidden="true">
-              <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor" className="icon-svg"><path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"/></svg>
+              <ChevronDownIcon />
             </span>
           </div>
 
@@ -104,7 +106,9 @@ function TabsCard({ tabs, title, id = "services-tabs" }) {
             ref={contentRef}
             style={{ height: contentHeight }}
           >
-            <div ref={contentInnerRef}>{tabs[activeTab]?.content}</div>
+            <div ref={contentInnerRef} className={`prose ${styles.contentInner}`}>
+              {tabs[activeTab]?.content}
+            </div>
           </div>
         </div>
       </section>

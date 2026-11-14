@@ -218,7 +218,7 @@ function Services() {
   const pageTitle = `${titlePrefix} in Newtown, PA | Burns' Auto Repair`;
 
   return (
-    <main className="subPage">
+    <main>
       <Seo
         title={pageTitle}
         description={SERVICES_DESCRIPTION}
@@ -231,6 +231,7 @@ function Services() {
         ]}
       />
       <PageHeader
+        eyebrow="Services"
         title={
           <>
             Old-School Service,{" "}
@@ -241,25 +242,18 @@ function Services() {
           "Whether you drive a classic domestic or a modern import, our team combines advanced diagnostic tools with the honest, hard-working values of a traditional garage."
         }
       />
-      <section className={styles.slantContainer}>
-        <div className={styles.slantImageWrap}>
-          <img
-            className={styles.slantImage}
-            src={serviceInspectionImage}
-            srcSet={`${serviceInspection640} 640w, ${serviceInspection800} 800w, ${serviceInspection1000} 1000w, ${serviceInspectionImage} 1582w`}
-            sizes="(max-width: 1024px) 100vw, 800px"
-            alt="Burns Auto Repair shop exterior"
-            width="1582"
-            height="1001"
-            loading="lazy"
-            decoding="async"
-          />
-        </div>
-
-        <section
-          id="state-inspections-emissions"
-          className={styles.slantContent}
-        >
+      <ValueProp
+        id="state-inspections-emissions"
+        top
+        img={serviceInspectionImage}
+        imgSrcSet={`${serviceInspection640} 640w, ${serviceInspection800} 800w, ${serviceInspection1000} 1000w, ${serviceInspectionImage} 1582w`}
+        imgSizes="(max-width: 900px) 100vw, 50vw"
+        imgWidth="1582"
+        imgHeight="1001"
+        imgAlt="Burns Auto Repair shop exterior"
+      >
+        <div className="prose">
+          <span className="eyebrow">Licensed inspection station</span>
           <h2>PA State Inspections & Emissions</h2>
 
           <p>
@@ -323,8 +317,9 @@ function Services() {
               If your Check Engine Light is on, your vehicle will automatically
               fail emissions.
             </strong>
-            <br />
-            <br />
+          </p>
+
+          <p>
             <em>
               Pro tip: Don't clear the code right before your appointment. The
               system needs time to reset. If the light is on, bring it to us
@@ -332,131 +327,145 @@ function Services() {
             </em>
           </p>
 
-          <div className="checklist-box">
-            <h3>📝 What to Bring</h3>
+          <div className="callout">
+            <h3>What to Bring</h3>
             <ul>
               <li>Valid PA registration</li>
               <li>Valid insurance (physical or digital)</li>
               <li>Wheel lock key (if applicable)</li>
             </ul>
           </div>
-        </section>
+
+          <p>
+            <a href="/services/pa-state-inspection-newtown-pa">
+              Inspection hours, FAQs, and what happens if your car doesn't pass
+              →
+            </a>
+          </p>
+        </div>
+      </ValueProp>
+      <ValueProp
+        id="scheduled-maintenance"
+        alt
+        top
+        img={maintenanceImage}
+        imgSrcSet={`${maintenance640} 640w, ${maintenance800} 800w, ${maintenance1000} 1000w, ${maintenanceImage} 1920w`}
+        imgSizes="(max-width: 900px) 100vw, 50vw"
+        imgWidth="1920"
+        imgHeight="1440"
+        imgAlt="Technician working on a vehicle at Burns Auto Repair"
+        reverse
+      >
+        <div className="prose">
+          <span className="eyebrow">Preventive care</span>
+          <h2>Scheduled Maintenance Services</h2>
+          <p>
+            Every vehicle comes with a maintenance roadmap designed to maximize
+            longevity and reliability. We use professional diagnostic tools to
+            pull the exact factory recommendations for your specific year, make,
+            and model — then apply real-world experience to determine what
+            actually matters.
+          </p>
+
+          <p>No guessing. No blanket schedules. Just data-backed decisions.</p>
+
+          <h3>Common Maintenance Services</h3>
+
+          <ul>
+            <li>
+              <strong>
+                <a href="/services/oil-change-newtown-pa">
+                  Oil & Filter Changes
+                </a>
+              </strong>
+              <ul>
+                <li>
+                  Protects internal engine components and prevents premature
+                  wear.
+                </li>
+              </ul>
+            </li>
+            <li>
+              <strong>Fluid Services</strong>
+              <ul>
+                <li>
+                  Transmission, coolant, brake, and power steering fluids tested
+                  before service is recommended.
+                </li>
+              </ul>
+            </li>
+            <li>
+              <strong>Air & Cabin Filters</strong>
+              <ul>
+                <li>
+                  Keeps engines efficient and passengers breathing clean air.
+                </li>
+              </ul>
+            </li>
+            <li>
+              <strong>Tire Rotations</strong>
+              <ul>
+                <li>Promotes even tire wear and extends tire life.</li>
+              </ul>
+            </li>
+          </ul>
+
+          <h3>The Burns' Approach</h3>
+
+          <p>
+            Many shops treat scheduled maintenance as a checklist. We treat it
+            as a conversation.
+          </p>
+
+          <p>
+            When reviewing your vehicle's service schedule, we break it into two
+            categories:
+          </p>
+
+          <ul>
+            <li>
+              <strong>Essential Services</strong>
+              <ul>
+                <li>
+                  What's required for safety, reliability, and warranty
+                  protection.
+                </li>
+              </ul>
+            </li>
+            <li>
+              <strong>Professional Insight</strong>
+              <ul>
+                <li>
+                  What manufacturers suggest versus what we consistently see in
+                  real-world driving.
+                </li>
+              </ul>
+            </li>
+          </ul>
+
+          <p>
+            If a recommended service isn't necessary yet for your vehicle, we'll
+            tell you. Our goal is long-term trust — not short-term upselling.
+          </p>
+        </div>
+      </ValueProp>
+
+      <section className="section">
+        <div className="container">
+          <header className={styles.sectionHeader}>
+            <span className="eyebrow">Repairs & diagnostics</span>
+            <h2>More Ways We Keep You on the Road</h2>
+          </header>
+          <TabsCard tabs={tabs} />
+        </div>
       </section>
-      <section id="scheduled-maintenance" className={styles.scheduledServices}>
-        <h2 className={styles.maintenanceHeader}>
-          Scheduled Maintenance Services
-        </h2>
-        <ValueProp
-          img={maintenanceImage}
-          imgSrcSet={`${maintenance640} 640w, ${maintenance800} 800w, ${maintenance1000} 1000w, ${maintenanceImage} 1920w`}
-          imgSizes="(max-width: 1150px) 100vw, 50vw"
-          imgWidth="1920"
-          imgHeight="1440"
-          imgAlt="Technician working on a vehicle at Burns Auto Repair"
-          reverse
-        >
-          <div>
-            <p>
-              Every vehicle comes with a maintenance roadmap designed to
-              maximize longevity and reliability. We use professional diagnostic
-              tools to pull the exact factory recommendations for your specific
-              year, make, and model — then apply real-world experience to
-              determine what actually matters.
-            </p>
-
-            <p>
-              No guessing. No blanket schedules. Just data-backed decisions.
-            </p>
-
-            <h3>Common Maintenance Services</h3>
-
-            <ul>
-              <li className={styles.services}>
-                <strong>Oil & Filter Changes</strong>
-                <ul>
-                  <li>
-                    Protects internal engine components and prevents premature
-                    wear.
-                  </li>
-                </ul>
-              </li>
-              <li>
-                <strong>Fluid Services</strong>
-                <ul>
-                  <li>
-                    Transmission, coolant, brake, and power steering fluids
-                    tested before service is recommended.
-                  </li>
-                </ul>
-              </li>
-              <li>
-                <strong>Air & Cabin Filters</strong>
-                <ul>
-                  <li>
-                    Keeps engines efficient and passengers breathing clean air.
-                  </li>
-                </ul>
-              </li>
-              <li>
-                <strong>Tire Rotations</strong>
-                <ul>
-                  <li>Promotes even tire wear and extends tire life.</li>
-                </ul>
-              </li>
-            </ul>
-
-            <h3>The Burns' Approach</h3>
-
-            <p>
-              Many shops treat scheduled maintenance as a checklist. We treat it
-              as a conversation.
-            </p>
-
-            <p>
-              When reviewing your vehicle's service schedule, we break it into
-              two categories:
-            </p>
-
-            <ul>
-              <li>
-                <strong>Essential Services</strong>
-                <ul>
-                  <li>
-                    What's required for safety, reliability, and warranty
-                    protection.
-                  </li>
-                </ul>
-              </li>
-              <li>
-                <strong>Professional Insight</strong>
-                <ul>
-                  <li>
-                    What manufacturers suggest versus what we consistently see
-                    in real-world driving.
-                  </li>
-                </ul>
-              </li>
-            </ul>
-
-            <p>
-              If a recommended service isn't necessary yet for your vehicle,
-              we'll tell you. Our goal is long-term trust — not short-term
-              upselling.
-            </p>
-          </div>
-        </ValueProp>
-      </section>
-
-      <div className={styles.tabsContainer}>
-        <TabsCard tabs={tabs} />
-      </div>
       <CtaBanner
         title={"Not Sure What You Need?"}
         body={
           "We're happy to provide an expert's second opinion on any \"required\" maintenance list you've been given elsewhere."
         }
         ctaText={"Schedule an Appointment Today"}
-        link={"Tel: (215) 968-3791"}
+        link={"tel:+12159683791"}
       />
     </main>
   );

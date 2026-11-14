@@ -28,6 +28,50 @@ export const AUTO_REPAIR_SCHEMA = {
     postalCode: "18940",
     addressCountry: "US",
   },
+  // Coordinates match the map marker on the Contact page.
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: 40.23041,
+    longitude: -74.93777,
+  },
+  hasMap: "https://maps.app.goo.gl/XPAXPgE9K1cnejQG6",
+  areaServed: [
+    "Newtown, PA",
+    "Newtown Township, PA",
+    "Yardley, PA",
+    "Langhorne, PA",
+    "Richboro, PA",
+    "Wrightstown, PA",
+    "Bucks County, PA",
+  ].map((name) => ({ "@type": "Place", name })),
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Auto Repair Services",
+    itemListElement: [
+      {
+        name: "PA State Inspection & Emissions",
+        url: `${SITE_URL}/services/pa-state-inspection-newtown-pa`,
+      },
+      { name: "Oil Change", url: `${SITE_URL}/services/oil-change-newtown-pa` },
+      { name: "Brake & Tire Repair", url: `${SITE_URL}/services#brakes-tires` },
+      {
+        name: "Check Engine Diagnostics",
+        url: `${SITE_URL}/services#check-engine-diagnostics`,
+      },
+      {
+        name: "Steering & Suspension Repair",
+        url: `${SITE_URL}/services#steering-suspension`,
+      },
+      { name: "Auto AC & Heating Repair", url: `${SITE_URL}/services#ac-heating` },
+      {
+        name: "Auto Electrical Repair",
+        url: `${SITE_URL}/services#electrical-systems`,
+      },
+    ].map(({ name, url }) => ({
+      "@type": "Offer",
+      itemOffered: { "@type": "Service", name, url },
+    })),
+  },
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",

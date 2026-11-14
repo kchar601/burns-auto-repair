@@ -1,46 +1,59 @@
 .cta {
-  background-color: var(--accent-600);
-  color: var(--text-50);
-  padding: 1rem;
-  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 48px;
+  padding: 0.7rem 1.4rem;
+  border: 1.5px solid var(--accent);
+  border-radius: var(--radius-sm);
+  background-color: var(--accent);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  text-align: center;
   text-decoration: none;
   cursor: pointer;
-  width: fit-content;
-  font-weight: 600;
-  letter-spacing: 1.3px;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease,
+    transform 0.18s ease;
 }
 
-.cta:hover,
-.cta:active,
-.cta:focus {
-  background-color: var(--accent-700);
-  cursor: pointer;
+.cta:hover {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
 }
 
-.icon:not(.iconEnd) {
-  border: none;
+.cta:active {
+  transform: translateY(1px);
 }
 
-.icon:not(.iconEnd) i,
-.icon:not(.iconEnd) svg {
-  margin-right: 0.5rem;
+.cta svg {
+  font-size: 1rem;
 }
 
-.iconEnd i,
-.iconEnd svg {
-  margin-left: 0.5rem;
+.secondary {
+  background-color: transparent;
+  border-color: var(--border-strong);
+  color: var(--fg);
 }
 
-.cta.altColor {
-  background-color: var(--text-50);
-  color: var(--background-950);
+.secondary:hover {
+  background-color: rgb(255 255 255 / 0.08);
+  border-color: var(--fg);
 }
 
-@media screen and (max-width: 400px) {
-  .cta {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-  }
+.altColor {
+  background-color: var(--fg);
+  border-color: var(--fg);
+  color: var(--bg);
+}
+
+.altColor:hover {
+  background-color: #fff;
+  border-color: #fff;
 }

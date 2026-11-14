@@ -5,7 +5,7 @@ date: "2026-07-14"
 slug: "office-administrator"
 type: "Full-time"
 pay: "Pay based on experience"
-draft: false
+draft: true
 ---
 
 ## Office Administrator — Burns Auto Repair

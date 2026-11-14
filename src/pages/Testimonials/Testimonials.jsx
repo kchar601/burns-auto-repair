@@ -1,8 +1,6 @@
-import React from "react";
 import PageHeader from "./../../components/PageHeader/PageHeader";
 import RatingDisplay from "./../../components/RatingDisplay/RatingDisplay";
 import ReviewList from "./../../components/ReviewList/ReviewList";
-import CtaLink from "./../../components/CtaLink/CtaLink";
 import noBreak from "./../../hooks/noBreak.module.css";
 import Seo from "../../components/Seo/Seo";
 import { buildBreadcrumbSchema } from "../../seo/seoConfig";
@@ -13,7 +11,7 @@ const TESTIMONIALS_DESCRIPTION =
 
 function Testimonials() {
   return (
-    <main className="subPage">
+    <main>
       <Seo
         title={TESTIMONIALS_TITLE}
         description={TESTIMONIALS_DESCRIPTION}
@@ -26,6 +24,7 @@ function Testimonials() {
         ]}
       />
       <PageHeader
+        eyebrow="Reviews"
         title={
           <>
             What Your Neighbors{" "}
@@ -34,8 +33,12 @@ function Testimonials() {
         }
         sub="Don't just take our word for it. With a 5.0 rating across 1,500+ reviews, we are proud to be Newtown's most trusted mechanics."
       />
-      <RatingDisplay />
-      <ReviewList />
+      <section className="section">
+        <div className="container">
+          <RatingDisplay />
+          <ReviewList />
+        </div>
+      </section>
     </main>
   );
 }

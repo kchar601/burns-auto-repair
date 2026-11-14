@@ -53,6 +53,6 @@ If your sticker is coming up, [contact](/contact) Burns Auto Repair to schedule 
 
 #### Relevant Links
 
-* [PA State Inspections & Emissions](/services#state-inspections-emissions)
+* [PA State Inspections & Emissions](/services/pa-state-inspection-newtown-pa)
 * [What to Bring to Your PA State Inspection](/blog/what-to-bring-pa-state-inspection-newtown)
 * [How to Know If Your Car Will Pass PA State Inspection](/blog/will-my-car-pass-pa-state-inspection-newtown)

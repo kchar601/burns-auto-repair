@@ -1,79 +1,71 @@
-.section {
-  padding: 64px 24px;
-  max-width: 1200px;
-  margin: 0 auto;
-  text-align: center;
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.header > div:first-child {
+  max-width: 560px;
 }
 
 .title {
-  font-size: 32px;
-  margin-bottom: 8px;
+  margin-bottom: 0.75rem;
 }
 
-.carouselWrapper {
+.header p {
+  margin: 0;
+}
+
+.headerAside {
   display: flex;
-  flex-direction: column;
-  margin: 16px 0px 0px;
   align-items: center;
-  width: 100%;
+  gap: 1.25rem;
+  flex-shrink: 0;
 }
 
-.swiperContainer {
-  width: calc(100% - 20px);
-  padding: 10px;
-  cursor: pointer;
+.badge {
+  display: block;
+  line-height: 0;
 }
 
-.slide {
-  height: 100%;
-  justify-content: center;
+.badge img {
+  display: block;
+  height: auto;
+  border-radius: 4px;
 }
 
-.card {
-  width: 100%;
-  max-width: 450px;
-  box-sizing: border-box;
-  padding: 1.5rem 3rem;
-  color: var(--background-950);
-  background: var(--primary-50, #fff);
-  border-radius: 16px;
-  text-align: left;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-}
-
-.flexApart {
+.navButtons {
   display: flex;
-  width: 100%;
-  justify-content: space-between;
-}
-
-.cardHeader {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin: 8px 0px;
-  font-size: 1.333rem;
-}
-
-.cardHeader,
-.custName {
-  font-family: "Rambla";
-  font-weight: 700;
-}
-.custName {
-  font-size: 1.2rem;
+  gap: 0.5rem;
 }
 
 .navBtn {
-  border: none;
-  background: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--border-strong);
   border-radius: 50%;
-  width: 40px;
-  height: 40px;
-  font-size: 24px;
+  background-color: transparent;
+  color: var(--fg);
+  font-size: 1.2rem;
   cursor: pointer;
-  flex-shrink: 0;
-  z-index: 10;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease;
+}
+
+.navBtn:hover {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+.swiperContainer {
+  width: 100%;
 }
 
 .swiperContainer :global(.swiper-wrapper) {
@@ -85,25 +77,81 @@
   height: auto;
 }
 
-@media screen and (max-width: 802px) {
-  .section {
-    padding: 64px 0px;
-    max-width: 100%;
-  }
-  .section p {
-    padding: 0 1rem;
-  }
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0;
+  padding: 1.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--surface-2);
+  text-align: left;
 }
 
-@media screen and (max-width: 453px) {
-  .swiper-container .swiper-button-prev,
-  .swiper-container .swiper-button-next {
-    background: none !important;
-    color: black !important;
-  }
+.card blockquote {
+  margin: 0 0 1.5rem;
 }
 
 .stars {
-  font-size: 40px;
-  -webkit-text-stroke: 1px var(--primary-950);
+  display: flex;
+  gap: 3px;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.cardHeader {
+  margin: 0 0 0.5rem;
+  color: var(--fg);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.cardText {
+  display: -webkit-box;
+  margin: 0;
+  overflow: hidden;
+  color: var(--fg-muted);
+  font-size: 0.95rem;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 6;
+  line-clamp: 6;
+}
+
+.meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  color: var(--fg-subtle);
+  font-size: 0.85rem;
+}
+
+.custName {
+  color: var(--fg);
+  font-weight: 600;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+
+@media (max-width: 760px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  .headerAside {
+    justify-content: space-between;
+    width: 100%;
+  }
 }

@@ -1,4 +1,6 @@
+import { Link } from "react-router-dom";
 import CtaLink from "../CtaLink/CtaLink";
+import { PhoneIcon, StarIcon } from "../Icons/Icons";
 import styles from "./HeroSection.module.css";
 import heroImage from "../../assets/shopzoomed.webp";
 import heroImage640 from "../../assets/responsive/shopzoomed-640.webp";
@@ -10,24 +12,29 @@ import bumperImg from "./../../assets/responsive/bumper2bumper-412.webp";
 import confidencePlus from "./../../assets/responsive/confidenceplus-400.webp";
 import shell from "./../../assets/responsive/shell-logo-242.webp";
 
+const TRUST_ITEMS = [
+  {
+    img: aseImg,
+    alt: "ASE Certified logo",
+    label: "ASE Certified Technicians",
+  },
+  {
+    img: bumperImg,
+    alt: "Bumper to Bumper certified parts logo",
+    label: "Certified Parts",
+  },
+  {
+    img: confidencePlus,
+    alt: "Confidence Plus certified service logo",
+    label: "Certified Service",
+  },
+  { img: shell, alt: "Shell gasoline logo", label: "Premium Gasoline" },
+];
+
 function HeroSection() {
   return (
     <>
-      <div className={styles.hero}>
-        <div className={styles.heroOverlay}>
-          <h1>
-            Newtown's Most Trusted{" "}
-            <span className={noBreak.noBreak}>Garage Since 1957</span>
-          </h1>
-          <p>
-            From our family to yours—we don't just fix cars; we keep our
-            neighbors safe on the road. Experience the peace of mind that comes
-            with a mechanic you can actually trust.
-          </p>
-          <span>
-            <CtaLink link="Tel: (215) 968-3791">Schedule Service</CtaLink>
-          </span>
-        </div>
+      <section className={styles.hero}>
         <img
           className={styles.heroImg}
           src={heroImage}
@@ -39,45 +46,57 @@ function HeroSection() {
           loading="eager"
           fetchPriority="high"
         />
-      </div>
-      <div className={styles.banner}>
-        <div>
-          <img
-            src={aseImg}
-            alt="ASE Certified logo"
-            loading="lazy"
-            decoding="async"
-          />
-          <p>ASE Certified Technicians</p>
+        <div className={`container ${styles.heroInner}`}>
+          <div className={styles.heroContent}>
+            <span className={`eyebrow ${styles.eyebrow}`}>
+              Family owned · Newtown, PA
+            </span>
+            <h1>
+              Newtown's Most Trusted{" "}
+              <span className={noBreak.noBreak}>Auto Repair Since 1957</span>
+            </h1>
+            <p className={styles.heroText}>
+              From our family to yours — we don't just fix cars; we keep our
+              neighbors safe on the road. Experience the peace of mind that
+              comes with a mechanic you can actually trust.
+            </p>
+            <div className={styles.actions}>
+              <CtaLink link="tel:+12159683791" icon={<PhoneIcon />}>
+                Schedule Service
+              </CtaLink>
+              <CtaLink link="/services" variant="secondary">
+                View Services
+              </CtaLink>
+            </div>
+            <Link className={styles.rating} to="/testimonials">
+              <span className={styles.ratingStars} aria-hidden="true">
+                <StarIcon />
+                <StarIcon />
+                <StarIcon />
+                <StarIcon />
+                <StarIcon />
+              </span>
+              <span>
+                <strong>5.0</strong> from 1,500+ verified reviews
+              </span>
+            </Link>
+          </div>
         </div>
-        <div>
-          <img
-            src={bumperImg}
-            alt="Bumper to Bumper certified parts logo"
-            loading="lazy"
-            decoding="async"
-          />
-          <p>Certified Parts</p>
-        </div>
-        <div>
-          <img
-            src={confidencePlus}
-            alt="Confidence Plus certified service logo"
-            loading="lazy"
-            decoding="async"
-          />
-          <p>Certified Service</p>
-        </div>
-        <div>
-          <img
-            src={shell}
-            alt="Shell gasoline logo"
-            loading="lazy"
-            decoding="async"
-          />
-          <p>Premium Gasoline</p>
-        </div>
-      </div>
+      </section>
+
+      <section
+        className={styles.trust}
+        aria-label="Certifications and partners"
+      >
+        <ul className={`container ${styles.trustList}`}>
+          {TRUST_ITEMS.map(({ img, alt, label }) => (
+            <li key={label} className={styles.trustItem}>
+              <img src={img} alt={alt} loading="lazy" decoding="async" />
+              <span>{label}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
     </>
   );
 }

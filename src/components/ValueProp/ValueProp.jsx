@@ -1,5 +1,8 @@
 import styles from "./ValueProp.module.css";
 
+// Two-column media + text block. `reverse` puts the text first on desktop.
+// `alt` gives the section the alternate surface background, `top` aligns the
+// media to the top of a long text column instead of centering it.
 function ValueProp({
   img,
   imgAlt = "",
@@ -10,17 +13,17 @@ function ValueProp({
   iframe,
   children,
   reverse,
+  alt,
+  top,
   mediaClassName,
-  paddingBottom,
-  lowPaddingOnSmallScreen,
+  id,
 }) {
-  // Choose the media: prefer iframe when provided and no img is passed
   const media =
     iframe && !img ? (
-      <div className={`${styles.imageColumn} ${styles.iframe}`}>{iframe}</div>
+      <div className={`${styles.media} ${styles.iframe}`}>{iframe}</div>
     ) : img ? (
       <img
-        className={`${styles.imageColumn} ${mediaClassName ? mediaClassName : ""}`}
+        className={`${styles.media} ${styles.image} ${mediaClassName || ""}`}
         src={img}
         srcSet={imgSrcSet}
         sizes={imgSizes}
@@ -32,23 +35,15 @@ function ValueProp({
       />
     ) : null;
 
-  if (reverse)
-    return (
-      <div
-        className={`${styles.container} ${styles.reverse} ${paddingBottom ? styles.paddingBottom : ""} ${lowPaddingOnSmallScreen ? styles.lowPaddingTop : ""}`}
-      >
-        <div className={styles.textColumn}>{children}</div>
-        {media}
-      </div>
-    );
-
   return (
-    <div
-      className={`${styles.container} ${paddingBottom ? styles.paddingBottom : ""}`}
-    >
-      {media}
-      <div className={styles.textColumn}>{children}</div>
-    </div>
+    <section id={id} className={`section ${alt ? "section-alt" : ""}`}>
+      <div
+        className={`container ${styles.container} ${reverse ? styles.reverse : ""} ${top ? styles.top : ""}`}
+      >
+        {media}
+        <div className={styles.textColumn}>{children}</div>
+      </div>
+    </section>
   );
 }
 

@@ -90,7 +90,7 @@ For example:
 * Emissions system problems can cause inspection failures.
 * Engine performance issues can worsen over time.
 
-Drivers in Pennsylvania should be especially aware that certain check engine light issues can cause a vehicle to fail [emissions testing](/services#state-inspections-emissions).
+Drivers in Pennsylvania should be especially aware that certain check engine light issues can cause a vehicle to fail [emissions testing](/services/pa-state-inspection-newtown-pa).
 
 ### Professional Check Engine Light Diagnostics
 
@@ -121,4 +121,4 @@ Don't wait for a small problem to become a major repair.
 #### Relevant Links
 
 * [Check Engine Diagnostics](/services#check-engine-diagnostics)
-* [PA State Inspections & Emissions](/services#state-inspections-emissions)
+* [PA State Inspections & Emissions](/services/pa-state-inspection-newtown-pa)

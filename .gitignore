@@ -92,6 +92,7 @@ out
 dist
 public/blog/
 public/careers/
+public/services/
 
 # Gatsby files
 .cache/

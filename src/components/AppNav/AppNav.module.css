@@ -1,329 +1,163 @@
-.textVariant {
-  color: var(--text-50);
-}
-
 .navbar {
-  background-color: var(--primary-800);
-}
-
-.footbar {
-  background-color: var(--primary-900);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: rgb(15 15 13 / 0.88);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
 
 .navbarInner {
-  display: grid;
-  margin: 0 auto;
-  grid-template-columns: 1fr 2fr 1fr;
-  max-width: 70%;
-}
-
-.footbar {
-  padding: 2rem 0 0;
-}
-
-.footbar * li,
-.footbar * a {
-  color: var(--text-50);
-}
-
-.footbarInner {
-  display: grid;
-  grid-template-columns: 1.4fr 0.6fr 1.1fr 1fr;
-  margin: 0 auto;
-  max-width: 70%;
-}
-
-a {
-  color: var(--text-50);
-}
-.footbar * a:hover,
-.footbar * a:focus,
-.footbar * a:active {
-  color: var(--primary-300);
-  text-decoration: underline;
-}
-
-.logoColumn {
   display: flex;
-  flex-direction: column;
-}
-
-.logoColumn > .logoContainer {
-  margin: auto 0;
-}
-
-.logoContainer {
-  display: flex;
-  width: fit-content;
-  margin: auto;
   align-items: center;
-  padding: 1rem 0;
-  justify-content: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: var(--nav-h);
 }
 
-.logoContainerFooter {
-  display: block;
-  margin: 0 auto;
-  padding: 0;
+.logoLink {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
 }
 
 .logo {
   display: block;
-  height: 60px;
   width: auto;
-  max-width: 100%;
-  margin: auto;
-  object-fit: contain;
+  height: 46px;
+}
+
+.menu {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
 }
 
 .links {
   display: flex;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  justify-content: space-around;
-}
-
-.links li {
-  align-content: center;
-}
-.links li * {
-  text-decoration: none;
-}
-.navbar * .links li a {
-  position: relative;
-  padding-bottom: 0.25rem;
-  background: linear-gradient(
-      to right,
-      var(--accent-600) 0%,
-      var(--accent-600) 100%
-    )
-    bottom left no-repeat;
-  background-size: 0% 3px;
-  transition: background-size 0.5s ease;
-}
-.navbar * .links li a.active {
-  background-size: 100% 3px;
-}
-.navbar * .links li a:hover,
-.navbar * .links li a:focus,
-.navbar * .links li a:active {
-  color: var(--primary-200);
-}
-
-.linksVert {
-  flex-direction: column;
-  margin: 0 auto;
-  padding-right: 8px;
-}
-.linksVert *:not(h5) {
-  margin: 0.5rem 0 0;
-  overflow-wrap: normal;
-}
-h5:has(+ .linksVert) {
-  margin: 0;
-}
-
-.copywrite {
-  display: flex;
-  flex-direction: column;
-  flex-wrap: wrap;
-  align-content: center;
-  justify-content: center;
-  padding: 2rem 0rem 1rem;
-  border-top: 1px var(--text-200) solid;
-  max-width: 60%;
-  margin: 2rem auto 0;
-}
-
-.socialsInner{
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 0.5rem;
-}
-
-.socials * .socialLink {
-  display: inline-flex;
   align-items: center;
-  justify-content: center;
-  min-height: 36px;
-  border-radius: 100%;
-  padding: 0.2rem 0.4rem 0.6rem;
-  background-color: var(--accent-600);
-  font-weight: 700;
-  color: var(--text-50);
-  background-color: var(--accent-600);
-  width: fit-content;
-  border-radius: 50%;
-  aspect-ratio: 1;
-  margin-right: 1rem;
-  font-size: 22px;
+  gap: clamp(0.25rem, 1.2vw, 1rem);
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
 }
 
-.socials * .socialLink:hover,
-.socials * .socialLink:focus,
-.socials * .socialLink:active {
-  color: var(--text-50);
-  background-color: var(--accent-700);
+.link {
+  position: relative;
+  display: block;
+  padding: 0.5rem 0.75rem;
+  color: var(--fg-muted);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.18s ease;
 }
 
-.socials * a i,
-.socials * a svg {
-  width: 1.6rem;
-  height: 1.6rem;
-  fill: currentColor;
+.link::after {
+  content: "";
+  position: absolute;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: 0.15rem;
+  height: 2px;
+  background-color: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.link:hover,
+.active {
+  color: var(--fg);
+}
+
+.active::after {
+  transform: scaleX(1);
+}
+
+.cta {
   flex-shrink: 0;
 }
 
-.socialsInner {
-  display: flex;
-}
-
-.noMargin {
-  margin: 0;
+.cta a {
+  min-height: 44px;
+  padding-block: 0.55rem;
 }
 
 .hamburger {
   display: none;
-  background-color: transparent;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-right: -0.5rem;
+  padding: 0;
   border: none;
-  color: var(--text-50);
-  font-size: 1rem;
-  margin-right: 16px;
+  border-radius: var(--radius-sm);
+  background-color: transparent;
+  color: var(--fg);
+  font-size: 1.6rem;
   cursor: pointer;
 }
-.hamburger > i,
-.hamburger > svg {
-  font-size: 2rem;
-  width: 2rem;
-  height: 2rem;
-}
 
-.logoAndHours {
-  display: flex;
-  flex-direction: column;
-}
-
-@media (max-width: 1300px) {
-  .navbarInner {
-    max-width: 100%;
-  }
-}
-
-@media (max-width: 1150px) {
-  .footbarInner {
-    max-width: 100%;
-  }
-}
-
-@media (max-width: 800px) {
-}
-
-@media only screen and (max-width: 750px) {
-  .navbar {
-    display: block;
-  }
-
-  .navbarInner {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  ul {
-    flex-direction: column;
-    gap: 8px;
-    margin: 0px;
-    margin-bottom: 8px;
-    width: fit-content;
-  }
-
-  .toggleHide {
-    display: none;
-  }
-
-  .hide {
-    display: none;
-  }
-
+@media (max-width: 860px) {
   .hamburger {
-    display: block;
-    width: fit-content;
-    justify-self: end;
+    display: inline-flex;
   }
 
-  .navLinks {
-    z-index: 10;
-    background-color: var(--primary-700);
+  .menu {
     position: absolute;
-    top: 92px;
-    width: 100vw;
-    padding: 2rem 0;
-    font-size: 1.333rem;
-  }
-  .navLinks li {
-    padding: 8px;
-    margin: auto;
-  }
-
-  .footbarInner {
-    display: grid;
-    /* Create 2 columns for the middle row to share */
-    grid-template-columns: 1fr 1fr;
-    /* Remove named areas and let the children flow naturally */
-    grid-template-areas: none;
-    gap: 2rem 1rem; /* 2rem vertical gap, 1rem horizontal gap */
-    width: 100%;
-    max-width: 100%;
-    padding: 0 1rem;
-    box-sizing: border-box;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+    padding: 0.75rem var(--gutter) 1.5rem;
+    background-color: var(--surface-1);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition:
+      opacity 0.2s ease,
+      transform 0.2s ease,
+      visibility 0.2s;
   }
 
-  /* 1. Make the First Item (Logo) span the full top row */
-  .footbarInner > *:nth-child(1) {
-    grid-column: 1 / -1; /* Spans from start to end */
-    justify-self: center; /* Centers the element horizontally */
-    text-align: center;
+  .menuOpen {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
   }
 
-  /* 2. Middle items (Links) will naturally fill the 2 columns (1fr 1fr) */
-  /* We just need to align their text properly */
-  .linksVert {
-    padding-right: 0; /* Remove desktop padding */
-    align-items: center; /* Center align the flex items */
-    text-align: center;
-  }
-
-  /* Reset the h5 margin so it centers correctly above the links */
-  h5:has(+ .linksVert) {
+  .links {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
     margin: 0;
-    text-align: center;
   }
 
-  /* 3. Make the Last Item (Socials) span the full bottom row */
-  .footbarInner > *:nth-child(4) {
-    grid-column: 1 / -1; /* Spans from start to end */
-    justify-self: center;
-    width: 100%; /* Ensure flex contents inside have room */
+  .link {
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 1.05rem;
   }
 
-  /* Ensure social icons center nicely */
-  .socialsInner {
-    justify-content: center;
+  .link::after {
+    display: none;
   }
 
-  .logo {
-    width: auto;
-    margin: auto;
+  .active {
+    color: var(--accent-fg);
   }
-}
 
-.callingCard {
-  display: block;
-  margin: 16px auto;
-  text-decoration: none;
-}
-.callingCard:hover,
-.callingCard:active,
-.callingCard:focus {
-  text-decoration: underline;
+  .cta a {
+    width: 100%;
+    min-height: 48px;
+  }
 }

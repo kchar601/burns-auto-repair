@@ -8,6 +8,12 @@ export function useScrollManager({
   behavior = "smooth",
 } = {}) {
   const { pathname, hash } = useRouterLocation();
+  if (
+    typeof window !== "undefined" &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches
+  ) {
+    behavior = "auto";
+  }
   const tabSet = useMemo(() => new Set(tabSlugs), [tabSlugs]);
   const prevPathRef = useRef(pathname);
 

@@ -20,6 +20,7 @@ import {
   formatDisplayDate,
   parseFrontMatter,
   relativePath,
+  normalizeHeadingLevels,
   renderMarkdown,
   renderPage,
   requiredDate,
@@ -28,6 +29,7 @@ import {
   slugify,
 } from "./lib/shared.mjs";
 import { loadJobs } from "./build-careers.mjs";
+import { loadServicePages } from "./build-services.mjs";
 
 const CONTENT_DIR = path.join(ROOT_DIR, "content", "blog");
 const BLOG_OUTPUT_DIR = path.join(PUBLIC_DIR, "blog");
@@ -59,6 +61,7 @@ async function main() {
   const visiblePosts = posts.filter((post) => !post.draft || INCLUDE_DRAFTS);
   const sitemapPosts = posts.filter((post) => !post.draft);
   const sitemapJobs = (await loadJobs()).filter((job) => !job.draft);
+  const sitemapServices = (await loadServicePages()).filter((page) => !page.draft);
 
   await fs.rm(BLOG_OUTPUT_DIR, { recursive: true, force: true });
   await fs.mkdir(BLOG_OUTPUT_DIR, { recursive: true });
@@ -81,7 +84,7 @@ async function main() {
 
   await fs.writeFile(
     path.join(PUBLIC_DIR, "sitemap.xml"),
-    renderSitemap(sitemapPosts, sitemapJobs),
+    renderSitemap(sitemapPosts, sitemapJobs, sitemapServices),
   );
 
   const draftNote = INCLUDE_DRAFTS ? " including drafts" : "";
@@ -134,7 +137,7 @@ function parsePost(source, filePath) {
 
   const tags = Array.isArray(data.tags) ? data.tags.map(String).filter(Boolean) : [];
   const image = data.image ? toPostAssetUrl(data.image, slug) : DEFAULT_OG_IMAGE;
-  const bodyHtml = renderMarkdown(markdown);
+  const bodyHtml = renderMarkdown(normalizeHeadingLevels(markdown));
   const wordCount = markdown.split(/\s+/).filter(Boolean).length;
 
   return {
@@ -289,9 +292,15 @@ function renderBlogPost(post) {
   });
 }
 
-function renderSitemap(posts, jobs) {
+function renderSitemap(posts, jobs, servicePages) {
   const urls = [
     ...BASE_PAGES,
+    ...servicePages.map((page) => ({
+      path: page.canonicalPath,
+      changefreq: "monthly",
+      priority: "0.9",
+      lastmod: page.updated,
+    })),
     ...posts.map((post) => ({
       path: post.canonicalPath,
       changefreq: "monthly",

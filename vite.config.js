@@ -16,10 +16,14 @@ function staticContentRoutes() {
 function rewriteStaticContentRequest(request, _response, next) {
   const [pathname, query = ""] = request.url.split("?");
   const match = pathname.match(/^\/(blog|careers)(?:\/([^/.]+))?\/?$/);
+  // Only nested service slugs are static; /services itself is the React page.
+  const serviceMatch = pathname.match(/^\/services\/([^/.]+)\/?$/);
 
   if (match) {
     const dir = match[2] ? `/${match[1]}/${match[2]}` : `/${match[1]}`;
     request.url = withQuery(`${dir}/index.html`, query);
+  } else if (serviceMatch) {
+    request.url = withQuery(`/services/${serviceMatch[1]}/index.html`, query);
   }
 
   next();

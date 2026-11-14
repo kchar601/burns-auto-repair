@@ -19,7 +19,7 @@ The good news is that a PA state inspection doesn't require a lot of paperwork. 
 
 ### What You Need to Bring
 
-Pennsylvania keeps the requirements straightforward. When you arrive for your [state inspection](/services#state-inspections-emissions), you'll need:
+Pennsylvania keeps the requirements straightforward. When you arrive for your [state inspection](/services/pa-state-inspection-newtown-pa), you'll need:
 
 * **Your vehicle.** The inspection is performed on the car itself, so it needs to be drivable and brought in person.
 * **Your current vehicle registration.** Inspectors are required to verify that the registration matches the vehicle being inspected. Make sure it hasn't expired.
@@ -49,7 +49,7 @@ Yes. The safety portion of a PA inspection covers a range of components beyond j
 
 If any of these components don't meet PennDOT standards, the vehicle will receive a rejection sticker rather than a passing sticker. You'll then have a set period of time to have the issues repaired and return for a re-inspection.
 
-If you're unsure whether your vehicle will pass, it can be worth scheduling a general [vehicle inspection](/services#state-inspections-emissions) beforehand to catch any potential problems ahead of time.
+If you're unsure whether your vehicle will pass, it can be worth scheduling a general [vehicle inspection](/services/pa-state-inspection-newtown-pa) beforehand to catch any potential problems ahead of time.
 
 ### When Does My Vehicle Need to Be Inspected?
 
@@ -67,6 +67,6 @@ We're open for auto repair **Monday through Friday from 8:00am to 5:00pm** and *
 
 #### Relevant Links
 
-* [PA State Inspections & Emissions](/services#state-inspections-emissions)
+* [PA State Inspections & Emissions](/services/pa-state-inspection-newtown-pa)
 * [What To Do When Your Check Engine Light Comes On](/blog/what-to-do-when-your-check-engine-light-comes-on)
 * [Check Engine Light Diagnostics](/services#check-engine-diagnostics)
