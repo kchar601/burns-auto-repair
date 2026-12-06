@@ -1,0 +1,21 @@
+name: Weekly rebuild for scheduled blog posts
+
+on:
+  schedule:
+    # 10:00 UTC = 5am EST / 6am EDT on Mondays; must be after midnight New York time.
+    - cron: "0 10 * * 1"
+  workflow_dispatch:
+
+jobs:
+  trigger-vercel-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Vercel deploy hook
+        env:
+          DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$DEPLOY_HOOK_URL" ]; then
+            echo "::error::VERCEL_DEPLOY_HOOK_URL secret is not set."
+            exit 1
+          fi
+          curl --fail --silent --show-error -X POST "$DEPLOY_HOOK_URL"

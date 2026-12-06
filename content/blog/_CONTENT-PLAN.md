@@ -40,9 +40,9 @@ Each month gets one post from each lane:
 
 ---
 
-## Month 1 — Dec 2 – Dec 23, 2026
+## Month 1 — Dec 7 – Dec 28, 2026 (Mondays)
 
-### 1. What Happens If Your Car Fails PA State Inspection? — publish Dec 2
+### 1. What Happens If Your Car Fails PA State Inspection? — publish Mon Dec 7
 - **Lane:** Inspection
 - **Target query:** "failed pa inspection", "what happens if you fail inspection in pa"
 - **Supports:** `/services/pa-state-inspection-newtown-pa`
@@ -56,7 +56,7 @@ Each month gets one post from each lane:
   - How Burns handles it: explains what failed and the options, repairs in-house
 - **Link out to:** will-my-car-pass, what-does-pa-emissions-test-check, check-engine-light
 
-### 2. Synthetic vs. Conventional Oil: Which Does Your Car Need? — publish Dec 9
+### 2. Synthetic vs. Conventional Oil: Which Does Your Car Need? — publish Mon Dec 14
 - **Lane:** Oil / maintenance
 - **Target query:** "synthetic vs conventional oil", "does my car need synthetic oil"
 - **Supports:** `/services/oil-change-newtown-pa`
@@ -70,7 +70,7 @@ Each month gets one post from each lane:
   - Cost difference, without stating Burns prices unless you want to
 - **Link out to:** how-often-should-you-change-your-oil
 
-### 3. Is Your Car Battery Ready for Winter? Signs It's Time to Replace It — publish Dec 16
+### 3. Is Your Car Battery Ready for Winter? Signs It's Time to Replace It — publish Mon Dec 21
 - **Lane:** Seasonal repair
 - **Target query:** "car battery cold weather", "signs your car battery is dying"
 - **Supports:** `/services#electrical-systems`
@@ -83,7 +83,7 @@ Each month gets one post from each lane:
   - Inspection tie-in: a dead or replaced battery resets emissions readiness monitors, so don't book inspection the same day. Link to the emissions post
 - **Link out to:** what-does-pa-emissions-test-check, inspection page
 
-### 4. How to Choose an Auto Repair Shop You Can Trust — publish Dec 23
+### 4. How to Choose an Auto Repair Shop You Can Trust — publish Mon Dec 28
 - **Lane:** Trust / local
 - **Target query:** "auto repair newtown pa", "how to find a trustworthy mechanic"
 - **Supports:** `/` (homepage), `/about`, `/testimonials`
@@ -98,30 +98,30 @@ Each month gets one post from each lane:
 
 ---
 
-## Month 2 — Dec 30, 2026 – Jan 20, 2027
+## Month 2 — Jan 4 – Jan 25, 2027 (Mondays)
 
-### 5. Car Heater Blowing Cold Air? Common Causes — publish Dec 30
+### 5. Car Heater Blowing Cold Air? Common Causes — publish Mon Jan 4
 - **Lane:** Seasonal repair
 - **Target query:** "car heater blowing cold air"
 - **Supports:** `/services#ac-heating`
 - **Slug:** `car-heater-blowing-cold-air`
 - **Outline:** low coolant, thermostat stuck open, heater core, blend door / blower motor, when it's urgent (overheating, sweet smell, foggy windows)
 
-### 6. Oil Change Light On? How Far Can You Safely Drive? — publish Jan 6
+### 6. Oil Change Light On? How Far Can You Safely Drive? — publish Mon Jan 11
 - **Lane:** Oil / maintenance
 - **Target query:** "oil change light on how long can i drive"
 - **Supports:** `/services/oil-change-newtown-pa`
 - **Slug:** `oil-change-light-how-far-can-you-drive`
 - **Outline:** oil life monitor vs. low oil pressure warning (very different!), how the % reminder works, what to do today, resetting the light
 
-### 7. Why Your Car Isn't Ready for Emissions Testing — publish Jan 13
+### 7. Why Your Car Isn't Ready for Emissions Testing — publish Mon Jan 18
 - **Lane:** Inspection
 - **Target query:** "readiness monitors not ready pa emissions", "car not ready for emissions test"
 - **Supports:** `/services/pa-state-inspection-newtown-pa`
 - **Slug:** `car-not-ready-for-emissions-test-pa`
 - **Outline:** what readiness monitors are, common causes (battery replaced, codes cleared, recent repair), how much driving it takes (varies; avoid promising a number), why clearing the code before inspection backfires
 
-### 8. Winter Tire Pressure: Why Your TPMS Light Comes On When It's Cold — publish Jan 20
+### 8. Winter Tire Pressure: Why Your TPMS Light Comes On When It's Cold — publish Mon Jan 25
 - **Lane:** Seasonal repair
 - **Target query:** "tire pressure light cold weather"
 - **Supports:** `/services#brakes-tires`
@@ -132,30 +132,30 @@ Each month gets one post from each lane:
 
 ---
 
-## Month 3 — Jan 27 – Feb 17, 2027
+## Month 3 — Feb 1 – Feb 22, 2027 (Mondays)
 
-### 9. Moving to Pennsylvania? How to Get Your Car Registered and Inspected — publish Jan 27
+### 9. Moving to Pennsylvania? How to Get Your Car Registered and Inspected — publish Mon Feb 1
 - **Lane:** Inspection
 - **Target query:** "new pa resident car inspection", "moving to pa from nj car registration"
 - **Supports:** `/services/pa-state-inspection-newtown-pa`
 - **Slug:** `moving-to-pennsylvania-car-inspection`
 - **Outline:** order of steps (title/registration, insurance, then inspection), timelines (**Verify** the PennDOT deadline for new residents), what to bring, NJ vs PA differences. Link to the PA vs NJ post. Strong fit for Newtown with NJ just across the river.
 
-### 10. Will Using an Independent Shop Void My Car's Warranty? — publish Feb 3
+### 10. Will Using an Independent Shop Void My Car's Warranty? — publish Mon Feb 8
 - **Lane:** Trust / local
 - **Target query:** "does independent shop void warranty"
 - **Supports:** homepage, `/services#scheduled-maintenance`
 - **Slug:** `independent-shop-void-car-warranty`
 - **Outline:** short answer: no, under the federal Magnuson-Moss Warranty Act (**Verify** wording against the FTC page), keep your records, use the right fluids and parts, how Burns pulls factory schedules for your exact vehicle
 
-### 11. Pothole Damage: Signs Your Alignment or Suspension Needs Attention — publish Feb 10
+### 11. Pothole Damage: Signs Your Alignment or Suspension Needs Attention — publish Mon Feb 15
 - **Lane:** Seasonal repair
 - **Target query:** "pothole damage car signs"
 - **Supports:** `/services#steering-suspension`
 - **Slug:** `pothole-damage-alignment-suspension-signs`
 - **Outline:** pulling, off-center steering wheel, vibration, clunks, uneven tire wear, bent wheel or bulging sidewall (also an inspection fail)
 
-### 12. How to Get a Second Opinion on a Car Repair Estimate — publish Feb 17
+### 12. How to Get a Second Opinion on a Car Repair Estimate — publish Mon Feb 22
 - **Lane:** Trust / local
 - **Target query:** "second opinion car repair"
 - **Supports:** `/services`, homepage

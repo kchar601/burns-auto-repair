@@ -35,6 +35,9 @@ const CONTENT_DIR = path.join(ROOT_DIR, "content", "blog");
 const BLOG_OUTPUT_DIR = path.join(PUBLIC_DIR, "blog");
 const BLOG_CSS_SOURCE = path.join(CONTENT_DIR, "blog.css");
 const INCLUDE_DRAFTS = process.env.BLOG_INCLUDE_DRAFTS === "1";
+const TODAY = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(
+  new Date(),
+);
 
 const BASE_PAGES = [
   { path: "/", changefreq: "weekly", priority: "1.0" },
@@ -58,8 +61,10 @@ async function main() {
   assertInside(PUBLIC_DIR, BLOG_OUTPUT_DIR);
 
   const posts = await loadPosts();
-  const visiblePosts = posts.filter((post) => !post.draft || INCLUDE_DRAFTS);
-  const sitemapPosts = posts.filter((post) => !post.draft);
+  const builtPosts = posts.filter((post) => !post.draft || INCLUDE_DRAFTS);
+  const publishedPosts = posts.filter((post) => !post.draft && !post.scheduled);
+  const indexPosts = INCLUDE_DRAFTS ? builtPosts : publishedPosts;
+  const scheduledCount = posts.filter((post) => !post.draft && post.scheduled).length;
   const sitemapJobs = (await loadJobs()).filter((job) => !job.draft);
   const sitemapServices = (await loadServicePages()).filter((page) => !page.draft);
 
@@ -67,14 +72,14 @@ async function main() {
   await fs.mkdir(BLOG_OUTPUT_DIR, { recursive: true });
   await fs.copyFile(BLOG_CSS_SOURCE, path.join(BLOG_OUTPUT_DIR, "blog.css"));
   await fs.copyFile(LOGO_SOURCE, path.join(BLOG_OUTPUT_DIR, LOGO_FILENAME));
-  await fs.writeFile(path.join(BLOG_OUTPUT_DIR, "feed.xml"), renderFeed(sitemapPosts));
+  await fs.writeFile(path.join(BLOG_OUTPUT_DIR, "feed.xml"), renderFeed(publishedPosts));
   await fs.writeFile(
     path.join(BLOG_OUTPUT_DIR, "index.html"),
-    renderBlogIndex(visiblePosts),
+    renderBlogIndex(indexPosts),
   );
 
   await Promise.all(
-    visiblePosts.map(async (post) => {
+    builtPosts.map(async (post) => {
       const outputDir = path.join(BLOG_OUTPUT_DIR, post.slug);
       assertInside(BLOG_OUTPUT_DIR, outputDir);
       await fs.mkdir(outputDir, { recursive: true });
@@ -84,11 +89,16 @@ async function main() {
 
   await fs.writeFile(
     path.join(PUBLIC_DIR, "sitemap.xml"),
-    renderSitemap(sitemapPosts, sitemapJobs, sitemapServices),
+    renderSitemap(publishedPosts, sitemapJobs, sitemapServices),
   );
 
   const draftNote = INCLUDE_DRAFTS ? " including drafts" : "";
-  console.log(`Built static blog with ${visiblePosts.length} post(s)${draftNote}.`);
+  const scheduledNote = scheduledCount
+    ? ` ${scheduledCount} scheduled post(s) dated after ${TODAY} are built but unlisted.`
+    : "";
+  console.log(
+    `Built static blog with ${builtPosts.length} post(s)${draftNote}.${scheduledNote}`,
+  );
 }
 
 async function loadPosts() {
@@ -153,6 +163,7 @@ function parsePost(source, filePath) {
     image,
     bodyHtml,
     draft: data.draft === true,
+    scheduled: date > TODAY,
     canonicalPath: `/blog/${slug}`,
     url: toAbsoluteUrl(`/blog/${slug}`),
     readTime: `${Math.max(1, Math.ceil(wordCount / 220))} min read`,
@@ -184,7 +195,7 @@ function renderBlogIndex(posts) {
           "Maintenance tips, repair guidance, and local auto care articles from Burns' Auto Repair.",
         publisher: schemaPublisher(),
         blogPost: posts
-          .filter((post) => !post.draft)
+          .filter((post) => !post.draft && !post.scheduled)
           .map((post) => ({
             "@type": "BlogPosting",
             headline: post.title,
@@ -215,7 +226,11 @@ function renderPostCard(post) {
   const tags = post.tags.length
     ? `<div class="tag-row">${post.tags.map((tag) => `<span>${escapeHtml(tag)}</span>`).join("")}</div>`
     : "";
-  const draftBadge = post.draft ? '<span class="draft-badge">Draft</span>' : "";
+  const draftBadge = post.draft
+    ? '<span class="draft-badge">Draft</span>'
+    : post.scheduled
+      ? '<span class="draft-badge">Scheduled</span>'
+      : "";
 
   return `
     <article class="post-card">
@@ -234,7 +249,7 @@ function renderBlogPost(post) {
     canonicalPath: post.canonicalPath,
     ogType: "article",
     imageUrl: post.image,
-    noindex: post.draft,
+    noindex: post.draft || post.scheduled,
     structuredData: [
       {
         "@context": "https://schema.org",
