@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { SITE_NAME, toAbsoluteUrl } from "../src/seo/seoConfig.js";
+import { AUTO_REPAIR_ID, SITE_NAME, toAbsoluteUrl } from "../src/seo/seoConfig.js";
 import {
   PHONE_DISPLAY,
   PHONE_HREF,
@@ -126,21 +126,8 @@ function renderServicePage(page) {
       description: page.description,
       url: page.url,
       areaServed: SERVICE_AREA.map((name) => ({ "@type": "Place", name })),
-      provider: {
-        "@type": "AutoRepair",
-        "@id": `${toAbsoluteUrl("/")}#autorepair`,
-        name: SITE_NAME,
-        url: toAbsoluteUrl("/"),
-        telephone: PHONE_HREF.replace("tel:", ""),
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: SHOP_ADDRESS.street,
-          addressLocality: SHOP_ADDRESS.city,
-          addressRegion: SHOP_ADDRESS.region,
-          postalCode: SHOP_ADDRESS.postalCode,
-          addressCountry: "US",
-        },
-      },
+      // The full AutoRepair entity is output on every page by renderPage().
+      provider: { "@id": AUTO_REPAIR_ID },
     },
     breadcrumbSchema([
       { name: "Home", path: "/" },

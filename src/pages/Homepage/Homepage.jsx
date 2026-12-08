@@ -11,10 +11,7 @@ import styles from "../../components/ValueProp/ValueProp.module.css";
 import ServiceCard from "../../components/ServiceCard/ServiceCard";
 import CtaBanner from "../../components/CtaBanner/CtaBanner";
 import Seo from "../../components/Seo/Seo";
-import {
-  AUTO_REPAIR_SCHEMA,
-  buildBreadcrumbSchema,
-} from "../../seo/seoConfig";
+import { buildBreadcrumbSchema } from "../../seo/seoConfig";
 
 const TestimonialsCarousel = lazy(
   () => import("../../components/TestimonialsCarousel/TestimonialsCarousel")
@@ -67,10 +64,7 @@ function Homepage() {
         title={HOME_TITLE}
         description={HOME_DESCRIPTION}
         canonicalPath="/"
-        structuredData={[
-          AUTO_REPAIR_SCHEMA,
-          buildBreadcrumbSchema([{ name: "Home", path: "/" }]),
-        ]}
+        structuredData={[buildBreadcrumbSchema([{ name: "Home", path: "/" }])]}
       />
       <HeroSection />
       <FeaturedServices

@@ -48,10 +48,13 @@ function HeroSection() {
         />
         <div className={`container ${styles.heroInner}`}>
           <div className={styles.heroContent}>
-            <span className={`eyebrow ${styles.eyebrow}`}>
-              Family owned · Newtown, PA
-            </span>
+            {/* The label is part of the H1 so the page's main heading names
+                the business and town (branded search). It keeps its small
+                eyebrow styling. */}
             <h1>
+              <span className={`eyebrow ${styles.eyebrow}`}>
+                Burns Auto Repair · Family owned · Newtown, PA
+              </span>{" "}
               Newtown's Most Trusted{" "}
               <span className={noBreak.noBreak}>Auto Repair Since 1957</span>
             </h1>

@@ -1,9 +1,18 @@
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
+  AUTO_REPAIR_ID,
+  AUTO_REPAIR_SCHEMA,
+  BUSINESS_ADDRESS,
+  BUSINESS_MAP_URL,
+  BUSINESS_NAME,
+  BUSINESS_PHONE,
   DEFAULT_OG_IMAGE,
+  REPAIR_HOURS,
+  SERVICE_AREA as SERVICE_AREA_PLACES,
   SITE_NAME,
   SITE_URL,
+  WEBSITE_SCHEMA,
   toAbsoluteUrl,
 } from "../../src/seo/seoConfig.js";
 
@@ -14,32 +23,20 @@ const LIB_DIR = path.dirname(fileURLToPath(import.meta.url));
 export const ROOT_DIR = path.resolve(LIB_DIR, "..", "..");
 export const PUBLIC_DIR = path.join(ROOT_DIR, "public");
 
-export const PHONE_DISPLAY = "215-968-3791";
-export const PHONE_HREF = "tel:+12159683791";
-
-export const SHOP_ADDRESS = {
-  street: "19 N Sycamore Street",
-  city: "Newtown",
-  region: "PA",
-  postalCode: "18940",
-};
-export const SHOP_MAP_URL = "https://maps.app.goo.gl/XPAXPgE9K1cnejQG6";
+// Business facts come from src/seo/seoConfig.js so the static pages, the React
+// app and the structured data can't disagree.
+export const PHONE_DISPLAY = BUSINESS_PHONE.display;
+export const PHONE_HREF = BUSINESS_PHONE.href;
+export const SHOP_ADDRESS = BUSINESS_ADDRESS;
+export const SHOP_MAP_URL = BUSINESS_MAP_URL;
 
 // Repair & inspection hours (matches the hours stated in blog posts).
-export const SERVICE_HOURS = [
-  { days: "Monday – Friday", hours: "8:00am – 5:00pm" },
-  { days: "Saturday", hours: "7:00am – 12:00pm" },
-];
+export const SERVICE_HOURS = REPAIR_HOURS.map(({ label, display }) => ({
+  days: label,
+  hours: display,
+}));
 
-export const SERVICE_AREA = [
-  "Newtown, PA",
-  "Newtown Township, PA",
-  "Yardley, PA",
-  "Langhorne, PA",
-  "Richboro, PA",
-  "Wrightstown, PA",
-  "Bucks County, PA",
-];
+export const SERVICE_AREA = SERVICE_AREA_PLACES.map(({ name }) => name);
 
 // The blog build copies the logo into public/blog; every generated page reuses it.
 export const LOGO_FILENAME = "burnsautologo-white.webp";
@@ -123,7 +120,8 @@ export function renderPage({
   extraHead = "",
 }) {
   const canonicalUrl = toAbsoluteUrl(canonicalPath);
-  const schema = structuredData
+  // WebSite + AutoRepair go on every page, like the React Seo component.
+  const schema = [WEBSITE_SCHEMA, AUTO_REPAIR_SCHEMA, ...structuredData]
     .map((item) => `<script type="application/ld+json">${JSON.stringify(item)}</script>`)
     .join("\n");
 
@@ -500,11 +498,14 @@ function renderInline(text) {
   return rendered;
 }
 
+// References the sitewide AutoRepair entity; name/url/logo are repeated so the
+// publisher is still complete for parsers that don't resolve @id.
 export function schemaPublisher() {
   return {
     "@type": "AutoRepair",
-    name: SITE_NAME,
-    url: SITE_URL,
+    "@id": AUTO_REPAIR_ID,
+    name: BUSINESS_NAME,
+    url: `${SITE_URL}/`,
     logo: DEFAULT_OG_IMAGE,
   };
 }
