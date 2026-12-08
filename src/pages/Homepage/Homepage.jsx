@@ -20,9 +20,10 @@ const TestimonialsCarousel = lazy(
   () => import("../../components/TestimonialsCarousel/TestimonialsCarousel")
 );
 
-const HOME_TITLE = "Auto Repair & Mechanics in Newtown, PA | Burns' Auto Repair";
+// Keep in sync with the static fallback <title>/<meta> in /index.html.
+const HOME_TITLE = "Burns Auto Repair | Auto Repair & PA Inspection, Newtown PA";
 const HOME_DESCRIPTION =
-  "Family-owned auto repair in Newtown, PA since 1957. ASE-certified mechanics for PA state inspections, oil changes, brakes, diagnostics, and honest repairs.";
+  "Burns Auto Repair in Newtown, Bucks County, PA: PA inspections, emissions testing, brakes, oil changes, diagnostics and more. Call 215-968-3791 to schedule.";
 
 // Defers mounting until the section is within 400px of the viewport.
 // Keeps Swiper CSS and JS out of the initial render-blocking bundle.

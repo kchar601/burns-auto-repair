@@ -1,8 +1,9 @@
 ---
 title: "What Does a PA Emissions Test Check?"
-description: "A plain-English explanation of what a Pennsylvania emissions inspection actually checks, why vehicles fail, and how to prepare."
+seoTitle: "What Does a PA Emissions Test Check?"
+description: "What happens during a PA emissions test, why the check engine light matters, and what to do if your car fails, from Burns Auto Repair in Newtown, PA."
 date: "2026-07-22"
-updated: "2026-07-22"
+updated: "2026-12-08"
 slug: "what-does-pa-emissions-test-check-newtown"
 tags:
   - Emissions

@@ -1,9 +1,9 @@
 ---
 title: "PA State Inspection & Emissions in Newtown, PA"
-seoTitle: "PA State Car Inspection in Newtown, PA | Burns' Auto Repair"
-description: "Licensed PA safety and emissions inspection station in Newtown, PA. Weekday and Saturday morning car inspections from an honest, family-owned shop since 1957."
+seoTitle: "PA State Inspection & Emissions in Newtown, PA | Burns Auto"
+description: "Get your PA safety inspection and emissions test at Burns Auto Repair in Newtown, Bucks County. Bring proof of insurance and we'll handle the rest."
 serviceType: "Vehicle safety and emissions inspection"
-updated: "2026-11-11"
+updated: "2026-12-08"
 slug: "pa-state-inspection-newtown-pa"
 draft: false
 ---

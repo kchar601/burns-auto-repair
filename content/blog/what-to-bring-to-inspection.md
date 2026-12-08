@@ -1,8 +1,9 @@
 ---
 title: "What to Bring to Your PA State Inspection"
-description: "A quick checklist of what drivers need to bring to a Pennsylvania state inspection appointment, and what to expect when you arrive."
+seoTitle: "What to Bring to a PA State Inspection (Checklist)"
+description: "Getting a PA state inspection? Here's what to have with you, starting with proof of insurance, plus what to expect at Burns Auto Repair in Newtown, PA."
 date: "2026-06-24"
-updated: "2026-06-24"
+updated: "2026-12-08"
 slug: "what-to-bring-pa-state-inspection-newtown"
 tags:
   - State Inspections

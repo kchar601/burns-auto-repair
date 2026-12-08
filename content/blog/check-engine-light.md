@@ -1,8 +1,9 @@
 ---
 title: "What To Do When Your Check Engine Light Comes On"
-description: "A simple, driver-friendly checklist for responding to a check engine light before scheduling diagnostics."
+seoTitle: "Check Engine Light On? What to Do Next | Newtown, PA"
+description: "Check engine light on? Learn what a steady vs. flashing light means, when to pull over, and how to get it diagnosed at Burns Auto Repair in Newtown, PA."
 date: "2026-06-09"
-updated: "2026-06-09"
+updated: "2026-12-08"
 slug: "what-to-do-when-your-check-engine-light-comes-on"
 tags:
   - Diagnostics

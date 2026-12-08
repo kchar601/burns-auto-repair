@@ -13,7 +13,7 @@ import { buildBreadcrumbSchema, toAbsoluteUrl } from "../../seo/seoConfig";
 
 const CONTACT_TITLE = "Contact a Mechanic in Newtown, PA | Burns' Auto Repair";
 const CONTACT_DESCRIPTION =
-  "Contact Burns' Auto Repair in Newtown, PA to schedule auto service, call our shop, or visit us at 19 N Sycamore Street.";
+  "Contact Burns Auto Repair in Newtown, PA. Call 215-968-3791 to schedule service or a PA inspection, or visit us at 19 N Sycamore Street, Newtown, PA 18940.";
 const MAP_URL = "https://maps.app.goo.gl/XPAXPgE9K1cnejQG6";
 
 const CONTACT_PAGE_SCHEMA = {

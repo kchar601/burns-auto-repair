@@ -1,8 +1,9 @@
 ---
 title: "How Long Does a PA State Inspection Take?"
-description: "How long a Pennsylvania safety and emissions inspection usually takes, plus the factors that can make your visit longer or shorter."
+seoTitle: "How Long Does a PA State Inspection Take?"
+description: "A PA safety and emissions inspection often takes around an hour once your car is in the bay. What slows it down, and how to get in and out faster in Newtown."
 date: "2026-07-14"
-updated: "2026-07-14"
+updated: "2026-12-08"
 slug: "how-long-does-pa-state-inspection-take-newtown"
 tags:
   - State Inspections

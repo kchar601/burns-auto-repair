@@ -1,8 +1,9 @@
 ---
 title: "What Happens If Your Car Fails PA State Inspection?"
-description: "Failed your PA state inspection? Here's why cars fail, how safety and emissions failures differ, and what to do next to get your sticker."
+seoTitle: "What Happens If You Fail PA Inspection? Next Steps"
+description: "Failed your PA state inspection? Here's why cars fail, how safety and emissions failures differ, and what to do next to get your sticker in Newtown, PA."
 date: "2026-12-07"
-updated: "2026-12-07"
+updated: "2026-12-08"
 slug: "what-happens-if-you-fail-pa-inspection-newtown"
 tags:
   - State Inspections

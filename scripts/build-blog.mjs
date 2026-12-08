@@ -152,6 +152,11 @@ function parsePost(source, filePath) {
 
   return {
     title,
+    // Optional: lets the <title> tag differ from the on-page H1 (`title`).
+    // Used verbatim, so it must already be a complete, ~60-character title.
+    seoTitle: data.seoTitle
+      ? String(data.seoTitle).trim()
+      : `${title} | Burns' Auto Repair Blog`,
     description,
     date,
     updated,
@@ -181,7 +186,7 @@ function renderBlogIndex(posts) {
   return renderPage({
     title: "Auto Repair Blog | Burns' Auto Repair in Newtown, PA",
     description:
-      "Maintenance tips, repair guidance, and local auto care articles from Burns' Auto Repair in Newtown, PA.",
+      "Maintenance tips, PA inspection guides and repair advice from Burns Auto Repair, a family-owned shop in Newtown, Bucks County, PA, serving drivers since 1957.",
     canonicalPath: "/blog",
     extraHead: '<link rel="alternate" type="application/rss+xml" title="Burns Auto Repair Blog" href="/blog/feed.xml" />',
     structuredData: [
@@ -244,7 +249,7 @@ function renderPostCard(post) {
 
 function renderBlogPost(post) {
   return renderPage({
-    title: `${post.title} | Burns' Auto Repair Blog`,
+    title: post.seoTitle,
     description: post.description,
     canonicalPath: post.canonicalPath,
     ogType: "article",

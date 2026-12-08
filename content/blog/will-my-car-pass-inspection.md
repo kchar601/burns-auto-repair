@@ -1,8 +1,9 @@
 ---
 title: "How to Know If Your Car Will Pass PA State Inspection"
-description: "Learn what Pennsylvania inspectors check during a safety and emissions inspection, and how to spot potential problems before your appointment."
+seoTitle: "Will My Car Pass PA Inspection? Common Fails to Check"
+description: "Check engine light on? Worn tires or a burned-out bulb? See the most common reasons cars fail PA state inspection and what to check before your appointment."
 date: "2026-06-30"
-updated: "2026-06-30"
+updated: "2026-12-08"
 slug: "will-my-car-pass-pa-state-inspection-newtown"
 tags:
   - State Inspections
