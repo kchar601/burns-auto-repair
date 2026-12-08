@@ -14,9 +14,9 @@ tags:
 draft: false
 ---
 
-If you're planning to get your vehicle inspected, one of the first questions on your mind is probably how much of your day it's going to take.
+For a vehicle in good condition, a PA safety and emissions inspection often takes around an hour once your car is in the bay. What usually adds time is everything around it: how busy the shop is, whether you have an appointment, and any repairs needed to pass.
 
-The honest answer is that it depends—but for most vehicles, the inspection itself doesn't take long. Here's what actually affects the timeline so you can plan around it.
+Below: what slows an inspection down, how to keep your visit short, and when you can come in.
 
 ### The Inspection Itself
 
@@ -45,6 +45,24 @@ A few simple things can help your inspection go as smoothly as possible:
 ### Can I Get Inspected on a Saturday?
 
 Yes. Burns Auto Repair performs inspections on **Saturday from 7:00am to 12:00pm**, in addition to **Monday through Friday from 8:00am to 5:00pm**. Saturday mornings can be a convenient option if you'd rather not take time off during the week.
+
+### Frequently Asked Questions
+
+#### How long does a PA state inspection take?
+
+For a vehicle in good condition, a PA safety and emissions inspection often takes around an hour once your car is in the bay. Shop volume and any needed repairs can add time.
+
+#### Is it faster with an appointment?
+
+Generally, yes. Scheduling ahead usually means less waiting than a walk-in, and the end of the month tends to be busier because that's when many inspection stickers expire.
+
+#### Why would my car not be ready to test?
+
+If your vehicle recently had a dead battery or a battery replacement, its readiness monitors reset. It may need a period of normal driving, sometimes a few hundred miles, before it can be tested.
+
+#### What should I bring to my inspection?
+
+Your current registration and proof of insurance. Proof of insurance is required before work can begin, and a digital card on your phone is fine.
 
 ### Schedule Your Inspection in Newtown
 

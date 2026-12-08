@@ -482,6 +482,57 @@ export function breadcrumbSchema(items) {
   };
 }
 
+const FAQ_HEADING = /^##\s+(frequently asked questions|faqs?)\s*$/i;
+
+// Reads "### Question" + answer paragraphs under a "## Frequently Asked Questions"
+// heading so the visible FAQ and the FAQPage schema can never drift apart.
+// Blog posts must pass markdown through normalizeHeadingLevels() first, so a
+// post written with "###"/"####" headings is read at the same levels as here.
+export function extractFaqs(markdown) {
+  const faqs = [];
+  let inFaq = false;
+  let current = null;
+
+  for (const line of markdown.split(/\r?\n/)) {
+    const trimmed = line.trim();
+    if (/^##\s/.test(trimmed)) {
+      inFaq = FAQ_HEADING.test(trimmed);
+      current = null;
+      continue;
+    }
+    if (!inFaq) continue;
+
+    const question = trimmed.match(/^###\s+(.+)$/);
+    if (question) {
+      current = { question: question[1], answer: [] };
+      faqs.push(current);
+    } else if (current && trimmed) {
+      current.answer.push(trimmed);
+    }
+  }
+
+  return faqs.map(({ question, answer }) => ({
+    question,
+    answer: answer
+      .join(" ")
+      .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+      .replace(/[*`]/g, ""),
+  }));
+}
+
+export function faqSchema(faqs, pageUrl) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": `${pageUrl}#faq`,
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer },
+    })),
+  };
+}
+
 export function requiredString(value, key, filePath) {
   if (typeof value !== "string" || !value.trim()) {
     throw new Error(`${relativePath(filePath)} needs a ${key} field.`);

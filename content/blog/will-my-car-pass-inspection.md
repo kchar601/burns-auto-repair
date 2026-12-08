@@ -11,9 +11,9 @@ tags:
 draft: false
 ---
 
-Pennsylvania requires annual safety and emissions inspections for most registered vehicles. For many drivers, the inspection comes around once a year without much thought—until it doesn't go smoothly.
+Your car will most likely pass PA state inspection if every exterior light works, the tires and brakes meet minimum standards, the wipers and horn work, and the check engine light is off. Most failures come from that same short list, and for vehicles subject to emissions testing, a lit check engine light will typically cause a failure.
 
-Knowing what inspectors look for ahead of time can help you avoid surprises, catch small issues before they become bigger ones, and walk away with a passing sticker instead of a rejection.
+Below: what inspectors check, the most common reasons cars fail, and a quick self-check you can do before your appointment.
 
 ### The Two Parts of a PA Inspection
 
@@ -72,6 +72,24 @@ If your vehicle doesn't pass, it receives a rejection sticker. You'll have a def
 It's also possible for a vehicle to pass emissions but still fail the safety portion. When that happens, an emissions-only sticker may be issued *until* the safety issues are repaired and a safety sticker can be applied.
 
 Catching potential problems before the inspection is almost always less stressful than dealing with a rejection, waiting on parts, and making a second trip.
+
+### Frequently Asked Questions
+
+#### Will my car pass inspection with the check engine light on?
+
+For vehicles subject to emissions testing, an illuminated check engine light will typically cause a failure. If a vehicle doesn't pass, it may still qualify for a waiver after a certain amount has been spent toward qualifying emissions-related repairs, so ask us about your options.
+
+#### Can my car pass emissions but fail the safety inspection?
+
+Yes. Emissions is performed first, and a vehicle that passes emissions can still fail the safety portion. When that happens, an emissions-only sticker may be issued until the safety issues are repaired.
+
+#### I just replaced my battery. Can I get my car inspected?
+
+Maybe not right away. A dead battery or a battery replacement resets the readiness monitors, and the vehicle may need a period of normal driving, sometimes a few hundred miles, before it can be tested.
+
+#### What happens if my car fails PA inspection?
+
+It receives a rejection sticker. You'll have a defined period to have the issues repaired and return for a re-inspection.
 
 ### Schedule a Pre-Inspection Check in Newtown
 

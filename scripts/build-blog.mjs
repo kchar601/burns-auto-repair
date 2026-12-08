@@ -17,6 +17,8 @@ import {
   escapeAttr,
   escapeHtml,
   escapeXml,
+  extractFaqs,
+  faqSchema,
   formatDisplayDate,
   parseFrontMatter,
   relativePath,
@@ -147,7 +149,8 @@ function parsePost(source, filePath) {
 
   const tags = Array.isArray(data.tags) ? data.tags.map(String).filter(Boolean) : [];
   const image = data.image ? toPostAssetUrl(data.image, slug) : DEFAULT_OG_IMAGE;
-  const bodyHtml = renderMarkdown(normalizeHeadingLevels(markdown));
+  const normalizedMarkdown = normalizeHeadingLevels(markdown);
+  const bodyHtml = renderMarkdown(normalizedMarkdown);
   const wordCount = markdown.split(/\s+/).filter(Boolean).length;
 
   return {
@@ -167,6 +170,7 @@ function parsePost(source, filePath) {
     tags,
     image,
     bodyHtml,
+    faqs: extractFaqs(normalizedMarkdown),
     draft: data.draft === true,
     scheduled: date > TODAY,
     canonicalPath: `/blog/${slug}`,
@@ -280,6 +284,7 @@ function renderBlogPost(post) {
         { name: "Blog", path: "/blog" },
         { name: post.title, path: post.canonicalPath },
       ]),
+      ...(post.faqs.length ? [faqSchema(post.faqs, post.url)] : []),
     ],
     body: `
       <article class="article-shell">
