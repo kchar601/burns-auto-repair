@@ -13,7 +13,7 @@ import { buildBreadcrumbSchema } from "../../seo/seoConfig";
 
 const ABOUT_TITLE = "About Burns Auto Repair | Family-Owned in Newtown, PA";
 const ABOUT_DESCRIPTION =
-  "Learn the story of Burns' Auto Repair, a family-owned mechanic shop in Newtown, PA trusted since 1957 for honest diagnostics, quality repairs, and personal service.";
+  "The story of Burns Auto Repair, a family-owned mechanic shop in Newtown, PA trusted since 1957 for honest diagnostics, quality repairs and personal service.";
 const ABOUT_KEYWORDS =
   "auto repair Newtown PA, mechanic Newtown PA, car repair Newtown, family-owned auto repair, ASE certified mechanics, Burns Auto Repair";
 
