@@ -3,10 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Burns' Auto Repair | Trusted Mechanics in Newtown, PA</title>
+    <!-- Pre-JS fallback; keep in sync with HOME_TITLE / HOME_DESCRIPTION in Homepage.jsx.
+         src/main.jsx removes [data-seo-fallback] tags before React renders each
+         page's own <title>/<meta>, so rendered pages never have two of each. -->
+    <title data-seo-fallback>Burns Auto Repair | Auto Repair & PA Inspection, Newtown PA</title>
     <meta
+      data-seo-fallback
       name="description"
-      content="Family-owned Burns' Auto Repair in Newtown, PA offers ASE-certified mechanics, honest diagnostics, and dependable maintenance and repair since 1957."
+      content="Burns Auto Repair in Newtown, Bucks County, PA: PA inspections, emissions testing, brakes, oil changes, diagnostics and more. Call 215-968-3791 to schedule."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

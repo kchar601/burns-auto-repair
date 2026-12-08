@@ -1,43 +1,41 @@
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
+  AUTO_REPAIR_ID,
+  AUTO_REPAIR_SCHEMA,
+  BUSINESS_ADDRESS,
+  BUSINESS_MAP_URL,
+  BUSINESS_NAME,
+  BUSINESS_PHONE,
   DEFAULT_OG_IMAGE,
+  REPAIR_HOURS,
+  SERVICE_AREA as SERVICE_AREA_PLACES,
   SITE_NAME,
   SITE_URL,
+  WEBSITE_SCHEMA,
   toAbsoluteUrl,
 } from "../../src/seo/seoConfig.js";
+
 
 const LIB_DIR = path.dirname(fileURLToPath(import.meta.url));
 
 export const ROOT_DIR = path.resolve(LIB_DIR, "..", "..");
 export const PUBLIC_DIR = path.join(ROOT_DIR, "public");
 
-export const PHONE_DISPLAY = "215-968-3791";
-export const PHONE_HREF = "tel:+12159683791";
-
-export const SHOP_ADDRESS = {
-  street: "19 N Sycamore Street",
-  city: "Newtown",
-  region: "PA",
-  postalCode: "18940",
-};
-export const SHOP_MAP_URL = "https://maps.app.goo.gl/XPAXPgE9K1cnejQG6";
+// Business facts come from src/seo/seoConfig.js so the static pages, the React
+// app and the structured data can't disagree.
+export const PHONE_DISPLAY = BUSINESS_PHONE.display;
+export const PHONE_HREF = BUSINESS_PHONE.href;
+export const SHOP_ADDRESS = BUSINESS_ADDRESS;
+export const SHOP_MAP_URL = BUSINESS_MAP_URL;
 
 // Repair & inspection hours (matches the hours stated in blog posts).
-export const SERVICE_HOURS = [
-  { days: "Monday – Friday", hours: "8:00am – 5:00pm" },
-  { days: "Saturday", hours: "7:00am – 12:00pm" },
-];
+export const SERVICE_HOURS = REPAIR_HOURS.map(({ label, display }) => ({
+  days: label,
+  hours: display,
+}));
 
-export const SERVICE_AREA = [
-  "Newtown, PA",
-  "Newtown Township, PA",
-  "Yardley, PA",
-  "Langhorne, PA",
-  "Richboro, PA",
-  "Wrightstown, PA",
-  "Bucks County, PA",
-];
+export const SERVICE_AREA = SERVICE_AREA_PLACES.map(({ name }) => name);
 
 // The blog build copies the logo into public/blog; every generated page reuses it.
 export const LOGO_FILENAME = "burnsautologo-white.webp";
@@ -121,7 +119,8 @@ export function renderPage({
   extraHead = "",
 }) {
   const canonicalUrl = toAbsoluteUrl(canonicalPath);
-  const schema = structuredData
+  // WebSite + AutoRepair go on every page, like the React Seo component.
+  const schema = [WEBSITE_SCHEMA, AUTO_REPAIR_SCHEMA, ...structuredData]
     .map((item) => `<script type="application/ld+json">${JSON.stringify(item)}</script>`)
     .join("\n");
 
@@ -152,6 +151,7 @@ export function renderPage({
     <meta name="twitter:image" content="${escapeAttr(imageUrl)}" />
     ${extraHead}
     ${schema}
+    ${ANALYTICS_HEAD}
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -163,6 +163,35 @@ export function renderPage({
   </body>
 </html>
 `;
+}
+
+// Vercel Web Analytics page views for the static pages (the React app loads
+// the same script through <Analytics /> in src/App.jsx). Page views only: the
+// project is on the Hobby plan, where custom events aren't available. Phone /
+// contact click tracking existed in commit 7154768 if the plan ever changes.
+const ANALYTICS_HEAD = `<script>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>`;
+
+// PA inspection call-to-action used in inspection-related blog posts
+// (front matter `inspectionCta: true`). "inline" sits after the intro;
+// "footer" replaces the generic end-of-post CTA.
+export function renderInspectionCallout(variant = "inline") {
+  const servicePath = "/services/pa-state-inspection-newtown-pa";
+  if (variant === "inline") {
+    return `<aside class="service-cta inline-cta" aria-label="PA state inspection at Burns Auto Repair">
+          <p><strong>Need a PA inspection in Newtown?</strong> Burns Auto Repair handles safety and emissions inspections. Call <a href="${PHONE_HREF}">${PHONE_DISPLAY}</a> or <a href="${servicePath}">see inspection details</a>.</p>
+        </aside>`;
+  }
+  return `<aside class="service-cta" aria-label="Schedule a PA state inspection">
+          <h3>Need a PA inspection in Newtown?</h3>
+          <p>Burns Auto Repair handles PA safety and emissions inspections, weekdays and Saturday mornings. Call us to schedule, or see what to expect.</p>
+          <div class="cta-row">
+            <a class="button" href="${PHONE_HREF}">Call ${PHONE_DISPLAY}</a>
+            <a class="button secondary" href="${servicePath}">See inspection details</a>
+          </div>
+        </aside>`;
 }
 
 const PHONE_ICON = `<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>`;
@@ -259,12 +288,12 @@ export function renderFooter() {
           <ul class="footer-links">
             <li><a href="/services/pa-state-inspection-newtown-pa">PA State Inspections &amp; Emissions</a></li>
             <li><a href="/services/oil-change-newtown-pa">Oil Changes</a></li>
-            <li><a href="/services#scheduled-maintenance">Scheduled Maintenance</a></li>
-            <li><a href="/services#brakes-tires">Brakes &amp; Tires</a></li>
-            <li><a href="/services#steering-suspension">Steering &amp; Suspension</a></li>
-            <li><a href="/services#ac-heating">AC &amp; Heating</a></li>
-            <li><a href="/services#check-engine-diagnostics">Check Engine &amp; Diagnostics</a></li>
-            <li><a href="/services#electrical-systems">Electrical Systems</a></li>
+            <li><a href="/services/scheduled-maintenance-newtown-pa">Scheduled Maintenance</a></li>
+            <li><a href="/services/brake-tire-repair-newtown-pa">Brakes &amp; Tires</a></li>
+            <li><a href="/services/steering-suspension-newtown-pa">Steering &amp; Suspension</a></li>
+            <li><a href="/services/ac-heating-repair-newtown-pa">AC &amp; Heating</a></li>
+            <li><a href="/services/check-engine-diagnostics-newtown-pa">Check Engine &amp; Diagnostics</a></li>
+            <li><a href="/services/electrical-repair-newtown-pa">Electrical Systems</a></li>
           </ul>
         </nav>
         <div>
@@ -460,11 +489,14 @@ function renderInline(text) {
   return rendered;
 }
 
+// References the sitewide AutoRepair entity; name/url/logo are repeated so the
+// publisher is still complete for parsers that don't resolve @id.
 export function schemaPublisher() {
   return {
     "@type": "AutoRepair",
-    name: SITE_NAME,
-    url: SITE_URL,
+    "@id": AUTO_REPAIR_ID,
+    name: BUSINESS_NAME,
+    url: `${SITE_URL}/`,
     logo: DEFAULT_OG_IMAGE,
   };
 }
@@ -478,6 +510,57 @@ export function breadcrumbSchema(items) {
       position: index + 1,
       name: item.name,
       item: toAbsoluteUrl(item.path),
+    })),
+  };
+}
+
+const FAQ_HEADING = /^##\s+(frequently asked questions|faqs?)\s*$/i;
+
+// Reads "### Question" + answer paragraphs under a "## Frequently Asked Questions"
+// heading so the visible FAQ and the FAQPage schema can never drift apart.
+// Blog posts must pass markdown through normalizeHeadingLevels() first, so a
+// post written with "###"/"####" headings is read at the same levels as here.
+export function extractFaqs(markdown) {
+  const faqs = [];
+  let inFaq = false;
+  let current = null;
+
+  for (const line of markdown.split(/\r?\n/)) {
+    const trimmed = line.trim();
+    if (/^##\s/.test(trimmed)) {
+      inFaq = FAQ_HEADING.test(trimmed);
+      current = null;
+      continue;
+    }
+    if (!inFaq) continue;
+
+    const question = trimmed.match(/^###\s+(.+)$/);
+    if (question) {
+      current = { question: question[1], answer: [] };
+      faqs.push(current);
+    } else if (current && trimmed) {
+      current.answer.push(trimmed);
+    }
+  }
+
+  return faqs.map(({ question, answer }) => ({
+    question,
+    answer: answer
+      .join(" ")
+      .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+      .replace(/[*`]/g, ""),
+  }));
+}
+
+export function faqSchema(faqs, pageUrl) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": `${pageUrl}#faq`,
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer },
     })),
   };
 }

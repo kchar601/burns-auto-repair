@@ -70,7 +70,7 @@ Our guide on [whether your car will pass PA inspection](/blog/will-my-car-pass-p
 
 ### Brake Repair in Newtown and Yardley
 
-If your brakes are making noise, feeling different, or you'd just like to know how much life is left in them, Burns Auto Repair can help. Our technicians provide [brake service](/services#brakes-tires) for drivers throughout Newtown, Yardley, Langhorne, and the surrounding Bucks County area, and we'll give you an honest assessment of what your brakes need—and what they don't.
+If your brakes are making noise, feeling different, or you'd just like to know how much life is left in them, Burns Auto Repair can help. Our technicians provide [brake service](/services/brake-tire-repair-newtown-pa) for drivers throughout Newtown, Yardley, Langhorne, and the surrounding Bucks County area, and we'll give you an honest assessment of what your brakes need—and what they don't.
 
 We're open **Monday through Friday from 8:00am to 5:00pm** and **Saturday from 7:00am to 12:00pm**.
 
@@ -78,7 +78,7 @@ We're open **Monday through Friday from 8:00am to 5:00pm** and **Saturday from 7
 
 #### Relevant Links
 
-* [Brake & Tire Service](/services#brakes-tires)
+* [Brake & Tire Service](/services/brake-tire-repair-newtown-pa)
 * [PA State Inspections & Emissions](/services/pa-state-inspection-newtown-pa)
 * [How to Know If Your Car Will Pass PA State Inspection](/blog/will-my-car-pass-pa-state-inspection-newtown)
 * [How Often Should You Change Your Oil?](/blog/how-often-should-you-change-your-oil)

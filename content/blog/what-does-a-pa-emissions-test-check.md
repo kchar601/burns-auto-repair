@@ -1,8 +1,9 @@
 ---
 title: "What Does a PA Emissions Test Check?"
-description: "A plain-English explanation of what a Pennsylvania emissions inspection actually checks, why vehicles fail, and how to prepare."
+seoTitle: "What Does a PA Emissions Test Check?"
+description: "What happens during a PA emissions test, why the check engine light matters, and what to do if your car fails, from Burns Auto Repair in Newtown, PA."
 date: "2026-07-22"
-updated: "2026-07-22"
+updated: "2026-12-08"
 slug: "what-does-pa-emissions-test-check-newtown"
 tags:
   - Emissions
@@ -10,6 +11,7 @@ tags:
   - Diagnostics
   - Bucks County
   - Pennsylvania
+inspectionCta: true
 draft: false
 ---
 
@@ -55,7 +57,7 @@ If your vehicle fails emissions, you generally have a few options. The most comm
 
 In some cases, vehicles that don't pass may qualify for a waiver after a certain amount has been spent toward qualifying emissions-related repairs. The specifics vary, so it's worth asking us about your situation rather than assuming one way or the other.
 
-Because many emissions failures trace back to a check engine light, having that [light diagnosed](/services#check-engine-diagnostics) early is often the simplest way to avoid a failed test in the first place. For a fuller picture of what causes inspection failures, see our guide on [whether your car will pass](/blog/will-my-car-pass-pa-state-inspection-newtown).
+Because many emissions failures trace back to a check engine light, having that [light diagnosed](/services/check-engine-diagnostics-newtown-pa) early is often the simplest way to avoid a failed test in the first place. For a fuller picture of what causes inspection failures, see our guide on [whether your car will pass](/blog/will-my-car-pass-pa-state-inspection-newtown).
 
 ### Emissions Testing in Newtown
 
@@ -66,7 +68,7 @@ We're open **Monday through Friday from 8:00am to 5:00pm** and **Saturday from 7
 #### Relevant Links
 
 * [PA State Inspections & Emissions](/services/pa-state-inspection-newtown-pa)
-* [Check Engine Light Diagnostics](/services#check-engine-diagnostics)
+* [Check Engine Light Diagnostics](/services/check-engine-diagnostics-newtown-pa)
 * [What To Do When Your Check Engine Light Comes On](/blog/what-to-do-when-your-check-engine-light-comes-on)
 * [How to Know If Your Car Will Pass PA State Inspection](/blog/will-my-car-pass-pa-state-inspection-newtown)
 * [PennDOT Vehicle Emissions Information](https://www.pa.gov/agencies/dmv/vehicle-services/inspection-and-safety-requirements/emission-inspections-program)

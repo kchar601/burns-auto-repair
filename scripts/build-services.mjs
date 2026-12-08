@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { SITE_NAME, toAbsoluteUrl } from "../src/seo/seoConfig.js";
+import { AUTO_REPAIR_ID, SITE_NAME, toAbsoluteUrl } from "../src/seo/seoConfig.js";
 import {
   PHONE_DISPLAY,
   PHONE_HREF,
@@ -15,6 +15,8 @@ import {
   breadcrumbSchema,
   escapeAttr,
   escapeHtml,
+  extractFaqs,
+  faqSchema,
   parseFrontMatter,
   relativePath,
   renderMarkdown,
@@ -29,7 +31,6 @@ import {
 const CONTENT_DIR = path.join(ROOT_DIR, "content", "services");
 const SERVICES_OUTPUT_DIR = path.join(PUBLIC_DIR, "services");
 const INCLUDE_DRAFTS = process.env.SERVICES_INCLUDE_DRAFTS === "1";
-const FAQ_HEADING = /^##\s+(frequently asked questions|faqs?)\s*$/i;
 
 export async function buildServices() {
   await fs.mkdir(CONTENT_DIR, { recursive: true });
@@ -114,40 +115,6 @@ function parseServicePage(source, filePath) {
   };
 }
 
-// Reads "### Question" + answer paragraphs under a "## Frequently Asked Questions"
-// heading so the visible FAQ and the FAQPage schema can never drift apart.
-function extractFaqs(markdown) {
-  const faqs = [];
-  let inFaq = false;
-  let current = null;
-
-  for (const line of markdown.split(/\r?\n/)) {
-    const trimmed = line.trim();
-    if (/^##\s/.test(trimmed)) {
-      inFaq = FAQ_HEADING.test(trimmed);
-      current = null;
-      continue;
-    }
-    if (!inFaq) continue;
-
-    const question = trimmed.match(/^###\s+(.+)$/);
-    if (question) {
-      current = { question: question[1], answer: [] };
-      faqs.push(current);
-    } else if (current && trimmed) {
-      current.answer.push(trimmed);
-    }
-  }
-
-  return faqs.map(({ question, answer }) => ({
-    question,
-    answer: answer
-      .join(" ")
-      .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
-      .replace(/[*`]/g, ""),
-  }));
-}
-
 function renderServicePage(page) {
   const structuredData = [
     {
@@ -159,21 +126,8 @@ function renderServicePage(page) {
       description: page.description,
       url: page.url,
       areaServed: SERVICE_AREA.map((name) => ({ "@type": "Place", name })),
-      provider: {
-        "@type": "AutoRepair",
-        "@id": `${toAbsoluteUrl("/")}#autorepair`,
-        name: SITE_NAME,
-        url: toAbsoluteUrl("/"),
-        telephone: PHONE_HREF.replace("tel:", ""),
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: SHOP_ADDRESS.street,
-          addressLocality: SHOP_ADDRESS.city,
-          addressRegion: SHOP_ADDRESS.region,
-          postalCode: SHOP_ADDRESS.postalCode,
-          addressCountry: "US",
-        },
-      },
+      // The full AutoRepair entity is output on every page by renderPage().
+      provider: { "@id": AUTO_REPAIR_ID },
     },
     breadcrumbSchema([
       { name: "Home", path: "/" },
@@ -183,16 +137,7 @@ function renderServicePage(page) {
   ];
 
   if (page.faqs.length) {
-    structuredData.push({
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${page.url}#faq`,
-      mainEntity: page.faqs.map((faq) => ({
-        "@type": "Question",
-        name: faq.question,
-        acceptedAnswer: { "@type": "Answer", text: faq.answer },
-      })),
-    });
+    structuredData.push(faqSchema(page.faqs, page.url));
   }
 
   const hoursHtml = SERVICE_HOURS.map(

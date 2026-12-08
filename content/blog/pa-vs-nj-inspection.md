@@ -1,8 +1,9 @@
 ---
 title: "PA vs. NJ State Inspection: What's the Difference?"
-description: "A side-by-side comparison of Pennsylvania and New Jersey vehicle inspection requirements for drivers who cross the border regularly."
+seoTitle: "PA vs NJ Car Inspection: Key Differences Explained"
+description: "Moving between PA and New Jersey? Compare how each state handles safety and emissions inspections, how often they're required, and which state's rules apply."
 date: "2026-07-06"
-updated: "2026-07-06"
+updated: "2026-12-08"
 slug: "pa-vs-nj-state-inspection-difference"
 tags:
 - State Inspections
@@ -11,6 +12,7 @@ tags:
 - New Jersey
 - Bucks County
 - Newtown
+inspectionCta: true
 draft: false
 ---
 

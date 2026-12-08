@@ -1,5 +1,6 @@
 import { useLocation } from "react-router-dom";
 import {
+  AUTO_REPAIR_SCHEMA,
   DEFAULT_OG_IMAGE,
   SITE_NAME,
   WEBSITE_SCHEMA,
@@ -26,8 +27,9 @@ function Seo({
   const schemaObjects = Array.isArray(structuredData)
     ? structuredData
     : [structuredData];
+  // Sitewide entities: the website and the business (AutoRepair) itself.
   const mergedSchemaObjects = includeWebSiteSchema
-    ? [WEBSITE_SCHEMA, ...schemaObjects]
+    ? [WEBSITE_SCHEMA, AUTO_REPAIR_SCHEMA, ...schemaObjects]
     : schemaObjects;
 
   return (

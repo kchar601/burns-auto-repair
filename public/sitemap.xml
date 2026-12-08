@@ -36,6 +36,30 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.burnsautorepair.com/services/ac-heating-repair-newtown-pa</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.burnsautorepair.com/services/brake-tire-repair-newtown-pa</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.burnsautorepair.com/services/check-engine-diagnostics-newtown-pa</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.burnsautorepair.com/services/electrical-repair-newtown-pa</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.burnsautorepair.com/services/oil-change-newtown-pa</loc>
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
@@ -43,9 +67,63 @@
   </url>
   <url>
     <loc>https://www.burnsautorepair.com/services/pa-state-inspection-newtown-pa</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.burnsautorepair.com/services/scheduled-maintenance-newtown-pa</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.burnsautorepair.com/services/steering-suspension-newtown-pa</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.burnsautorepair.com/blog/what-to-do-when-your-check-engine-light-comes-on</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.burnsautorepair.com/blog/how-long-does-pa-state-inspection-take-newtown</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.burnsautorepair.com/blog/pa-vs-nj-state-inspection-difference</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.burnsautorepair.com/blog/what-does-pa-emissions-test-check-newtown</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.burnsautorepair.com/blog/what-happens-if-you-fail-pa-inspection-newtown</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.burnsautorepair.com/blog/what-to-bring-pa-state-inspection-newtown</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.burnsautorepair.com/blog/will-my-car-pass-pa-state-inspection-newtown</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.burnsautorepair.com/blog/how-long-do-brakes-last-newtown</loc>
@@ -54,44 +132,8 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.burnsautorepair.com/blog/what-does-pa-emissions-test-check-newtown</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.burnsautorepair.com/blog/how-long-does-pa-state-inspection-take-newtown</loc>
-    <lastmod>2026-07-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.burnsautorepair.com/blog/pa-vs-nj-state-inspection-difference</loc>
-    <lastmod>2026-07-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.burnsautorepair.com/blog/will-my-car-pass-pa-state-inspection-newtown</loc>
-    <lastmod>2026-06-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.burnsautorepair.com/blog/what-to-bring-pa-state-inspection-newtown</loc>
-    <lastmod>2026-06-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.burnsautorepair.com/blog/how-often-should-you-change-your-oil</loc>
     <lastmod>2026-06-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.burnsautorepair.com/blog/what-to-do-when-your-check-engine-light-comes-on</loc>
-    <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

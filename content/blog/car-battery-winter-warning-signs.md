@@ -45,7 +45,7 @@ Not every no-start is a bad battery. Three parts work together:
 
 A failing alternator can drain a perfectly good battery, so a new battery alone won't fix it, and you'll be stranded again in a few days. A bad starter can look like a dead battery too. That's why testing beats guessing. A proper test checks the battery's health under load and confirms the charging system is doing its job, so you only replace what's actually worn out.
 
-Burns Auto Repair handles [battery testing and replacement](/services#electrical-systems), along with charging system and starter diagnosis.
+Burns Auto Repair handles [battery testing and replacement](/services/electrical-repair-newtown-pa), along with charging system and starter diagnosis.
 
 ## What to Do If Your Car Won't Start
 
@@ -72,7 +72,7 @@ We serve drivers from Newtown, Yardley, Langhorne, Richboro, and throughout Buck
 
 #### Relevant Links
 
-* [Electrical Systems & Battery Service](/services#electrical-systems)
+* [Electrical Systems & Battery Service](/services/electrical-repair-newtown-pa)
 * [PA State Inspections & Emissions](/services/pa-state-inspection-newtown-pa)
 * [What Does a PA Emissions Test Check?](/blog/what-does-pa-emissions-test-check-newtown)
 * [How to Know If Your Car Will Pass PA State Inspection](/blog/will-my-car-pass-pa-state-inspection-newtown)

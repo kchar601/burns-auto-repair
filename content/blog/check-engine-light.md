@@ -1,8 +1,9 @@
 ---
 title: "What To Do When Your Check Engine Light Comes On"
-description: "A simple, driver-friendly checklist for responding to a check engine light before scheduling diagnostics."
+seoTitle: "Check Engine Light On? What to Do Next | Newtown, PA"
+description: "Check engine light on? Learn what a steady vs. flashing light means, when to pull over, and how to get it diagnosed at Burns Auto Repair in Newtown, PA."
 date: "2026-06-09"
-updated: "2026-06-09"
+updated: "2026-12-08"
 slug: "what-to-do-when-your-check-engine-light-comes-on"
 tags:
   - Diagnostics
@@ -14,7 +15,7 @@ Few dashboard warnings cause as much concern as the check engine light. One minu
 
 At Burns Auto Repair, one of the most common questions we hear from drivers in Newtown and Yardley is: **"My check engine light came on. What should I do?"**
 
-The good news is that a [check engine light](/services#check-engine-diagnostics) doesn't always mean a major repair is needed. However, it should never be ignored. Whether you're commuting through Newtown, driving around Yardley, or heading down I-295, addressing the issue early can help prevent more expensive repairs down the road.
+The good news is that a [check engine light](/services/check-engine-diagnostics-newtown-pa) doesn't always mean a major repair is needed. However, it should never be ignored. Whether you're commuting through Newtown, driving around Yardley, or heading down I-295, addressing the issue early can help prevent more expensive repairs down the road.
 
 ### First: Don't Panic
 
@@ -34,7 +35,7 @@ If the light is on but not flashing, the vehicle may still be safe to drive for 
 * Evaporative emissions system leaks
 * Minor ignition or fuel system problems
 
-Even if the vehicle seems to run normally, it's important to have the issue [diagnosed](/services#check-engine-diagnostics) as soon as possible. Many small problems become larger and more expensive if left unresolved.
+Even if the vehicle seems to run normally, it's important to have the issue [diagnosed](/services/check-engine-diagnostics-newtown-pa) as soon as possible. Many small problems become larger and more expensive if left unresolved.
 
 #### Flashing Check Engine Light
 
@@ -106,7 +107,7 @@ Professional diagnostic testing allows technicians to:
 
 Proper diagnosis saves time, money, and frustration.
 
-At Burns Auto Repair, we use [professional diagnostic equipment](/services#check-engine-diagnostics) to pinpoint the source of the problem rather than simply replacing parts based on a code.
+At Burns Auto Repair, we use [professional diagnostic equipment](/services/check-engine-diagnostics-newtown-pa) to pinpoint the source of the problem rather than simply replacing parts based on a code.
 
 ### Need Check Engine Light Service in Newtown or Yardley?
 
@@ -120,5 +121,5 @@ Don't wait for a small problem to become a major repair.
 
 #### Relevant Links
 
-* [Check Engine Diagnostics](/services#check-engine-diagnostics)
+* [Check Engine Diagnostics](/services/check-engine-diagnostics-newtown-pa)
 * [PA State Inspections & Emissions](/services/pa-state-inspection-newtown-pa)

@@ -1,14 +1,16 @@
 ---
 title: "What Happens If Your Car Fails PA State Inspection?"
-description: "Failed your PA state inspection? Here's why cars fail, how safety and emissions failures differ, and what to do next to get your sticker."
+seoTitle: "What Happens If You Fail PA Inspection? Next Steps"
+description: "Failed your PA state inspection? Here's why cars fail, how safety and emissions failures differ, and what to do next to get your sticker in Newtown, PA."
 date: "2026-12-07"
-updated: "2026-12-07"
+updated: "2026-12-08"
 slug: "what-happens-if-you-fail-pa-inspection-newtown"
 tags:
   - State Inspections
   - Emissions
   - Newtown
   - Bucks County
+inspectionCta: true
 draft: false
 ---
 
@@ -63,7 +65,7 @@ If a vehicle still can't pass emissions after qualifying repairs, it may be elig
 
 It's tempting to clear a check engine code right before your appointment. It doesn't work. Clearing codes also resets the readiness monitors, so the car will show as "not ready" and still can't pass. If the problem is real, the light will come back on anyway.
 
-The better approach is to have the light [diagnosed](/services#check-engine-diagnostics) before your inspection so you know what you're dealing with.
+The better approach is to have the light [diagnosed](/services/check-engine-diagnostics-newtown-pa) before your inspection so you know what you're dealing with.
 
 ## How Long Do You Have to Fix It?
 
@@ -94,7 +96,7 @@ We perform inspections **Monday through Friday from 8:00am to 5:00pm** and **Sat
 #### Relevant Links
 
 * [PA State Inspections & Emissions](/services/pa-state-inspection-newtown-pa)
-* [Check Engine Light Diagnostics](/services#check-engine-diagnostics)
+* [Check Engine Light Diagnostics](/services/check-engine-diagnostics-newtown-pa)
 * [How to Know If Your Car Will Pass PA State Inspection](/blog/will-my-car-pass-pa-state-inspection-newtown)
 * [What Does a PA Emissions Test Check?](/blog/what-does-pa-emissions-test-check-newtown)
 * [What To Do When Your Check Engine Light Comes On](/blog/what-to-do-when-your-check-engine-light-comes-on)

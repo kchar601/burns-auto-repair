@@ -11,18 +11,16 @@ import styles from "../../components/ValueProp/ValueProp.module.css";
 import ServiceCard from "../../components/ServiceCard/ServiceCard";
 import CtaBanner from "../../components/CtaBanner/CtaBanner";
 import Seo from "../../components/Seo/Seo";
-import {
-  AUTO_REPAIR_SCHEMA,
-  buildBreadcrumbSchema,
-} from "../../seo/seoConfig";
+import { buildBreadcrumbSchema } from "../../seo/seoConfig";
 
 const TestimonialsCarousel = lazy(
   () => import("../../components/TestimonialsCarousel/TestimonialsCarousel")
 );
 
-const HOME_TITLE = "Auto Repair & Mechanics in Newtown, PA | Burns' Auto Repair";
+// Keep in sync with the static fallback <title>/<meta> in /index.html.
+const HOME_TITLE = "Burns Auto Repair | Auto Repair & PA Inspection, Newtown PA";
 const HOME_DESCRIPTION =
-  "Family-owned auto repair in Newtown, PA since 1957. ASE-certified mechanics for PA state inspections, oil changes, brakes, diagnostics, and honest repairs.";
+  "Burns Auto Repair in Newtown, Bucks County, PA: PA inspections, emissions testing, brakes, oil changes, diagnostics and more. Call 215-968-3791 to schedule.";
 
 // Defers mounting until the section is within 400px of the viewport.
 // Keeps Swiper CSS and JS out of the initial render-blocking bundle.
@@ -66,10 +64,7 @@ function Homepage() {
         title={HOME_TITLE}
         description={HOME_DESCRIPTION}
         canonicalPath="/"
-        structuredData={[
-          AUTO_REPAIR_SCHEMA,
-          buildBreadcrumbSchema([{ name: "Home", path: "/" }]),
-        ]}
+        structuredData={[buildBreadcrumbSchema([{ name: "Home", path: "/" }])]}
       />
       <HeroSection />
       <FeaturedServices
@@ -111,7 +106,7 @@ function Homepage() {
         <ServiceCard
           cardTitle={"Engine Diagnostics"}
           icon={<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor" className="icon-svg"><path d="M0 256a256 256 0 1 1 512 0A256 256 0 1 1 0 256zM288 96a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zM256 416c35.3 0 64-28.7 64-64c0-17.4-6.9-33.1-18.1-44.6L366 161.7c5.3-12.1-.2-26.3-12.3-31.6s-26.3 .2-31.6 12.3L257.9 288c-.6 0-1.3 0-1.9 0c-35.3 0-64 28.7-64 64s28.7 64 64 64zM176 144a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zM96 288a32 32 0 1 0 0-64 32 32 0 1 0 0 64zm352-32a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"/></svg>}
-          to="/services#check-engine-diagnostics"
+          href="/services/check-engine-diagnostics-newtown-pa"
           linkText="Diagnostics details"
         >
           Advanced diagnostic tools to identify and resolve engine issues.

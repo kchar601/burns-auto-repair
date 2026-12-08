@@ -65,30 +65,30 @@ function AppFooter() {
               <a href="/services/oil-change-newtown-pa">Oil Changes</a>
             </li>
             <li>
-              <NavLink to="/services#scheduled-maintenance">
+              <a href="/services/scheduled-maintenance-newtown-pa">
                 Scheduled Maintenance
-              </NavLink>
+              </a>
             </li>
             <li>
-              <NavLink to="/services#brakes-tires">Brakes & Tires</NavLink>
+              <a href="/services/brake-tire-repair-newtown-pa">Brakes & Tires</a>
             </li>
             <li>
-              <NavLink to="/services#steering-suspension">
+              <a href="/services/steering-suspension-newtown-pa">
                 Steering & Suspension
-              </NavLink>
+              </a>
             </li>
             <li>
-              <NavLink to="/services#ac-heating">AC & Heating</NavLink>
+              <a href="/services/ac-heating-repair-newtown-pa">AC & Heating</a>
             </li>
             <li>
-              <NavLink to="/services#check-engine-diagnostics">
+              <a href="/services/check-engine-diagnostics-newtown-pa">
                 Check Engine & Diagnostics
-              </NavLink>
+              </a>
             </li>
             <li>
-              <NavLink to="/services#electrical-systems">
+              <a href="/services/electrical-repair-newtown-pa">
                 Electrical Systems
-              </NavLink>
+              </a>
             </li>
           </ul>
         </nav>

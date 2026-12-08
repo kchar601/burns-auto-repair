@@ -73,7 +73,7 @@ Each month gets one post from each lane:
 ### 3. Is Your Car Battery Ready for Winter? Signs It's Time to Replace It — publish Mon Dec 21
 - **Lane:** Seasonal repair
 - **Target query:** "car battery cold weather", "signs your car battery is dying"
-- **Supports:** `/services#electrical-systems`
+- **Supports:** `/services/electrical-repair-newtown-pa`
 - **Slug:** `car-battery-winter-warning-signs-newtown`
 - **Outline:**
   - Why cold mornings kill weak batteries
@@ -103,7 +103,7 @@ Each month gets one post from each lane:
 ### 5. Car Heater Blowing Cold Air? Common Causes — publish Mon Jan 4
 - **Lane:** Seasonal repair
 - **Target query:** "car heater blowing cold air"
-- **Supports:** `/services#ac-heating`
+- **Supports:** `/services/ac-heating-repair-newtown-pa`
 - **Slug:** `car-heater-blowing-cold-air`
 - **Outline:** low coolant, thermostat stuck open, heater core, blend door / blower motor, when it's urgent (overheating, sweet smell, foggy windows)
 
@@ -124,7 +124,7 @@ Each month gets one post from each lane:
 ### 8. Winter Tire Pressure: Why Your TPMS Light Comes On When It's Cold — publish Mon Jan 25
 - **Lane:** Seasonal repair
 - **Target query:** "tire pressure light cold weather"
-- **Supports:** `/services#brakes-tires`
+- **Supports:** `/services/brake-tire-repair-newtown-pa`
 - **Slug:** `tire-pressure-light-cold-weather`
 - **Outline:** pressure drops with temperature, where to find correct PSI (door jamb, not tire sidewall), steady vs. flashing TPMS light, tread depth and the inspection minimum. **Verify** the PA tread-depth requirement
 
@@ -144,14 +144,14 @@ Each month gets one post from each lane:
 ### 10. Will Using an Independent Shop Void My Car's Warranty? — publish Mon Feb 8
 - **Lane:** Trust / local
 - **Target query:** "does independent shop void warranty"
-- **Supports:** homepage, `/services#scheduled-maintenance`
+- **Supports:** homepage, `/services/scheduled-maintenance-newtown-pa`
 - **Slug:** `independent-shop-void-car-warranty`
 - **Outline:** short answer: no, under the federal Magnuson-Moss Warranty Act (**Verify** wording against the FTC page), keep your records, use the right fluids and parts, how Burns pulls factory schedules for your exact vehicle
 
 ### 11. Pothole Damage: Signs Your Alignment or Suspension Needs Attention — publish Mon Feb 15
 - **Lane:** Seasonal repair
 - **Target query:** "pothole damage car signs"
-- **Supports:** `/services#steering-suspension`
+- **Supports:** `/services/steering-suspension-newtown-pa`
 - **Slug:** `pothole-damage-alignment-suspension-signs`
 - **Outline:** pulling, off-center steering wheel, vibration, clunks, uneven tire wear, bent wheel or bulging sidewall (also an inspection fail)
 

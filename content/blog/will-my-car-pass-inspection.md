@@ -1,18 +1,20 @@
 ---
 title: "How to Know If Your Car Will Pass PA State Inspection"
-description: "Learn what Pennsylvania inspectors check during a safety and emissions inspection, and how to spot potential problems before your appointment."
+seoTitle: "Will My Car Pass PA Inspection? Common Fails to Check"
+description: "Check engine light on? Worn tires or a burned-out bulb? See the most common reasons cars fail PA state inspection and what to check before your appointment."
 date: "2026-06-30"
-updated: "2026-06-30"
+updated: "2026-12-08"
 slug: "will-my-car-pass-pa-state-inspection-newtown"
 tags:
   - State Inspections
   - Maintenance
+inspectionCta: true
 draft: false
 ---
 
-Pennsylvania requires annual safety and emissions inspections for most registered vehicles. For many drivers, the inspection comes around once a year without much thought—until it doesn't go smoothly.
+Your car will most likely pass PA state inspection if every exterior light works, the tires and brakes meet minimum standards, the wipers and horn work, and the check engine light is off. Most failures come from that same short list, and for vehicles subject to emissions testing, a lit check engine light will typically cause a failure.
 
-Knowing what inspectors look for ahead of time can help you avoid surprises, catch small issues before they become bigger ones, and walk away with a passing sticker instead of a rejection.
+Below: what inspectors check, the most common reasons cars fail, and a quick self-check you can do before your appointment.
 
 ### The Two Parts of a PA Inspection
 
@@ -62,7 +64,7 @@ You don't need to be a mechanic to spot some of the most common inspection failu
 * Look for any dashboard warning lights, particularly the check engine light
 * Test your horn and wipers
 
-If your check engine light is on, it's worth having it [diagnosed](/services#check-engine-diagnostics) before your inspection. In many cases the underlying issue is minor, but for vehicles subject to emissions testing it will typically prevent a pass if left unaddressed.
+If your check engine light is on, it's worth having it [diagnosed](/services/check-engine-diagnostics-newtown-pa) before your inspection. In many cases the underlying issue is minor, but for vehicles subject to emissions testing it will typically prevent a pass if left unaddressed.
 
 ### What Happens If Your Vehicle Fails?
 
@@ -71,6 +73,24 @@ If your vehicle doesn't pass, it receives a rejection sticker. You'll have a def
 It's also possible for a vehicle to pass emissions but still fail the safety portion. When that happens, an emissions-only sticker may be issued *until* the safety issues are repaired and a safety sticker can be applied.
 
 Catching potential problems before the inspection is almost always less stressful than dealing with a rejection, waiting on parts, and making a second trip.
+
+### Frequently Asked Questions
+
+#### Will my car pass inspection with the check engine light on?
+
+For vehicles subject to emissions testing, an illuminated check engine light will typically cause a failure. If a vehicle doesn't pass, it may still qualify for a waiver after a certain amount has been spent toward qualifying emissions-related repairs, so ask us about your options.
+
+#### Can my car pass emissions but fail the safety inspection?
+
+Yes. Emissions is performed first, and a vehicle that passes emissions can still fail the safety portion. When that happens, an emissions-only sticker may be issued until the safety issues are repaired.
+
+#### I just replaced my battery. Can I get my car inspected?
+
+Maybe not right away. A dead battery or a battery replacement resets the readiness monitors, and the vehicle may need a period of normal driving, sometimes a few hundred miles, before it can be tested.
+
+#### What happens if my car fails PA inspection?
+
+It receives a rejection sticker. You'll have a defined period to have the issues repaired and return for a re-inspection.
 
 ### Schedule a Pre-Inspection Check in Newtown
 
@@ -85,6 +105,6 @@ Need to fill up or grab your keys? Our gas station and vehicle pickup desk are o
 #### Relevant Links
 
 * [PA State Inspections & Emissions](/services/pa-state-inspection-newtown-pa)
-* [Check Engine Light Diagnostics](/services#check-engine-diagnostics)
+* [Check Engine Light Diagnostics](/services/check-engine-diagnostics-newtown-pa)
 * [What To Do When Your Check Engine Light Comes On](/blog/what-to-do-when-your-check-engine-light-comes-on)
 * [What to Bring to Your PA State Inspection](/blog/what-to-bring-pa-state-inspection-newtown)
