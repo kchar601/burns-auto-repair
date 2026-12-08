@@ -38,7 +38,7 @@ The inspection itself is quick. What usually adds time is everything around it:
 
 A few simple things can help your inspection go as smoothly as possible:
 
-* **Handle any known issues first.** If your [check engine light](/blog/what-to-do-when-your-check-engine-light-comes-on) is on, it's worth having it [diagnosed](/services#check-engine-diagnostics) before your appointment, since it will typically prevent your vehicle from passing.
+* **Handle any known issues first.** If your [check engine light](/blog/what-to-do-when-your-check-engine-light-comes-on) is on, it's worth having it [diagnosed](/services/check-engine-diagnostics-newtown-pa) before your appointment, since it will typically prevent your vehicle from passing.
 * **Do a quick self-check.** Confirming your lights, wipers, and tires are in good shape ahead of time reduces the chance of a surprise. Our guide on [whether your car will pass](/blog/will-my-car-pass-pa-state-inspection-newtown) walks through what to look for.
 * **Bring what you need.** Having your [registration and proof of insurance](/blog/what-to-bring-pa-state-inspection-newtown) ready keeps the write-up moving.
 * **Schedule ahead.** Booking an appointment—especially earlier in the month—usually means less waiting.

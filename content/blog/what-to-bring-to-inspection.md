@@ -36,7 +36,7 @@ In Bucks County, most vehicles are subject to both a **safety inspection** and a
 
 Two things are worth knowing before you come in:
 
-* **If your [check engine light](/blog/what-to-do-when-your-check-engine-light-comes-on) is on,** it's best to have it [looked at first](/services#check-engine-diagnostics). For vehicles subject to emissions testing, an illuminated check engine light will typically prevent the vehicle from passing. (We cover why in detail in our post on [whether your car will pass](/blog/will-my-car-pass-pa-state-inspection-newtown).)
+* **If your [check engine light](/blog/what-to-do-when-your-check-engine-light-comes-on) is on,** it's best to have it [looked at first](/services/check-engine-diagnostics-newtown-pa). For vehicles subject to emissions testing, an illuminated check engine light will typically prevent the vehicle from passing. (We cover why in detail in our post on [whether your car will pass](/blog/will-my-car-pass-pa-state-inspection-newtown).)
 * **Low-mileage vehicles may qualify for an emissions exemption.** If your vehicle has been driven fewer than 5,000 miles in the 365 or more days since its last inspection, give us a call before booking—we can verify whether it qualifies and let you know the earliest date you'd be able to schedule.
 
 ### Is There Anything Else That Can Cause a Failure?
@@ -92,4 +92,4 @@ We're open for auto repair **Monday through Friday from 8:00am to 5:00pm** and *
 
 * [PA State Inspections & Emissions](/services/pa-state-inspection-newtown-pa)
 * [What To Do When Your Check Engine Light Comes On](/blog/what-to-do-when-your-check-engine-light-comes-on)
-* [Check Engine Light Diagnostics](/services#check-engine-diagnostics)
+* [Check Engine Light Diagnostics](/services/check-engine-diagnostics-newtown-pa)

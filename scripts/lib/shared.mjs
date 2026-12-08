@@ -297,12 +297,12 @@ export function renderFooter() {
           <ul class="footer-links">
             <li><a href="/services/pa-state-inspection-newtown-pa">PA State Inspections &amp; Emissions</a></li>
             <li><a href="/services/oil-change-newtown-pa">Oil Changes</a></li>
-            <li><a href="/services#scheduled-maintenance">Scheduled Maintenance</a></li>
-            <li><a href="/services#brakes-tires">Brakes &amp; Tires</a></li>
-            <li><a href="/services#steering-suspension">Steering &amp; Suspension</a></li>
-            <li><a href="/services#ac-heating">AC &amp; Heating</a></li>
-            <li><a href="/services#check-engine-diagnostics">Check Engine &amp; Diagnostics</a></li>
-            <li><a href="/services#electrical-systems">Electrical Systems</a></li>
+            <li><a href="/services/scheduled-maintenance-newtown-pa">Scheduled Maintenance</a></li>
+            <li><a href="/services/brake-tire-repair-newtown-pa">Brakes &amp; Tires</a></li>
+            <li><a href="/services/steering-suspension-newtown-pa">Steering &amp; Suspension</a></li>
+            <li><a href="/services/ac-heating-repair-newtown-pa">AC &amp; Heating</a></li>
+            <li><a href="/services/check-engine-diagnostics-newtown-pa">Check Engine &amp; Diagnostics</a></li>
+            <li><a href="/services/electrical-repair-newtown-pa">Electrical Systems</a></li>
           </ul>
         </nav>
         <div>

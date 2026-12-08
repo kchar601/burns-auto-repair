@@ -22,6 +22,10 @@ draft: false
 
 FAQ: put questions as `###` headings under a `## Frequently Asked Questions` heading. They are turned into FAQPage structured data automatically.
 
+Notes to self go in the front matter as `#` comment lines (for example `# TODO(keith): confirm alignment service`). The build ignores them, so they never appear on the page. Don't put TODOs in the body of a published page; they would be shown to visitors.
+
+Each section on `/services` (the React page) links to its own page here with a "Learn more" link; keep those in step when adding a page, and add it to the footer lists in `src/components/AppFooter/AppFooter.jsx` and `renderFooter()` in `scripts/lib/shared.mjs`.
+
 Only state facts that are true for the shop (prices, hours, policies). Hours in the "Service Hours" box come from `SERVICE_HOURS` in `scripts/lib/shared.mjs`.
 
 To preview drafts locally on PowerShell:

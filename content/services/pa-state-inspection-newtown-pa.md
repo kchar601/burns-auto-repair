@@ -32,7 +32,7 @@ Want to check your car before you come in? See our guide on [how to know if your
 
 Because we're in the Philadelphia region, emissions standards are stricter here. For most vehicles, the technician connects a scanner to your car's OBD-II port and checks the onboard computer for active faults and readiness. Learn more in [what a PA emissions test checks](/blog/what-does-pa-emissions-test-check-newtown).
 
-**If your check engine light is on, your vehicle will typically fail emissions.** Don't clear the code right before your appointment—the system needs time to reset and will show as "not ready." Bring it in first and we'll [diagnose the problem](/services#check-engine-diagnostics) and explain your options.
+**If your check engine light is on, your vehicle will typically fail emissions.** Don't clear the code right before your appointment—the system needs time to reset and will show as "not ready." Bring it in first and we'll [diagnose the problem](/services/check-engine-diagnostics-newtown-pa) and explain your options.
 
 ## How Long a PA Inspection Takes
 

@@ -122,19 +122,23 @@ export const AUTO_REPAIR_SCHEMA = {
         url: `${SITE_URL}/services/pa-state-inspection-newtown-pa`,
       },
       { name: "Oil Change", url: `${SITE_URL}/services/oil-change-newtown-pa` },
-      { name: "Brake & Tire Repair", url: `${SITE_URL}/services#brakes-tires` },
+      {
+        name: "Scheduled Auto Maintenance",
+        url: `${SITE_URL}/services/scheduled-maintenance-newtown-pa`,
+      },
+      { name: "Brake & Tire Repair", url: `${SITE_URL}/services/brake-tire-repair-newtown-pa` },
       {
         name: "Check Engine Diagnostics",
-        url: `${SITE_URL}/services#check-engine-diagnostics`,
+        url: `${SITE_URL}/services/check-engine-diagnostics-newtown-pa`,
       },
       {
         name: "Steering & Suspension Repair",
-        url: `${SITE_URL}/services#steering-suspension`,
+        url: `${SITE_URL}/services/steering-suspension-newtown-pa`,
       },
-      { name: "Auto AC & Heating Repair", url: `${SITE_URL}/services#ac-heating` },
+      { name: "Auto AC & Heating Repair", url: `${SITE_URL}/services/ac-heating-repair-newtown-pa` },
       {
         name: "Auto Electrical Repair",
-        url: `${SITE_URL}/services#electrical-systems`,
+        url: `${SITE_URL}/services/electrical-repair-newtown-pa`,
       },
     ].map(({ name, url }) => ({
       "@type": "Offer",

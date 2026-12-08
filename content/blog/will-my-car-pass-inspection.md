@@ -64,7 +64,7 @@ You don't need to be a mechanic to spot some of the most common inspection failu
 * Look for any dashboard warning lights, particularly the check engine light
 * Test your horn and wipers
 
-If your check engine light is on, it's worth having it [diagnosed](/services#check-engine-diagnostics) before your inspection. In many cases the underlying issue is minor, but for vehicles subject to emissions testing it will typically prevent a pass if left unaddressed.
+If your check engine light is on, it's worth having it [diagnosed](/services/check-engine-diagnostics-newtown-pa) before your inspection. In many cases the underlying issue is minor, but for vehicles subject to emissions testing it will typically prevent a pass if left unaddressed.
 
 ### What Happens If Your Vehicle Fails?
 
@@ -105,6 +105,6 @@ Need to fill up or grab your keys? Our gas station and vehicle pickup desk are o
 #### Relevant Links
 
 * [PA State Inspections & Emissions](/services/pa-state-inspection-newtown-pa)
-* [Check Engine Light Diagnostics](/services#check-engine-diagnostics)
+* [Check Engine Light Diagnostics](/services/check-engine-diagnostics-newtown-pa)
 * [What To Do When Your Check Engine Light Comes On](/blog/what-to-do-when-your-check-engine-light-comes-on)
 * [What to Bring to Your PA State Inspection](/blog/what-to-bring-pa-state-inspection-newtown)

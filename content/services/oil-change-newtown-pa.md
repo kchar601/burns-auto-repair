@@ -72,4 +72,5 @@ Old oil breaks down and protects your engine less. Over time that can lead to sl
 * [How Often Should You Change Your Oil?](/blog/how-often-should-you-change-your-oil)
 * [What To Do When Your Check Engine Light Comes On](/blog/what-to-do-when-your-check-engine-light-comes-on)
 * [How Long Do Brakes Last?](/blog/how-long-do-brakes-last-newtown)
+* [Scheduled Maintenance in Newtown, PA](/services/scheduled-maintenance-newtown-pa)
 * [All auto repair services](/services)

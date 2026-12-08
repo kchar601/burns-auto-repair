@@ -83,4 +83,4 @@ We serve drivers from Newtown, Yardley, Langhorne, Richboro, and throughout Buck
 
 * [Oil Change in Newtown, PA](/services/oil-change-newtown-pa)
 * [How Often Should You Change Your Oil?](/blog/how-often-should-you-change-your-oil)
-* [Scheduled Maintenance](/services#scheduled-maintenance)
+* [Scheduled Maintenance](/services/scheduled-maintenance-newtown-pa)

@@ -63,6 +63,10 @@ const tabs = [
           <li>Tire replacement guidance</li>
           <li>Wear pattern analysis</li>
         </ul>
+
+        <p>
+          <a href="/services/brake-tire-repair-newtown-pa">Learn more about brake &amp; tire repair →</a>
+        </p>
       </>
     ),
   },
@@ -97,6 +101,10 @@ const tabs = [
           parts, and prioritize repairs based on safety and long-term
           reliability — not guesswork.
         </p>
+
+        <p>
+          <a href="/services/steering-suspension-newtown-pa">Learn more about steering &amp; suspension repair →</a>
+        </p>
       </>
     ),
   },
@@ -129,6 +137,10 @@ const tabs = [
         <p>
           We diagnose the problem accurately before recommending repairs,
           ensuring comfort without unnecessary parts replacement.
+        </p>
+
+        <p>
+          <a href="/services/ac-heating-repair-newtown-pa">Learn more about AC &amp; heating repair →</a>
         </p>
       </>
     ),
@@ -163,6 +175,10 @@ const tabs = [
           You'll receive a clear explanation of what needs immediate attention,
           what can wait, and what your options are — before any work begins.
         </p>
+
+        <p>
+          <a href="/services/check-engine-diagnostics-newtown-pa">Learn more about check engine diagnostics →</a>
+        </p>
       </>
     ),
   },
@@ -192,6 +208,10 @@ const tabs = [
         <p>
           We isolate the root cause of electrical issues and repair them
           correctly so you can rely on your vehicle every time you start it.
+        </p>
+
+        <p>
+          <a href="/services/electrical-repair-newtown-pa">Learn more about electrical repair →</a>
         </p>
       </>
     ),
@@ -446,6 +466,10 @@ function Services() {
           <p>
             If a recommended service isn't necessary yet for your vehicle, we'll
             tell you. Our goal is long-term trust — not short-term upselling.
+          </p>
+
+          <p>
+            <a href="/services/scheduled-maintenance-newtown-pa">Learn more about scheduled maintenance →</a>
           </p>
         </div>
       </ValueProp>
