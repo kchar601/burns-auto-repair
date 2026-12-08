@@ -1,14 +1,13 @@
 ---
 title: "Brake & Tire Repair in Newtown, PA"
 seoTitle: "Brake & Tire Repair in Newtown, PA | Burns Auto Repair"
-description: "Brake and tire service in Newtown, PA: pads, rotors, calipers, brake fluid, flat repairs and rotations. We measure and explain before recommending any repair."
+description: "Brake and tire service in Newtown, PA: pads, rotors, calipers, brake fluid, new tires, flat repairs and rotations. We explain what's needed before any repair."
 serviceType: "Brake and tire repair"
 updated: "2026-12-08"
 slug: "brake-tire-repair-newtown-pa"
 draft: false
-# TODO(keith): Do you sell and mount new tires, or only advise ("tire replacement guidance")? If you sell them, say so here.
-# TODO(keith): Are wheel alignments done in-house? If yes, add them to the tire list.
-# TODO(keith): Any warranty on brake work you want to state?
+# Alignments are not done in-house; don't list them as a service.
+# TODO(keith): Brake warranty is stated as 2 years / 24,000 miles (confirmed minimum). If it's really 3 years / 36,000 miles, update the "Brake Service" section.
 ---
 
 ## Your Car's Most Important Safety Systems
@@ -24,12 +23,15 @@ Squealing, grinding, vibration, or a soft brake pedal are all signs your braking
 * Brake fluid service
 * ABS and electronic braking systems
 
+Brake repairs are covered by a 2-year / 24,000-mile North American warranty through Confidence Plus.
+
 How long brakes last depends far more on how you drive than on mileage. Our guide on [how long brakes last](/blog/how-long-do-brakes-last-newtown) covers what wears them out fastest and the warning signs to watch for.
 
 ## Tire Service
 
 Tires affect braking, steering, ride quality, and fuel efficiency. We help you get the most out of them:
 
+* New tires, sold and mounted here
 * Flat repairs
 * Tire rotations
 * Tire replacement guidance

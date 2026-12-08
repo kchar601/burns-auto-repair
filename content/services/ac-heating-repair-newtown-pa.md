@@ -6,7 +6,6 @@ serviceType: "Automotive air conditioning and heating repair"
 updated: "2026-12-08"
 slug: "ac-heating-repair-newtown-pa"
 draft: false
-# TODO(keith): Do you service both refrigerant types (R-134a and the newer R-1234yf)? Worth stating if yes.
 # TODO(keith): No published blog post fits this page yet. When "Car Heater Blowing Cold Air?" (planned for Jan 4, 2027) is live, add it to Related Reading.
 ---
 
@@ -30,6 +29,8 @@ Modern climate systems combine electronics, sensors, and mechanical components, 
 * Refrigerant leak detection
 * Heater core and blower motor issues
 * Climate control electronics
+
+We work with both common automotive refrigerants: R-134a, used in most older vehicles, and R-1234yf, used in many newer ones.
 
 We find the actual cause before recommending repairs, so you get your comfort back without paying for unnecessary parts.
 

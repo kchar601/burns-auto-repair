@@ -16,7 +16,6 @@ import {
   toAbsoluteUrl,
 } from "../../src/seo/seoConfig.js";
 
-import { linkEventName } from "../../src/analytics/linkEvents.js";
 
 const LIB_DIR = path.dirname(fileURLToPath(import.meta.url));
 
@@ -166,20 +165,12 @@ export function renderPage({
 `;
 }
 
-// Vercel Web Analytics for the static pages (the React app loads the same
-// script through <Analytics /> in src/App.jsx). The click listener reuses the
-// React app's linkEventName() so both report identical phone_click /
-// booking_click events with the page path.
+// Vercel Web Analytics page views for the static pages (the React app loads
+// the same script through <Analytics /> in src/App.jsx). Page views only: the
+// project is on the Hobby plan, where custom events aren't available. Phone /
+// contact click tracking existed in commit 7154768 if the plan ever changes.
 const ANALYTICS_HEAD = `<script>
       window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-      (function () {
-        ${linkEventName.toString()}
-        document.addEventListener("click", function (event) {
-          var link = event.target.closest ? event.target.closest("a[href]") : null;
-          var name = link && linkEventName(link.getAttribute("href"));
-          if (name) window.va("event", { name: name, data: { path: location.pathname } });
-        });
-      })();
     </script>
     <script defer src="/_vercel/insights/script.js"></script>`;
 

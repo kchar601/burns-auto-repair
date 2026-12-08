@@ -6,7 +6,7 @@ serviceType: "Steering and suspension repair"
 updated: "2026-12-08"
 slug: "steering-suspension-newtown-pa"
 draft: false
-# TODO(keith): Are wheel alignments done in-house? If yes, add "Wheel alignment" to the list and mention it after suspension repairs.
+# Alignments are not done in-house; don't list them as a service.
 ---
 
 ## How Your Car Handles the Road

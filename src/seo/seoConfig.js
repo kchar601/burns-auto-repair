@@ -7,9 +7,9 @@ export const DEFAULT_OG_IMAGE = `${SITE_URL}/Burns%20favicon.png`;
 // Business facts (NAP). Single source for structured data on every page, the
 // React app and the static blog/service/careers pages (scripts/lib/shared.mjs).
 // ---------------------------------------------------------------------------
-// TODO(keith): confirm the exact business name on the Google Business Profile.
-// Structured data uses "Burns Auto Repair" (no apostrophe, matches the legal
-// name "Burns Auto Repair, Inc."); the site copy mostly says "Burns' Auto Repair".
+// Matches the Google Business Profile name exactly (confirmed by the owner,
+// Dec 2026). Site copy often says "Burns' Auto Repair"; that's kept as
+// alternateName.
 export const BUSINESS_NAME = "Burns Auto Repair";
 export const BUSINESS_ALT_NAME = "Burns' Auto Repair";
 export const BUSINESS_PHONE = {
@@ -151,12 +151,13 @@ export const AUTO_REPAIR_SCHEMA = {
     opens,
     closes,
   })),
-  // TODO(keith): add the Google Business Profile URL (the "Share" link from
-  // the profile, e.g. https://maps.google.com/?cid=...) and any other
-  // listings (Yelp, BBB) the shop actively maintains.
+  // Profiles that identify this business: Google Business Profile (its
+  // "Share" link), social accounts, and the Yelp listing.
   sameAs: [
+    "https://share.google/oTs3YepuCbPJxLl90",
     "https://www.facebook.com/BurnsAutoRepair19/",
     "https://www.instagram.com/burnsautorepair/",
+    "https://www.yelp.com/biz/burns-auto-repair-newtown-2",
   ],
 };
 

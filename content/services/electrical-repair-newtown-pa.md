@@ -6,7 +6,7 @@ serviceType: "Automotive electrical repair"
 updated: "2026-12-08"
 slug: "electrical-repair-newtown-pa"
 draft: false
-# TODO(keith): Anything specific about the batteries you install (brand, warranty) worth stating?
+# TODO(keith): Battery warranty is believed to be 2 years / 24,000 miles (same as brakes). Once confirmed, add it under "What We Test and Repair".
 # TODO(keith): When "Is Your Car Battery Ready for Winter?" goes live (scheduled Dec 21, 2026), add it to Related Reading.
 ---
 

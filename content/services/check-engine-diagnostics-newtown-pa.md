@@ -6,7 +6,7 @@ serviceType: "Check engine light and engine diagnostics"
 updated: "2026-12-08"
 slug: "check-engine-diagnostics-newtown-pa"
 draft: false
-# TODO(keith): Is there a diagnostic fee, and is it applied toward the repair? If you want it public, add it here.
+# Don't mention a diagnostic fee on this page (owner's preference).
 ---
 
 ## When a Warning Light Comes On
