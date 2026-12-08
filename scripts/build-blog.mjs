@@ -23,6 +23,7 @@ import {
   parseFrontMatter,
   relativePath,
   normalizeHeadingLevels,
+  renderInspectionCallout,
   renderMarkdown,
   renderPage,
   requiredDate,
@@ -52,6 +53,15 @@ const BASE_PAGES = [
 ];
 
 const DEFAULT_AUTHOR = SITE_NAME;
+
+const DEFAULT_POST_CTA = `<aside class="service-cta" aria-label="Schedule service">
+          <h3>Need help with your vehicle?</h3>
+          <p>Call Burns' Auto Repair or send us a message and we will help you choose the next step.</p>
+          <div class="cta-row">
+            <a class="button" href="${PHONE_HREF}">${PHONE_DISPLAY}</a>
+            <a class="button secondary" href="/contact">Contact the shop</a>
+          </div>
+        </aside>`;
 
 main().catch((error) => {
   console.error(error);
@@ -150,7 +160,14 @@ function parsePost(source, filePath) {
   const tags = Array.isArray(data.tags) ? data.tags.map(String).filter(Boolean) : [];
   const image = data.image ? toPostAssetUrl(data.image, slug) : DEFAULT_OG_IMAGE;
   const normalizedMarkdown = normalizeHeadingLevels(markdown);
-  const bodyHtml = renderMarkdown(normalizedMarkdown);
+  const inspectionCta = data.inspectionCta === true;
+  let bodyHtml = renderMarkdown(normalizedMarkdown);
+  if (inspectionCta) {
+    // "After the intro" = right before the first section heading.
+    const firstSection = bodyHtml.indexOf("<h2>");
+    const at = firstSection === -1 ? bodyHtml.length : firstSection;
+    bodyHtml = `${bodyHtml.slice(0, at)}${renderInspectionCallout("inline")}\n${bodyHtml.slice(at)}`;
+  }
   const wordCount = markdown.split(/\s+/).filter(Boolean).length;
 
   return {
@@ -171,6 +188,7 @@ function parsePost(source, filePath) {
     image,
     bodyHtml,
     faqs: extractFaqs(normalizedMarkdown),
+    inspectionCta,
     draft: data.draft === true,
     scheduled: date > TODAY,
     canonicalPath: `/blog/${slug}`,
@@ -304,14 +322,7 @@ function renderBlogPost(post) {
         <div class="article-content">
           ${post.bodyHtml}
         </div>
-        <aside class="service-cta" aria-label="Schedule service">
-          <h3>Need help with your vehicle?</h3>
-          <p>Call Burns' Auto Repair or send us a message and we will help you choose the next step.</p>
-          <div class="cta-row">
-            <a class="button" href="${PHONE_HREF}">${PHONE_DISPLAY}</a>
-            <a class="button secondary" href="/contact">Contact the shop</a>
-          </div>
-        </aside>
+        ${post.inspectionCta ? renderInspectionCallout("footer") : DEFAULT_POST_CTA}
       </article>
     `,
   });

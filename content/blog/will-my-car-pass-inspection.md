@@ -8,6 +8,7 @@ slug: "will-my-car-pass-pa-state-inspection-newtown"
 tags:
   - State Inspections
   - Maintenance
+inspectionCta: true
 draft: false
 ---
 

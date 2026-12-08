@@ -12,6 +12,7 @@ tags:
 - New Jersey
 - Bucks County
 - Newtown
+inspectionCta: true
 draft: false
 ---
 

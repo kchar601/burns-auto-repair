@@ -621,6 +621,16 @@ figure img {
   color: var(--fg-muted);
 }
 
+/* Compact variant that sits inside post content (inspection callout). */
+.service-cta.inline-cta {
+  margin-block: 2rem;
+  padding: clamp(1.1rem, 3vw, 1.5rem);
+}
+
+.service-cta.inline-cta p {
+  margin: 0;
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   border-top: 1px solid var(--border);

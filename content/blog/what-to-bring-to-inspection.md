@@ -11,6 +11,7 @@ tags:
   - Bucks County
   - Pennsylvania
   - Newtown
+inspectionCta: true
 draft: false
 ---
 

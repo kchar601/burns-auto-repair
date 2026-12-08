@@ -314,8 +314,8 @@ function Services() {
 
           <p>
             <strong>
-              If your Check Engine Light is on, your vehicle will automatically
-              fail emissions.
+              If your Check Engine Light is on, your vehicle will typically fail
+              emissions.
             </strong>
           </p>
 

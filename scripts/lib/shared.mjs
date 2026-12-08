@@ -7,6 +7,8 @@ import {
   toAbsoluteUrl,
 } from "../../src/seo/seoConfig.js";
 
+import { linkEventName } from "../../src/analytics/linkEvents.js";
+
 const LIB_DIR = path.dirname(fileURLToPath(import.meta.url));
 
 export const ROOT_DIR = path.resolve(LIB_DIR, "..", "..");
@@ -152,6 +154,7 @@ export function renderPage({
     <meta name="twitter:image" content="${escapeAttr(imageUrl)}" />
     ${extraHead}
     ${schema}
+    ${ANALYTICS_HEAD}
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -163,6 +166,43 @@ export function renderPage({
   </body>
 </html>
 `;
+}
+
+// Vercel Web Analytics for the static pages (the React app loads the same
+// script through <Analytics /> in src/App.jsx). The click listener reuses the
+// React app's linkEventName() so both report identical phone_click /
+// booking_click events with the page path.
+const ANALYTICS_HEAD = `<script>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      (function () {
+        ${linkEventName.toString()}
+        document.addEventListener("click", function (event) {
+          var link = event.target.closest ? event.target.closest("a[href]") : null;
+          var name = link && linkEventName(link.getAttribute("href"));
+          if (name) window.va("event", { name: name, data: { path: location.pathname } });
+        });
+      })();
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>`;
+
+// PA inspection call-to-action used in inspection-related blog posts
+// (front matter `inspectionCta: true`). "inline" sits after the intro;
+// "footer" replaces the generic end-of-post CTA.
+export function renderInspectionCallout(variant = "inline") {
+  const servicePath = "/services/pa-state-inspection-newtown-pa";
+  if (variant === "inline") {
+    return `<aside class="service-cta inline-cta" aria-label="PA state inspection at Burns Auto Repair">
+          <p><strong>Need a PA inspection in Newtown?</strong> Burns Auto Repair handles safety and emissions inspections. Call <a href="${PHONE_HREF}">${PHONE_DISPLAY}</a> or <a href="${servicePath}">see inspection details</a>.</p>
+        </aside>`;
+  }
+  return `<aside class="service-cta" aria-label="Schedule a PA state inspection">
+          <h3>Need a PA inspection in Newtown?</h3>
+          <p>Burns Auto Repair handles PA safety and emissions inspections, weekdays and Saturday mornings. Call us to schedule, or see what to expect.</p>
+          <div class="cta-row">
+            <a class="button" href="${PHONE_HREF}">Call ${PHONE_DISPLAY}</a>
+            <a class="button secondary" href="${servicePath}">See inspection details</a>
+          </div>
+        </aside>`;
 }
 
 const PHONE_ICON = `<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>`;
