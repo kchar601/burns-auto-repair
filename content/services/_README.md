@@ -11,7 +11,7 @@ Required front matter:
 ```md
 ---
 title: "Oil Change in Newtown, PA"            # the H1
-seoTitle: "Oil Change in Newtown, PA | Burns' Auto Repair"  # optional, under ~60 characters
+seoTitle: "Oil Change in Newtown, PA | Burns Auto Repair"  # optional, under ~60 characters
 description: "Shown under the H1 and in Google results. Under ~160 characters."
 serviceType: "Oil change"                      # used in Service schema
 updated: "2026-11-11"

@@ -93,7 +93,7 @@ Each month gets one post from each lane:
   - Red flags: pressure, vague diagnoses, "you need all of this today"
   - Questions to ask before approving a repair
   - Independent shop vs. dealership: when each makes sense
-  - Burns' approach (family-owned since 1957, second opinions welcome). Keep it to one section, not a sales pitch
+  - Burns Auto Repair's approach (family-owned since 1957, second opinions welcome). Keep it to one section, not a sales pitch
 - **Link out to:** homepage (anchor: "auto repair in Newtown, PA"), about, testimonials
 
 ---
@@ -160,7 +160,7 @@ Each month gets one post from each lane:
 - **Target query:** "second opinion car repair"
 - **Supports:** `/services`, homepage
 - **Slug:** `second-opinion-car-repair-estimate-newtown`
-- **Outline:** when to ask for one, what to bring (the written estimate and any codes), questions that separate "needed now" from "can wait", Burns' second-opinion offer (already on the Services page)
+- **Outline:** when to ask for one, what to bring (the written estimate and any codes), questions that separate "needed now" from "can wait", Burns Auto Repair's second-opinion offer (already on the Services page)
 
 ---
 

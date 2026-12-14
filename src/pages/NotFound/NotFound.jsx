@@ -10,7 +10,7 @@ function NotFound({
   return (
     <main className={styles.main}>
       <Seo
-        title={`${status} | Burns' Auto Repair`}
+        title={`${status} | Burns Auto Repair`}
         description={description}
         noindex
         includeWebSiteSchema={false}

@@ -11,7 +11,7 @@ import SmartStatus from "./../../components/SmartStatus/SmartStatus";
 import Seo from "../../components/Seo/Seo";
 import { buildBreadcrumbSchema, toAbsoluteUrl } from "../../seo/seoConfig";
 
-const CONTACT_TITLE = "Contact a Mechanic in Newtown, PA | Burns' Auto Repair";
+const CONTACT_TITLE = "Contact a Mechanic in Newtown, PA | Burns Auto Repair";
 const CONTACT_DESCRIPTION =
   "Contact Burns Auto Repair in Newtown, PA. Call 215-968-3791 to schedule service or a PA inspection, or visit us at 19 N Sycamore Street, Newtown, PA 18940.";
 const MAP_URL = "https://maps.app.goo.gl/XPAXPgE9K1cnejQG6";
@@ -21,7 +21,7 @@ const CONTACT_PAGE_SCHEMA = {
   "@type": "ContactPage",
   "@id": `${toAbsoluteUrl("/contact")}#webpage`,
   url: toAbsoluteUrl("/contact"),
-  name: "Contact Burns' Auto Repair",
+  name: "Contact Burns Auto Repair",
   description: CONTACT_DESCRIPTION,
 };
 
@@ -99,7 +99,7 @@ function Contact() {
           <div className={styles.mapColumn}>
             <div className={styles.mapMedia}>
               <iframe
-                title="Map showing Burns' Auto Repair at 19 N Sycamore Street, Newtown, PA"
+                title="Map showing Burns Auto Repair at 19 N Sycamore Street, Newtown, PA"
                 src="https://www.openstreetmap.org/export/embed.html?bbox=-74.94396150112154%2C40.22782159006885%2C-74.93156969547273%2C40.232990089763476&amp;layer=mapnik&amp;marker=40.23040588921926%2C-74.93776559829712"
                 className={styles.mapFrame}
               />

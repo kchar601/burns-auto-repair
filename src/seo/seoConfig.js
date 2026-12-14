@@ -1,17 +1,16 @@
 export const SITE_URL = "https://www.burnsautorepair.com";
-// Display name used in page titles and visible copy.
-export const SITE_NAME = "Burns' Auto Repair";
+// Matches the Google Business Profile name exactly (confirmed by the owner,
+// Dec 2026). Use this exact spelling everywhere: no apostrophe after "Burns",
+// no "Inc.", and no alternateName variants, so every name signal agrees.
+export const BUSINESS_NAME = "Burns Auto Repair";
+// Display name used in page titles, og:site_name and visible copy.
+export const SITE_NAME = BUSINESS_NAME;
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/Burns%20favicon.png`;
 
 // ---------------------------------------------------------------------------
 // Business facts (NAP). Single source for structured data on every page, the
 // React app and the static blog/service/careers pages (scripts/lib/shared.mjs).
 // ---------------------------------------------------------------------------
-// Matches the Google Business Profile name exactly (confirmed by the owner,
-// Dec 2026). Site copy often says "Burns' Auto Repair"; that's kept as
-// alternateName.
-export const BUSINESS_NAME = "Burns Auto Repair";
-export const BUSINESS_ALT_NAME = "Burns' Auto Repair";
 export const BUSINESS_PHONE = {
   e164: "+12159683791",
   display: "215-968-3791",
@@ -75,7 +74,6 @@ export const WEBSITE_SCHEMA = {
   "@id": `${SITE_URL}/#website`,
   url: `${SITE_URL}/`,
   name: BUSINESS_NAME,
-  alternateName: BUSINESS_ALT_NAME,
   inLanguage: "en-US",
   publisher: { "@id": AUTO_REPAIR_ID },
 };
@@ -86,7 +84,6 @@ export const AUTO_REPAIR_SCHEMA = {
   "@type": "AutoRepair",
   "@id": AUTO_REPAIR_ID,
   name: BUSINESS_NAME,
-  alternateName: BUSINESS_ALT_NAME,
   url: `${SITE_URL}/`,
   logo: DEFAULT_OG_IMAGE,
   image: DEFAULT_OG_IMAGE,

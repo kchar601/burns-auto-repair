@@ -2,8 +2,10 @@ name: Weekly rebuild for scheduled blog posts
 
 on:
   schedule:
-    # 10:00 UTC = 5am EST / 6am EDT on Mondays; must be after midnight New York time.
-    - cron: "0 10 * * 1"
+    # Primary: 09:23 UTC = 4:23am EST / 5:23am EDT on Mondays (off the hour, so GitHub delays it less).
+    - cron: "23 9 * * 1"
+    # Backup: 16:41 UTC = 11:41am EST / 12:41pm EDT, in case GitHub delays or skips the first run.
+    - cron: "41 16 * * 1"
   workflow_dispatch:
 
 jobs:

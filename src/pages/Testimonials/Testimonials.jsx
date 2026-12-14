@@ -5,9 +5,9 @@ import noBreak from "./../../hooks/noBreak.module.css";
 import Seo from "../../components/Seo/Seo";
 import { buildBreadcrumbSchema } from "../../seo/seoConfig";
 
-const TESTIMONIALS_TITLE = "Auto Repair Reviews in Newtown, PA | Burns' Auto Repair";
+const TESTIMONIALS_TITLE = "Auto Repair Reviews in Newtown, PA | Burns Auto Repair";
 const TESTIMONIALS_DESCRIPTION =
-  "Read reviews from Newtown-area drivers who trust Burns' Auto Repair for honest mechanics, clear communication, and reliable auto repair service.";
+  "Read reviews from Newtown-area drivers who trust Burns Auto Repair for honest mechanics, clear communication, and reliable auto repair service.";
 
 function Testimonials() {
   return (

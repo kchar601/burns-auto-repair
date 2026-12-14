@@ -235,7 +235,7 @@ function Services() {
   const { hash } = useLocation();
   const rawHash = (hash || "").replace("#", "").trim();
   const titlePrefix = SERVICE_HASH_TITLES[rawHash] || "Auto Repair Services";
-  const pageTitle = `${titlePrefix} in Newtown, PA | Burns' Auto Repair`;
+  const pageTitle = `${titlePrefix} in Newtown, PA | Burns Auto Repair`;
 
   return (
     <main>
@@ -278,7 +278,7 @@ function Services() {
 
           <p>
             If you're a Pennsylvania resident, you already know the routine:
-            once a year, your vehicle needs a state inspection. At Burns' Auto
+            once a year, your vehicle needs a state inspection. At Burns Auto
             Repair, we treat that inspection as more than a legal requirement —
             it's a yearly safety check designed to protect you, your passengers,
             and everyone else on the road.
@@ -430,7 +430,7 @@ function Services() {
             </li>
           </ul>
 
-          <h3>The Burns' Approach</h3>
+          <h3>The Burns Approach</h3>
 
           <p>
             Many shops treat scheduled maintenance as a checklist. We treat it

@@ -1,16 +1,16 @@
 ---
 title: "Oil Change in Newtown, PA"
-seoTitle: "Oil Change in Newtown, PA | Burns' Auto Repair"
+seoTitle: "Oil Change in Newtown, PA | Burns Auto Repair"
 description: "Oil changes in Newtown, PA from ASE-certified mechanics at a family-owned shop since 1957. The right oil for your engine, honest advice, and no upselling."
 serviceType: "Oil change"
-updated: "2026-11-11"
+updated: "2026-12-14"
 slug: "oil-change-newtown-pa"
 draft: false
 ---
 
 ## Oil Changes in Newtown From a Shop You Already Know
 
-Burns' Auto Repair has been taking care of Newtown drivers on Sycamore Street since 1957. Whether you drive an older domestic car or a newer import that calls for a specific synthetic oil, our ASE-certified technicians will service it the way your manufacturer intended—and tell you straight what else does or doesn't need attention.
+Burns Auto Repair has been taking care of Newtown drivers on Sycamore Street since 1957. Whether you drive an older domestic car or a newer import that calls for a specific synthetic oil, our ASE-certified technicians will service it the way your manufacturer intended—and tell you straight what else does or doesn't need attention.
 
 ## What Your Oil Change Covers
 
