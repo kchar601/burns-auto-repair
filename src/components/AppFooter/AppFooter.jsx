@@ -122,7 +122,7 @@ function AppFooter() {
               href="https://www.facebook.com/BurnsAutoRepair19/"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Visit Burns' Auto Repair's Facebook Page"
+              aria-label="Visit Burns Auto Repair's Facebook Page"
             >
               <FacebookIcon />
             </a>
@@ -131,7 +131,7 @@ function AppFooter() {
               href="https://www.instagram.com/burnsautorepair/"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Visit Burns' Auto Repair's Instagram Page"
+              aria-label="Visit Burns Auto Repair's Instagram Page"
             >
               <InstagramIcon />
             </a>
@@ -142,7 +142,7 @@ function AppFooter() {
       <div className="container">
         <div className={styles.bottom}>
           <small>
-            © {new Date().getFullYear()} Burns Auto Repair, Inc. All rights
+            © {new Date().getFullYear()} Burns Auto Repair. All rights
             reserved.
           </small>
           <small>

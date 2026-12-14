@@ -41,13 +41,13 @@ function About() {
       />
       <ValueProp
         iframe={
-          <YouTubeFacade videoId="lQAWI_3EKV0" title="Burns' Auto Repair — Our Story" />
+          <YouTubeFacade videoId="lQAWI_3EKV0" title="Burns Auto Repair — Our Story" />
         }
       >
         <span className="eyebrow">Since 1957</span>
         <h2>Our Story</h2>
         <p>
-          At Burns' Auto Repair, history isn't something we dust off for
+          At Burns Auto Repair, history isn't something we dust off for
           nostalgia — it's the foundation of how we do business today. Our story
           on Sycamore Street began decades ago, long before modern diagnostics
           and computerized engines. The shop was originally operated by Dick and
@@ -56,7 +56,7 @@ function About() {
         </p>
         <p>
           In 1977, Dave Burns Jr. took the wheel, carrying that same standard
-          forward and establishing Burns' Auto Repair as a trusted neighborhood
+          forward and establishing Burns Auto Repair as a trusted neighborhood
           shop built on integrity, fair pricing, and personal service.
         </p>
         <p>
@@ -68,13 +68,13 @@ function About() {
         <p>
           Today, Dave Burns IV continues that legacy as a mechanic at the shop,
           working alongside longtime team members Douglas Gensbauer and John
-          Dalton. With over 50 combined years at Burns' Auto Repair, they are
+          Dalton. With over 50 combined years at Burns Auto Repair, they are
           familiar faces to generations of Newtown families who have trusted the
           same hands year after year.
         </p>
         <p>
-          Burns' Auto Repair is now a multi-generational business serving
-          multi-generational customers. When you bring your car to Burns', you
+          Burns Auto Repair is now a multi-generational business serving
+          multi-generational customers. When you bring your car to Burns Auto Repair, you
           aren't just a ticket number — you're a part of the Burns family.
         </p>
       </ValueProp>
@@ -85,11 +85,11 @@ function About() {
         imgSizes="(max-width: 1150px) 90vw, 45vw"
         imgWidth="811"
         imgHeight="613"
-        imgAlt="Historic portrait of the Burns' family leadership"
+        imgAlt="Historic portrait of the Burns family leadership"
       >
         <h2>Rooted in Newtown</h2>
         <p>
-          Located in the heart of Newtown, Burns' Auto Repair has served people
+          Located in the heart of Newtown, Burns Auto Repair has served people
           from every walk of life — commuters, tradespeople, families, small
           business owners, and first-time drivers bringing in their very first
           car.
@@ -118,7 +118,7 @@ function About() {
         imgSizes="(max-width: 1150px) 90vw, 45vw"
         imgWidth="811"
         imgHeight="613"
-        imgAlt="Historic photo of the Burns' Auto Repair team"
+        imgAlt="Historic photo of the Burns Auto Repair team"
       >
         <h2>Old-School Values. Modern Technology.</h2>
         <p>
@@ -127,7 +127,7 @@ function About() {
         </p>
         <p>
           Today's vehicles require advanced diagnostic tools, specialized
-          training, and constant adaptation. Burns' Auto Repair combines modern
+          training, and constant adaptation. Burns Auto Repair combines modern
           technology with old-school principles: diagnose first, explain
           clearly, and never recommend work that isn't genuinely needed.
         </p>

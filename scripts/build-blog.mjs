@@ -56,7 +56,7 @@ const DEFAULT_AUTHOR = SITE_NAME;
 
 const DEFAULT_POST_CTA = `<aside class="service-cta" aria-label="Schedule service">
           <h3>Need help with your vehicle?</h3>
-          <p>Call Burns' Auto Repair or send us a message and we will help you choose the next step.</p>
+          <p>Call Burns Auto Repair or send us a message and we will help you choose the next step.</p>
           <div class="cta-row">
             <a class="button" href="${PHONE_HREF}">${PHONE_DISPLAY}</a>
             <a class="button secondary" href="/contact">Contact the shop</a>
@@ -176,7 +176,7 @@ function parsePost(source, filePath) {
     // Used verbatim, so it must already be a complete, ~60-character title.
     seoTitle: data.seoTitle
       ? String(data.seoTitle).trim()
-      : `${title} | Burns' Auto Repair Blog`,
+      : `${title} | Burns Auto Repair Blog`,
     description,
     date,
     updated,
@@ -206,7 +206,7 @@ function renderBlogIndex(posts) {
       </div>`;
 
   return renderPage({
-    title: "Auto Repair Blog | Burns' Auto Repair in Newtown, PA",
+    title: "Auto Repair Blog | Burns Auto Repair in Newtown, PA",
     description:
       "Maintenance tips, PA inspection guides and repair advice from Burns Auto Repair, a family-owned shop in Newtown, Bucks County, PA, serving drivers since 1957.",
     canonicalPath: "/blog",
@@ -217,9 +217,9 @@ function renderBlogIndex(posts) {
         "@type": "Blog",
         "@id": `${toAbsoluteUrl("/blog")}#blog`,
         url: toAbsoluteUrl("/blog"),
-        name: "Burns' Auto Repair Blog",
+        name: "Burns Auto Repair Blog",
         description:
-          "Maintenance tips, repair guidance, and local auto care articles from Burns' Auto Repair.",
+          "Maintenance tips, repair guidance, and local auto care articles from Burns Auto Repair.",
         publisher: schemaPublisher(),
         blogPost: posts
           .filter((post) => !post.draft && !post.scheduled)
@@ -239,7 +239,7 @@ function renderBlogIndex(posts) {
     body: `
       <section class="blog-hero">
         <p class="eyebrow">Auto Care Notes</p>
-        <h1>Burns' Auto Repair Blog</h1>
+        <h1>Burns Auto Repair Blog</h1>
         <p>Practical maintenance guides and repair tips from a family-owned Newtown shop.</p>
       </section>
       <section class="post-list" aria-label="Blog posts">

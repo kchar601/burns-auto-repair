@@ -1,16 +1,16 @@
 ---
 title: "PA State Inspection & Emissions in Newtown, PA"
-seoTitle: "PA State Inspection & Emissions in Newtown, PA | Burns Auto"
+seoTitle: "PA State Inspection & Emissions, Newtown | Burns Auto Repair"
 description: "Get your PA safety inspection and emissions test at Burns Auto Repair in Newtown, Bucks County. Bring proof of insurance and we'll handle the rest."
 serviceType: "Vehicle safety and emissions inspection"
-updated: "2026-12-08"
+updated: "2026-12-14"
 slug: "pa-state-inspection-newtown-pa"
 draft: false
 ---
 
 ## Car Inspections in Newtown, Done Honestly
 
-Burns' Auto Repair is a licensed Pennsylvania safety and emissions inspection station at 19 N Sycamore Street in Newtown. Pennsylvania requires an inspection once a year, and in Bucks County most vehicles need both a **safety inspection** and an **emissions inspection**. We handle both at the same visit.
+Burns Auto Repair is a licensed Pennsylvania safety and emissions inspection station at 19 N Sycamore Street in Newtown. Pennsylvania requires an inspection once a year, and in Bucks County most vehicles need both a **safety inspection** and an **emissions inspection**. We handle both at the same visit.
 
 Our goal isn't to fail vehicles. It's to make sure they're genuinely safe, compliant, and evaluated honestly—the way we've done it for Newtown drivers since 1957.
 
@@ -64,7 +64,7 @@ You can have your vehicle inspected up to 90 days before your sticker expires wi
 
 ### Can I get my car inspected on a Saturday?
 
-Yes. Burns' Auto Repair performs inspections on Saturday from 7:00am to 12:00pm, in addition to Monday through Friday from 8:00am to 5:00pm.
+Yes. Burns Auto Repair performs inspections on Saturday from 7:00am to 12:00pm, in addition to Monday through Friday from 8:00am to 5:00pm.
 
 ### Will my car fail inspection if the check engine light is on?
 

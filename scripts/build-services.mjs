@@ -185,7 +185,7 @@ function renderServicePage(page) {
         </div>
         <aside class="service-cta" aria-label="Schedule service">
           <h3>Ready to schedule?</h3>
-          <p>Call Burns' Auto Repair or send us a message and we'll find a time that works for you.</p>
+          <p>Call Burns Auto Repair or send us a message and we'll find a time that works for you.</p>
           <div class="cta-row">
             <a class="button" href="${PHONE_HREF}">${PHONE_DISPLAY}</a>
             <a class="button secondary" href="/contact">Contact the shop</a>

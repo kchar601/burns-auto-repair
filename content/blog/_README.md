@@ -21,7 +21,7 @@ draft: false
 
 Optional front matter:
 
-- `seoTitle: "Search-friendly title (Checklist)"`: used for the `<title>` tag (the blue link in Google) instead of `title`. `title` stays the on-page H1. Write it as a complete title of about 60 characters or fewer; it is used as-is, without the " | Burns' Auto Repair Blog" suffix that plain `title` gets.
+- `seoTitle: "Search-friendly title (Checklist)"`: used for the `<title>` tag (the blue link in Google) instead of `title`. `title` stays the on-page H1. Write it as a complete title of about 60 characters or fewer; it is used as-is, without the " | Burns Auto Repair Blog" suffix that plain `title` gets.
 
 - `inspectionCta: true`: for PA inspection posts. Adds a short "Need a PA inspection in Newtown?" callout (phone link + link to the inspection service page) right after the intro, i.e. before the first `##`/`###` section heading, and swaps the generic end-of-post call to action for the inspection version.
 

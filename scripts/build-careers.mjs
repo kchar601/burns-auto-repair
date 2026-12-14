@@ -162,9 +162,9 @@ function renderCareersIndex(jobs) {
       </div>`;
 
   return renderPage({
-    title: "Careers | Burns' Auto Repair in Newtown, PA",
+    title: "Careers | Burns Auto Repair in Newtown, PA",
     description:
-      "Open positions at Burns' Auto Repair, a family-owned auto repair shop in Newtown, PA. Join a team that has served the community since 1957.",
+      "Open positions at Burns Auto Repair, a family-owned auto repair shop in Newtown, PA. Join a team that has served the community since 1957.",
     canonicalPath: "/careers",
     structuredData: [
       {
@@ -172,9 +172,9 @@ function renderCareersIndex(jobs) {
         "@type": "CollectionPage",
         "@id": `${toAbsoluteUrl("/careers")}#careers`,
         url: toAbsoluteUrl("/careers"),
-        name: "Careers at Burns' Auto Repair",
+        name: "Careers at Burns Auto Repair",
         description:
-          "Open positions at Burns' Auto Repair, a family-owned auto repair shop in Newtown, PA.",
+          "Open positions at Burns Auto Repair, a family-owned auto repair shop in Newtown, PA.",
         publisher: schemaPublisher(),
       },
       breadcrumbSchema([
@@ -185,7 +185,7 @@ function renderCareersIndex(jobs) {
     body: `
       <section class="blog-hero">
         <p class="eyebrow">Join the Team</p>
-        <h1>Careers at Burns' Auto Repair</h1>
+        <h1>Careers at Burns Auto Repair</h1>
         <p>We are a family-owned shop that has served Newtown since 1957. Browse our open positions below.</p>
       </section>
       <section class="post-list" aria-label="Job openings">
@@ -242,7 +242,7 @@ function renderJobPage(job) {
   }
 
   return renderPage({
-    title: `${job.title} | Careers at Burns' Auto Repair`,
+    title: `${job.title} | Careers at Burns Auto Repair`,
     description: job.description,
     canonicalPath: job.canonicalPath,
     noindex: job.draft,

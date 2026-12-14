@@ -3,7 +3,7 @@ title: "Brake & Tire Repair in Newtown, PA"
 seoTitle: "Brake & Tire Repair in Newtown, PA | Burns Auto Repair"
 description: "Brake and tire service in Newtown, PA: pads, rotors, calipers, brake fluid, new tires, flat repairs and rotations. We explain what's needed before any repair."
 serviceType: "Brake and tire repair"
-updated: "2026-12-08"
+updated: "2026-12-14"
 slug: "brake-tire-repair-newtown-pa"
 draft: false
 # Alignments are not done in-house; don't list them as a service.
@@ -12,7 +12,7 @@ draft: false
 
 ## Your Car's Most Important Safety Systems
 
-Your brakes and tires are your vehicle's primary safety systems. When either one is compromised, stopping distance increases, handling suffers, and risks rise quickly. At Burns' Auto Repair on Sycamore Street in Newtown, we inspect both carefully, measure what we find, and explain what's needed, and why, before any work begins.
+Your brakes and tires are your vehicle's primary safety systems. When either one is compromised, stopping distance increases, handling suffers, and risks rise quickly. At Burns Auto Repair on Sycamore Street in Newtown, we inspect both carefully, measure what we find, and explain what's needed, and why, before any work begins.
 
 ## Brake Service
 

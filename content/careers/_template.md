@@ -10,7 +10,7 @@ draft: true
 
 ## About the role
 
-Burns' Auto Repair is looking for an experienced automotive technician to join our team. We are a family-owned shop that has served Newtown since 1957.
+Burns Auto Repair is looking for an experienced automotive technician to join our team. We are a family-owned shop that has served Newtown since 1957.
 
 ## What you'll do
 
